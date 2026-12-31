@@ -1,0 +1,19 @@
+{
+  "name": "抽一站，去走走",
+  "short_name": "抽一站",
+  "description": "隨機抽一個臺鐵車站去小旅行：下一班火車、車站故事、周邊景點和收集冊。",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#86b9bf",
+  "theme_color": "#86b9bf",
+  "lang": "zh-Hant-TW",
+  "categories": ["travel", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
