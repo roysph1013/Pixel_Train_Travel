@@ -117,4 +117,148 @@ for(const b of `
 文|木頭在水裡睡著了，池子替它記得森林的樣子。
 文|火車到這裡就不走了。你也可以。
 文|山把村子圍成一個碗，裝滿了安靜。
+#臺南
+老|車站二樓以前是旅館。1936 年開的「鐵道飯店」，下了火車，上樓就能睡。|https://www.cna.com.tw/news/ahel/202101150233.aspx
+冷|那間旅館只有 9 間房，卻是當年臺南最體面的飯店。|https://www.cna.com.tw/news/ahel/202101150233.aspx
+冷|1936 年的客房就有彈簧床、檯燈、電話，還有呼叫服務生的鈴。|https://www.taisounds.com/news/content/132/42594
+冷|鐵道飯店的廚房，當年就有冷藏食物的設備。|https://zh.wikipedia.org/wiki/臺南鐵路飯店
+老|旅館 1965 年先打烊，樓上的餐廳撐到 1986 年。之後，二樓就安靜了很久。|https://www.newton.com.tw/wiki/%E5%8F%B0%E5%8D%97%E8%BB%8A%E7%AB%99
+老|現在的站房是第二代。第一代 1900 年開張，是一棟木造的洋風小站。|https://www.newton.com.tw/wiki/%E5%8F%B0%E5%8D%97%E8%BB%8A%E7%AB%99
+冷|臺南是臺鐵路線上最西邊的車站。|https://zh.wikipedia.org/wiki/臺南車站
+冷|抬頭看月台的雨棚，骨架是用鐵軌做的。|https://tcmb.culture.tw/zh-tw/detail?indexCode=BOCH_CountryCulture_11&id=19981218000001
+老|戰爭時車站被炸壞過，後來修好，一直用到今天。|https://zh.wikipedia.org/wiki/臺南車站
+冷|車站左邊有個特別的玄關，是給貴賓走的，樓梯直接通到二樓。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%8F%B0%E5%8D%97%E7%81%AB%E8%BB%8A%E7%AB%99%E7%AE%97%E5%93%AA%E4%B8%80%E5%8D%80%EF%BC%9F/
+冷|國泰人壽標誌上的那棵大樹是真的，就長在車站後面的成功大學裡。|https://zh.wikipedia.org/wiki/國泰大榕
+老|那棵大榕樹是 1923 年種下的，種的人是當時還是太子的日本昭和天皇。|https://www.cna.com.tw/news/ahel/202304230060.aspx
+老|大榕樹 1994 年生過一場重病。有人捐了一百萬，只用利息慢慢照顧它。|https://www.cna.com.tw/news/ahel/202304230060.aspx
+冷|成大的榕園以前是軍營的操場。現在，大家在上面野餐、打瞌睡。|https://zh.wikipedia.org/wiki/國立成功大學榕園
+老|臺南公園 1917 年開門，剛開始還兼作熱帶樹木的實驗林。|https://deh.csie.ncku.edu.tw/poi_detail/37066
+冷|公園裡的池子叫「燕潭」，因為以前常有燕子貼著水面飛。|https://www.businesstoday.com.tw/article/category/154685/post/201812280010/%E5%86%8D%E9%80%A0%E8%A8%88%E7%95%AB%E8%AE%93%E5%B8%82%E6%B0%91%E7%B9%BC%E7%BA%8C%E5%9B%A0%E5%AE%83%E8%80%8C%E6%A8%82%E6%B4%BB%E3%80%80%E5%8F%B0%E5%8D%97%E5%85%AC%E5%9C%92%20%E6%AD%A1%E6%85%B6%E7%99%BE%E6%AD%B2%E7%94%9F%E6%97%A5
+冷|公園池邊那座清朝石坊會搬家。它原本在市中心，為了開馬路才移過來。|https://donghong.info/blog/?p=4428
+冷|公園裡有兩棵超過百歲的雨豆樹，公園開幕那天，它們就在了。|https://spwcdfrmrschg.pixnet.net/blog/posts/11407001541
+冷|車站不遠的知事官邸，當地人叫它「時鐘樓」。|https://dingeat.com/mrlc/
+文|府城的巷子都不直，像是怕你太快走完。
+文|在臺南，不用問哪家最好吃。問自己想先吃哪一家就好。
+文|老車站什麼都見過，所以誰遲到，它都不說話。
+文|二樓的窗還朝著廣場。也許它一直在等下一位住客。
+#礁溪
+老|「礁」在臺語裡是「乾」的意思。溫泉這麼有名的地方，名字卻是「乾掉的溪」。|https://taiwanhotspring.net/Introduction-Area.aspx?a=150&l=1&listid=50&fromCnt=0
+老|更早的名字叫「湯圍」，意思是圍著熱湯住下來的村子。|https://taiwanhotspring.net/Introduction-Area.aspx?a=150&l=1&listid=50&fromCnt=0
+冷|溫泉大多藏在山裡，礁溪的卻直接從平地冒出來。|https://www.storm.mg/lifestyle/11191610
+冷|這裡的熱水，來自地下五百多公尺深的岩石裂縫。|https://www.storm.mg/lifestyle/11191610
+冷|源頭的溫泉大約 65 度，跟剛泡好放了一下的茶差不多燙。|https://www.storm.mg/lifestyle/11191610
+冷|在地人叫那條溫泉溝「燒水溝」。冬天溝面冒著白煙，整條街像在蒸包子。|https://www.newton.com.tw/wiki/礁溪鄉
+冷|這裡的溫泉沒有臭蛋味，顏色是透明的，洗完皮膚滑滑的。|https://taiwanhotspring.net/Introduction-Area.aspx?a=150&l=1&listid=50&fromCnt=0
+冷|從車站走路八分鐘，就有不用錢的泡腳池。|https://www.storm.mg/lifestyle/11191610
+老|礁溪車站 1919 年就有了。原本是木造的，1967 年才換成現在這棟。|https://bronto0809.pixnet.net/blog/posts/13124896806
+冷|車站門口的屋簷特別長。宜蘭愛下雨，有它在，接送的人不會淋濕。|https://bronto0809.pixnet.net/blog/posts/13124896806
+老|日治時期，礁溪先後開了樂園、圓山、西山三家溫泉旅館，這裡才慢慢紅起來。|https://jiaosi.e-land.gov.tw/cp.aspx?n=D550769E56600F0D&s=B9AA8B48AE218D8F
+冷|這裡的空心菜是泡溫泉長大的，莖粗葉大，炒完還是綠的。|https://jiaosi.e-land.gov.tw/cp.aspx?n=D550769E56600F0D&s=B9AA8B48AE218D8F
+冷|溫泉空心菜種一次，一年可以割五到八次。|https://jiaosi.e-land.gov.tw/cp.aspx?n=D550769E56600F0D&s=B9AA8B48AE218D8F
+冷|五峰旗瀑布後面站著五座尖尖的山，遠遠看像五面三角旗。|https://www.ctee.com.tw/news/20121015700092-439901
+冷|五峰旗瀑布有三層，加起來大約一百公尺高。|https://www.sttemple.org/index/index-08-3.htm
+老|跑馬古道以前叫「木馬路」。木馬不是玩具，是拿來拖木頭的木架。|https://www.businesstoday.com.tw/article/category/183030/post/202110040059/溫泉之鄉裡的清幽仙境，和淡蘭古道最完美的結合：礁溪跑馬古道
+老|協天廟拜的是關公。漳州來的人習慣叫祂「協天大帝」。|https://jiaosi.e-land.gov.tw/cp.aspx?n=D550769E56600F0D&s=B9AA8B48AE218D8F
+冷|協天廟裡有一尊「蠶絲關公」，據說全臺灣只有這一尊。|https://scenic.goilan.tw/jiaoxi.php
+老|傳說劉明燈的士兵在廟後折樹枝煮飯，結果全病倒了。他向關公賠不是，大家才好起來。|https://apextraveller.com/%e7%a4%81%e6%ba%aa-%e5%8d%94%e5%a4%a9%e5%bb%9f-%e8%88%8a%e6%88%b2%e5%8f%b0%e5%9f%ba%e5%ba%a7%e9%81%ba%e6%a7%8b/
+冷|附近二龍村的龍舟賽不是為了屈原，是從噶瑪蘭人的儀式傳下來的。|https://www.sttemple.org/index/index-08-3.htm
+文|把腳放進熱水裡，今天走過的路就原諒你了。
+文|下雨天最適合來。反正都要濕，不如濕得舒服一點。
+文|溫泉在地底走了好久，才剛好遇見你的腳。
+文|泡完湯先別急著走，讓風幫你把頭髮吹乾。
+#內灣
+老|油羅溪在這裡轉了個彎，像一彎新月把村子抱住，所以叫「內灣」。|https://memory.culture.tw/Story/Detail?Id=1749&IndexCode=member_story
+老|內灣線 1951 年 9 月 11 日通車，月台上立著一塊紀念碑。|https://vocus.cc/article/60f22a94fd897800015f5edd
+老|這條鐵路 1944 年就動工了，中間遇上戰爭停下來，前後花了七年才開到內灣。|https://www.easycamp.com.tw/viewpoint/viewpoint_info/C1_315081200H_000563
+冷|內灣的小火車載過木頭、煤、石灰石、水泥，連玻璃都載過。最後才輪到遊客。|https://www.easycamp.com.tw/viewpoint/viewpoint_info/C1_315081200H_000563
+冷|山裡還熱鬧的年代，入夜後燈火通明，大家叫這裡「小上海」。|https://bookmarktrip.com/hsinchu-travel/hengshan-neiwan-oldstreet/
+老|內灣戲院的地，原本是堆木頭的。後來才蓋成戲院，演歌仔戲，也放電影。|https://hwsln.pixnet.net/blog/posts/5050977711
+冷|戲院開張那時，整個內灣才一千五百多人。山裡的工人撐起了一座戲院。|https://tungbin.pixnet.net/blog/post/453740948
+冷|電影《多桑》來內灣戲院取過景。|https://vocus.cc/article/60f22a94fd897800015f5edd
+老|礦坑沒落以後，戲院 1981 年熄燈，空了快二十年，才又有人推開門。|https://vocus.cc/article/60f22a94fd897800015f5edd
+冷|車站牆上那位大嬸是「大嬸婆」，漫畫家劉興欽畫的。他就是橫山人。|https://blog.xuite.net/maomi/Food01/66137564
+冷|劉興欽不只畫漫畫，還是個發明家。|https://blog.xuite.net/maomi/Food01/66137564
+老|村子沒落以後，大嬸婆和阿三哥從漫畫裡走出來，幫內灣把人找回來。|https://blog.xuite.net/maomi/Food01/66137564
+冷|鐵軌旁有個火車用的磅秤。以前的木頭和煤，要先秤過才能出山。|https://hwsln.pixnet.net/blog/post/50977711
+老|從前要進尖石的山，得先辦入山證。大家在這裡等一晚，街上就開滿了旅館。|https://hwsln.pixnet.net/blog/post/50977711
+冷|車站上方那間日式老房子是派出所，1938 年蓋的。|https://www.tonyhuang39.com/tony0336.html
+冷|派出所前有櫻花，也有一棵老桂花。這大概是最香的派出所。|https://www.epochtimes.com/b5/9/12/16/n2756222.htm
+冷|內灣吊橋長 147 公尺，橋墩就站在溪中間。|https://tungbin.pixnet.net/blog/post/453740948
+冷|野薑花的花瓣像白蝴蝶。這裡的粽子，就是用它的葉子包的。|https://www.epochtimes.com/b5/9/12/16/n2756222.htm
+老|以前買調味料要走到竹東，來回一整天。客家媽媽就挖野薑花的根，醃來調味。|https://page.line.me/dwj3170t
+冷|老房子的屋頂上有小小的「蝴蝶氣窗」，車站也有，讓熱氣自己飛出去。|https://bookmarktrip.com/hsinchu-travel/hengshan-neiwan-oldstreet/
+文|小火車開得慢，是因為山路值得慢慢看。
+文|吊橋晃一下，心事就掉一點進溪裡。
+文|終點站的月台，適合把外套脫下來，把時間也脫下來。
+#福隆
+老|福隆便當一開始是賣給火車上的人吃的。1950 年代晚期，月台上就有人叫賣。|https://zh.wikipedia.org/wiki/福隆便當
+冷|自強號停福隆大約只有一分鐘。掏錢、找錢、遞便當，都得在這一分鐘裡完成。|http://www.epochtimes.com.tw/103/3095.htm
+冷|以前的車窗打得開，便當是從窗戶遞進去的。|https://travel.ettoday.net/article/1586528.htm
+老|也有人說，便當最早是替釣客準備的。湯麵不能帶去海邊，飯菜裝盒就可以。|https://uptogo.com.tw/%E7%BE%8E%E9%A3%9F/%E7%A6%8F%E9%9A%86%E4%BE%BF%E7%95%B6%E7%82%BA%E4%BB%80%E9%BA%BC%E6%9C%89%E5%90%8D%EF%BC%9F/
+老|2016 年底，月台上的叫賣聲停了。想吃，要自己走出車站買。|https://zh.wikipedia.org/wiki/福隆便當
+冷|最熱鬧的年代，福隆一天可以賣掉兩三千個便當。|https://uptogo.com.tw/%E7%BE%8E%E9%A3%9F/%E9%A3%9F%E5%93%81/%E7%A6%8F%E9%9A%86%E4%BE%BF%E7%95%B6%E7%82%BA%E4%BD%95%E6%9C%89%E5%90%8D%EF%BC%9F/
+老|福隆古時候叫「挖子澳」。「挖子」是臺語「轉彎」的意思，說的是海岸線。|https://ivynimay.blogspot.com/2011/05/1000521.html
+冷|福隆的沙子是金色的，它們從雙溪河上游一路漂下來，大多是石英。|https://www.e-info.org.tw/node/92086
+冷|這裡的沙會旅行。夏天的風把它們推出去，冬天的風又把它們送回來。|https://www.peopo.org/news/816190
+冷|沙灘前面是海，後面是河。同一片沙，一腳鹹水，一腳淡水。|https://www.necoast-nsa.gov.tw/Attraction-Content.aspx?a=193&l=1
+冷|通往沙灘的那座彎橋，名字叫「彩虹橋」。|https://www.necoast-nsa.gov.tw/Attraction-Content.aspx?a=193&l=1
+冷|福隆的沙又細又黏，加點水就站得住，所以全世界的沙雕師都來這裡。|https://zh.wikivoyage.org/wiki/福隆
+老|海水浴場 1926 年就開了，那時候叫「澳底海水浴場」。|https://ivynimay.blogspot.com/2011/05/1000521.html
+老|舊草嶺隧道 1924 年通車，是當時東南亞最長的鐵路隧道。|https://zh.wikipedia.org/wiki/舊草嶺隧道
+冷|舊草嶺隧道長 2167 公尺，騎腳踏車大約二十分鐘，走到一半就從新北到了宜蘭。|https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=A12-00050
+冷|〈丟丟銅仔〉唱的那個火車山洞，據說就是舊草嶺隧道。|https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=A12-00050
+冷|隧道兩頭寫的字不一樣。福隆這邊是「制天險」，很兇；石城那邊是「白雲飛處」，很溫柔。|https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=569841
+老|隧道 1985 年退休，2008 年又上班了。這次不載火車，改載腳踏車。|https://zh.wikipedia.org/wiki/舊草嶺隧道
+冷|騎在舊隧道裡，有時會聽到轟隆隆的聲音，那是隔壁新隧道的火車經過。|https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=A12-00050
+文|便當要在火車上打開才完整。少了窗外的海，味道就差一點。
+文|穿過很長的黑，海會突然在前面等你。
+文|鞋子裡的沙不用倒乾淨，回家還能想起今天。
+文|堆一座沙堡吧。不用留很久，浪也想玩。
+#彰化
+老|彰化的古名叫「半線」，來自住在這裡的原住民部落「半線社」，不是走到一半的意思。|https://www.chinatimes.com/realtimenews/20261215002963-260405
+老|1723 年設縣以後，這裡才改叫「彰化」。|https://www.chinatimes.com/realtimenews/20261215002963-260405
+冷|彰化是山線和海線會合的地方。兩條路分開走了一大段，在這裡又碰頭。|https://www.hucc-coop.tw/monthly/MONTHLY119/22255
+冷|火車頭也有旅館。跑累的火車頭會開進扇形車庫休息，一共有 12 個房間。|https://cmeyy.tw/blog/post/286360178
+老|扇形車庫 1922 年剛蓋好時只有 6 個房間，1933 年才加到 12 個。|https://biaolazylife.tw/roundhouse/
+冷|臺灣以前有六座扇形車庫，其他五座都拆了，只剩彰化這一座。|https://www.taiwan-panorama.com/Articles/Details?Guid=c106f22e-e4a3-459e-a6af-d740f7a1b94f
+老|1990 年代，這座車庫也差點被拆。是鐵道迷和當地人一起把它留下來的。|https://travel.line.me/article/T1irmb3css
+冷|蒸汽火車頭只習慣往前開，所以需要一個大轉盤，幫它轉身。|https://snowhy.tw/changhuastation/
+冷|以前那個大轉盤是用人推的，要四個人一起出力。|https://bookmarktrip.com/changhua-travel/city-roundhouse-station/
+冷|從空中看，扇形車庫像一片切好的鳳梨。|https://www.taiwan-panorama.com/Articles/Details?Guid=c106f22e-e4a3-459e-a6af-d740f7a1b94f
+冷|車庫屋頂那一排煙囪，是給蒸汽火車頭吐煙用的。|https://snowhy.tw/changhuastation/
+冷|車庫裡最老的住客是 CK101，1917 年出生，鐵道迷叫它「黑頭仔」。|https://cmeyy.tw/blog/post/286360178
+冷|「貓鼠麵」沒有貓也沒有老鼠。老闆個子小、動作快，綽號叫老鼠，臺語唸起來就像「貓鼠」。|https://web.ntnu.edu.tw/~499902091/Chunghua.html
+老|有一說，肉圓是水災時做出來的。有人把地瓜磨成粉，揉成粿，蒸給災民吃。|https://www.hucc-coop.tw/monthly/MONTHLY119/22255
+冷|彰化人吃爌肉飯不分時間，早餐、午餐、晚餐、消夜都找得到。|https://taiwan.net.tw/m1.aspx?keystring=&page=2&sno=0042291&uid=35
+冷|爌肉上插的那根竹籤不是裝飾，是怕滷到一半，皮和肉走散了。|https://taiwan.net.tw/m1.aspx?keystring=&page=2&sno=0042291&uid=35
+老|八卦山大佛 1961 年落成，坐在山上看著彰化平原，已經六十幾年了。|https://bookmarktrip.com/changhua-travel/city-buddha-landscape/
+老|八卦山以前叫「寮望山」，是登高望遠的地方。|https://bookmarktrip.com/changhua-travel/city-buddha-landscape/
+冷|八卦山上有條「溫泉路」。以前，這裡真的泡得到溫泉。|https://zh.wikivoyage.org/wiki/彰化
+文|火車頭也需要一張床。休息不是偷懶，是為了明天再出發。
+文|大佛看了那麼多年夕陽，還是每天都看。
+文|肉圓燙嘴的時候，就是最好吃的時候。
+文|山線和海線在這裡重逢。有些人也是，繞遠一點，還是會遇到。
+#左營
+老|左營站最早不叫左營。1900 年開張時叫「舊城」，因為旁邊就是一座老城。|https://zh.wikipedia.org/wiki/左營車站_(臺鐵)
+老|1949 年，車站才改名叫「左營」。|https://zh.wikipedia.org/wiki/左營車站_(臺鐵)
+冷|左營站當過一等大站。高鐵旁的「新左營」開張後，它一口氣降成簡易站。|https://bronto0809.pixnet.net/blog/post/348234872
+冷|別搞混了：高鐵在「新左營」，蓮池潭和老城這邊的才是「左營」。|https://blog.udn.com/Kevin218/171703168
+冷|2018 年，左營站搬到地下去了。|https://zh.wikipedia.org/wiki/左營車站_(臺鐵)
+老|「左營」這名字跟軍隊有關。一說是鄭成功時代，左路的軍營設在這裡。|https://bronto0809.pixnet.net/blog/post/348234872
+老|這座城本來是鳳山縣的縣城。後來縣城搬去現在的鳳山，它就成了「舊城」。|https://bronto0809.pixnet.net/blog/post/348234872
+冷|舊城的城門是用咾咕石砌的。那是海裡的珊瑚，變成了牆。|https://www.linego.me/news/7133
+老|現在看到的石頭城，是 1825 年蓋的。|https://www.linego.me/news/7133
+冷|北門的門口站著兩尊門神，直接塑在城牆上。臺灣的老城牆裡，只有這裡看得到。|https://khh.travel/zh-tw/travel/tour/140/
+冷|北門又叫「拱辰門」，說的是北極星。東門叫「鳳儀門」，盼著鳳凰飛來。|https://khh.travel/zh-tw/travel/tour/140/
+冷|走龍虎塔有規矩：從龍的嘴巴進去，從老虎的嘴巴出來。|https://www.linego.me/news/7133
+老|龍虎塔 1976 年完工。前幾年封起來整修，2025 年才又張開嘴巴。|https://www.linego.me/news/7133
+老|龜山原本是一整隻。1930 年代開了一條路穿過去，從此分成大龜山和小龜山。|https://dntwguy.pixnet.net/blog/posts/12226500490
+冷|現在有一條空中步道，把分開的大小龜山又連了起來。|https://dntwguy.pixnet.net/blog/posts/12226500490
+冷|走在「見城之道」上，高度跟以前的城牆差不多。你看到的，就是守城士兵看到的。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%B7%A6%E7%87%9F%E5%93%AA%E8%A3%A1%E5%A5%BD%E7%8E%A9%EF%BC%9F/
+冷|左營有很多眷村，所以在高雄的大太陽下，也吃得到酸菜白肉鍋。|https://khh.travel/zh-tw/travel/tour/15/
+冷|高雄孔廟把整座蓮池潭，當成廟前的半月池。|https://everylittled.com/article/144162
+文|城牆老了，就讓樹靠著它睡。
+文|龍張著嘴不是要吃你，是等你把壞運氣留在裡面。
+文|傍晚的蓮池潭會把天空再放一次。
+文|舊城的舊，不是過時，是還在。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
