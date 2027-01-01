@@ -1066,4 +1066,66 @@ for(const b of `
 文|大家都走得很快，你可以走慢一點，幫他們看一下天空。
 文|路長一點也好，可以把今天想完，再上車。
 文|下班的月台上，每個人手上都提著一點點累，和一點點想家。
+#南港
+老|南港以前有一個停船的小港口，剛好在河的南邊，和汐止的「北港」對望。|https://www-ws.gov.taipei/001/Upload/public/Attachment/54101515550.pdf
+冷|南港的山上是包種茶的故鄉。一百多年前，兩個從福建來的人在這裡做出清香的茶。|https://smiletaiwan.cw.com.tw/article/4996
+老|聽說以前山的另一邊做的茶，要賣到國外，還會借用「南港」的名字。|https://vocus.cc/article/663c5ff2fd897800010c52a9
+冷|為什麼種滿桂花？因為以前流行把花香薰進茶裡，茶葉喝起來就有花的味道。|https://city.gvm.com.tw/article/84483
+冷|這裡的桂花一年四季都會開，又小又白，秋天的時候最香。|https://city.gvm.com.tw/article/84483
+老|山上有一位外號「桂花達人」的老闆，以前茶廠要桂花，大多去找他買。|https://city.gvm.com.tw/article/84483
+冷|走在桂花步道上，腳邊有黑黑的小石頭，那是以前挖煤留下來的。|https://city.gvm.com.tw/article/84483
+老|後來山下蓋了好多工廠，煙囪一支接一支，天空是黑的，大家就叫它「黑鄉」。|https://blog.udn.com/hw1123/6926271
+老|工廠慢慢搬走了。黑黑的天空不見了，以前的煙囪，現在變成高高的大樓。|https://blog.udn.com/hw1123/6926271
+冷|車站旁邊有一間「瓶蓋工廠」，以前酒瓶和汽水瓶上面的蓋子，很多都在這裡做。|https://www-ws.gov.taipei/001/Upload/public/Attachment/54101515550.pdf
+老|瓶蓋工廠差一點被拆掉，附近的人跑去求情，才把它和快兩百棵老樹留下來。|https://news.pts.org.tw/article/252021
+冷|工廠裡面藏著戰爭時候的防空洞，現在大家在裡面看展覽。|https://news.pts.org.tw/article/252021
+冷|山上有一棟很大的土角厝，用泥土做的磚蓋的，旁邊的老樟樹兩百多歲了。|https://blog.udn.com/hw1123/6926271
+冷|老樟樹的樹洞裡，住過貓頭鷹。|https://blog.udn.com/hw1123/6926271
+冷|捷運南港站的椅子做成小船的樣子，坐下來，就像在以前的渡船頭等船。|https://smiletaiwan.cw.com.tw/article/4996
+文|天空黑過，也還是會變藍。
+文|桂花開得很小聲，要走慢一點才聞得到。
+文|瓶蓋很小，可是少了它，氣泡就跑光了。
+文|有些香味，是花和茶一起等了一整晚才有的。
+#松山
+老|松山以前叫「錫口」。有人說是從原住民的話來的，意思是河轉彎的地方。|https://travel.yam.com/article/141105
+冷|捷運站的天花板上有一片會流動的光，像花也像水，名字就叫「河流彎曲之處」。|https://travel.yam.com/article/141105
+老|錫口靠著河，船多、人多、茶樓也多，熱鬧到有人叫它「小蘇州」。|https://travel.yam.com/article/141105
+老|傳說有一位和尚背著媽祖到處走，走到錫口，遇見好多同鄉，就決定留下來蓋廟。|https://www.taiwan.net.tw/m1.aspx?sno=0001090&id=227
+老|為了蓋這座廟，大家存錢存了十幾年，1753 年才開始動工。|https://www.taiwan.net.tw/m1.aspx?sno=0001090&id=227
+老|以前錫口有一位產婆叫杜玉娘，幫人接生從來不收錢。|https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=227
+冷|她過世以後，大家替她做了一尊像。別的廟都是十二位婆姐，只有這裡有十三位。|https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=227
+冷|廟的屋頂上有青龍。傳說青龍會管水，可以保護房子不會失火。|https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=227
+冷|廟門口的一對石獅子兩百多歲了，圓圓胖胖的，不像別的獅子那麼兇。|https://smiletaiwan.cw.com.tw/article/7206
+老|石獅子也走失過。修廟的時候被放在別的地方，後來才被找到，請回門口坐好。|https://us.trip.com/travel-guide/taipei/ciyou-temple-13425818/travel-image-110551643/
+冷|廟裡的虎爺由土地公照顧。據說牠是替神明跑腿的老虎，還有一點野，要有人看著。|https://www.taiwan.net.tw/m1.aspx?sNo=0001016&id=227
+老|火車還沒來的時候，挑夫會在廟門口等船，貨一到，就挑著走路去艋舺。|https://vocus.cc/article/6481eba4fd89780001f8e7fd
+老|河邊的生意變少以後，這條街安靜了好久，1987 年變成夜市，人又回來了。|https://travel.yam.com/article/141105
+冷|廟附近有一座會動的大時鐘，是跟日本的松山市交朋友做的，裡面有媽祖和千里眼。|https://travel.yam.com/article/141105
+老|松山以前有很多做磚的窯，用附近的黏土，一天可以做出快兩萬塊磚。|https://foreignersintaiwan.com/blog/monuments-to-taipeis-past-smokestacks
+冷|據說這裡的磚特別硬，總統府的牆上也有從這裡搬去的磚。|https://foreignersintaiwan.com/blog/monuments-to-taipeis-past-smokestacks
+文|對別人好的人，會被記得很久很久。
+文|河會轉彎，所以它才能經過這麼多人的家。
+文|走失的獅子都會回來，你丟掉的東西也許也會。
+文|夜市的燈亮起來，是在說：今天辛苦了，吃飽再走。
+#臺北
+老|現在的臺北車站，已經是第四代了。|https://www.cardu.com.tw/news/detail.php?ns_pk=30252&nt_pk=27
+老|第一代臺北車站是木頭蓋的，在大稻埕，清朝的時候就有了。|https://www.ctee.com.tw/news/20210224700230-431001
+老|第二代搬到現在的位置，是紅磚做的。一出門走到底，就是現在的臺灣博物館。|https://www.ctee.com.tw/news/20210224700230-431001
+老|以前和朋友約見面，都會說：「火車站前面的噴水池見。」|https://www.techbang.com/posts/86629-north-city-map-shuttle-time-taipei-station-where-we-walked
+冷|等人的時候，大家就數計程車。那時候計程車什麼顏色都有，紅色的最多。|https://www.techbang.com/posts/86629-north-city-map-shuttle-time-taipei-station-where-we-walked
+冷|大廳的地板一格黑、一格白。你看看，坐在地上的人，幾乎都選黑色的格子。|https://www.thenewslens.com/article/80974
+冷|有人真的去問為什麼。大家說：黑色看起來比較不髒，也比較不會被注意到。|https://www.thenewslens.com/article/80974
+冷|有一陣子，黑色的格子上貼滿了笑臉，白色的格子上寫著十種語言的「微笑」。|https://news.pts.org.tw/article/486681
+冷|地下街像一座大迷宮。有人只是要找一個出口，走了二十分鐘還沒走到。|https://city.gvm.com.tw/article/116977
+老|迷宮的轉角以前站著一個「鳥人」：女孩的身體，鳥的頭，手裡拿著一枝鉛筆。|https://city.gvm.com.tw/article/80904
+冷|鳥人的作品名字叫「夢遊」。她的鉛筆常常自己斷掉，到現在還不知道是誰弄的。|https://city.gvm.com.tw/article/80904
+老|鳥人在那裡站了十一年，大家都用她認路。2021 年她離開了，很多人又開始迷路。|https://city.gvm.com.tw/article/80904
+冷|日本來的旅客說，來臺北印象最深的不是小吃，是那個鳥人。|https://www.setn.com/news/133808
+冷|大廳有一座「嘟嘟鐘」，每到整點，小火車就會開出來，唱宜蘭的〈丟丟銅〉。|https://www.taipeitimes.com/News/lang/archives/2016/10/27/2003657978
+冷|車站附近的紅磚倉庫「臺北記憶倉庫」也搬過家，往東邊走了 51 公尺。|https://n.yam.com/Article/20210312195662
+冷|車站的屋頂是照著宮殿的樣子做的，中間還有一個天井，光可以照進大廳。|https://www.cardu.com.tw/news/detail.php?ns_pk=30252&nt_pk=27
+文|迷路的時候先不要急，這裡每個人都迷路過。
+文|有人剛到，有人要走，你站在中間，兩邊都可以說聲保重。
+文|最大的車站，也只是要送你去一個小小的家。
+文|坐黑色還是白色都可以，累了就先坐下來。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
