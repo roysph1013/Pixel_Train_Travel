@@ -14,6 +14,8 @@ GitHub Pages：<https://roysph1013.github.io/Pixel_Train_Travel/>（branch `main
 - `tunes.js` 25 首曲子的譜；`sound.js` 合成器與音效；`talk.js` 旅人臺詞；`facts.js` 由時刻表算出的小檔案
 - `stories.js` 查證後寫好的車站故事（一次做三站，進度在 `docs/車站故事進度.md`，用 `tools/add_stories.py` 加入）；沒寫到的站才用 `web.js` 找
 - `bag.js` 抽到站後選三張車票的過場、背包、說明書 `RULES`（兩版共用；規則改了要一起改說明書）
+- `data/` 車站資料庫：`stations-db.json`（240 站，含故事、來源、備用資料）和 `station-stories.csv`（Excel 可開）由 `tools/build_db.mjs` 產生，不要手改；`data/notes.txt` 放查到但沒寫成故事的資料。**要用車站資料先查這裡，有就不要重新上網查**
+- `tale.js` 收集冊的車站故事本（兩版共用，蓋過章才看得到）
 - `game.js` 火車大富翁的規則、任務與機會命運卡
 - `web.js` 維基百科與 OpenStreetMap；`route.js` 轉乘規劃
 - `trains.json`、`trains-meta.json` 由 `tools/update_trains.py` 產生，不要手改

@@ -5,7 +5,7 @@
 格式同 stories.js：「#站名」一行，之後每行「老|內容|網址」「冷|內容|網址」「文|內容」。
 任何一行格式不對就整批不寫入。
 """
-import json, pathlib, re, sys
+import json, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 read = lambda p: (ROOT / p).read_text(encoding="utf-8")
@@ -69,6 +69,7 @@ def main():
     write("sw.js", read("sw.js").replace("v" + ver, "v" + nv))
     md = re.sub(r"- \*\*[\d.]+\*\*：有專屬故事的車站[^\n]*\n", "", read("README.md"))
     write("README.md", re.sub(r"(## 版本紀錄\n\n)", lambda m: m.group(1) + f"- **{nv}**：{note}\n", md))
+    subprocess.run(["node", str(ROOT / "tools/build_db.mjs")], check=True)
     print(nv, {n: len(v) for n, v in new.items()}, f"完成 {len(done)}，剩 {left}")
     if rest:
         print("下一批：", "、".join(rest[0][1]))
