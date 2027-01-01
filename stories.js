@@ -394,4 +394,76 @@ for(const b of `
 文|草地這麼大，躺下來就是最好的位子。
 文|茶涼了也沒關係，山還在那裡，可以再泡一杯。
 文|騎腳踏車穿過綠色隧道，會以為自己也在長葉子。
+#集集
+老|「集集」怎麼來的有好幾種說法。有一種說，是原住民部落的名字，唸起來像「Chip Chip」。|https://uptogo.com.tw/%e6%ad%b7%e5%8f%b2/%e9%9b%86%e9%9b%86%e9%8e%ae%e5%9c%b0%e5%90%8d%e7%94%b1%e4%be%86%ef%bc%9f/
+冷|另一種說法更好記：要進山的人和貨都聚在這裡，聚著聚著，就成了「集集」。|https://uptogo.com.tw/%e6%ad%b7%e5%8f%b2/%e9%9b%86%e9%9b%86%e9%8e%ae%e5%9c%b0%e5%90%8d%e7%94%b1%e4%be%86%ef%bc%9f/
+老|清朝末年，這裡的樟腦賣到國外，據說最熱鬧的時候開了十三家樟腦館。|https://uptogo.com.tw/%e6%ad%b7%e5%8f%b2/%e9%9b%86%e9%9b%86%e9%8e%ae%e5%9c%b0%e5%90%8d%e7%94%b1%e4%be%86%ef%bc%9f/
+冷|集集以前有個外號叫「小洛陽」，因為做生意的人多，酒家也多。|https://uptogo.com.tw/%e6%ad%b7%e5%8f%b2/%e9%9b%86%e9%9b%86%e9%8e%ae%e5%9c%b0%e5%90%8d%e7%94%b1%e4%be%86%ef%bc%9f/
+老|集集線一開始不是給人坐的，是為了蓋日月潭的發電廠，載材料進山用的。|https://www.taiwannews.com.tw/zh/news/6389465
+老|發電廠的材料載完了，火車就改載香蕉和木頭下山。|https://www.taiwannews.com.tw/zh/news/6389465
+老|九二一地震後，老車站歪得很厲害，差點就被拆掉。有人看到報紙，立刻趕來勸大家留下它。|https://www.gvm.com.tw/article/7104
+老|為了救車站，鎮長開著小車沿街廣播，請大家一起來幫忙。|https://www.gvm.com.tw/article/7104
+冷|修車站的人在鐵路局翻出一張發黃的設計圖，連當年用的材料和價錢都寫在上面。|https://www.gvm.com.tw/article/7104
+冷|重建時，木頭一根一根拆下來整理，再裝回去。大約七成是原來的老木頭。|https://www.gvm.com.tw/article/7104
+老|集集線因為邊坡崩塌停了好幾年，2026 年 6 月 25 日才又能一路坐到車埕。|https://www.ctee.com.tw/news/20260903700001-430902
+冷|復駛那天，有人凌晨四點就起床，從新竹趕來搭第一班車。|https://www.taiwannews.com.tw/zh/news/6389465
+冷|綠色隧道長 4.5 公里，有上千棵老樟樹。火車就從樹的旁邊開過去。|https://www.ctee.com.tw/news/20260903700001-430902
+老|集集的山蕉以前從高雄港坐船去日本，據說還曾經送給天皇吃。|https://n.yam.com/Article/20191119427771
+冷|以前有句俗語說，穿西裝的人不一定有錢，打赤腳、沾滿香蕉汁的農夫才有錢。|https://n.yam.com/Article/20191119427771
+老|明新書院 1882 年蓋好，現在躲在永昌國小裡面，每年祭孔都在這裡。|https://travel.yam.com/article/126655
+老|武昌宮在地震時倒下，大家沒有把它清掉，留著當時的樣子，提醒後來的人。|https://www.taiwan.net.tw/m1.aspx?sno=0027025
+冷|鎮上有座公園，草地上停著真的戰車、戰鬥機，還有一艘登陸艇。|https://n.yam.com/Article/20191119427771
+冷|「十三目仔窯」以前是燒磚的地方。「目」就是窯的洞口。|https://www.taiwan.net.tw/m1.aspx?sno=0027025
+冷|這附近的淺山住著石虎。傍晚開車或騎車，記得放慢一點。|https://news.cnyes.com/news/id/6567921
+文|倒下過的車站，重新站好之後，看人的眼神好像更溫柔了。
+文|樟樹把太陽切成小小塊，一路撒在你的腳踏車上。
+文|小鎮不大，慢慢走也走得完。走完了，可以再走一次。
+文|買一根香蕉邊走邊吃，今天就有了集集的味道。
+#林鳳營
+老|三百多年前，鄭成功的部下林鳳將軍帶兵在這裡紮營，所以叫「林鳳營」。|https://smiletaiwan.cw.com.tw/article/3895
+冷|林鳳是一個人的名字，不是鳳凰，也不是牛奶的名字。|https://smiletaiwan.cw.com.tw/article/3895
+冷|新營、下營、柳營、林鳳營，附近好多「營」，都跟以前軍隊來種田有關。|https://smiletaiwan.cw.com.tw/article/3895
+老|林鳳營站 1901 年就開了，那時候縱貫線還沒有全部通車。|https://en.wikipedia.org/wiki/Linfengying_railway_station
+老|現在這棟白色木造站房，是 1933 年蓋的。|https://twtainan.net/en/attractions/detail/4706
+冷|有人說，車站的白漆一塊一塊剝落，看起來就像乳牛身上的花紋。|https://today.line.me/tw/v2/article/nJnWKq
+冷|保安、林鳳營、後壁，是南部縱貫線上三座白色的木造車站，可以一天看完。|https://today.line.me/tw/v2/article/GM5Q7y
+冷|站前有個圓環，中間站著一棵大榕樹。樹下常有人在下象棋。|https://today.line.me/tw/v2/article/nJnWKq
+老|這裡本來種田，1980 年代才開始養乳牛。有名的林鳳營牧場，是 1994 年成立的。|https://smiletaiwan.cw.com.tw/article/3895
+冷|冬天會變紅的那片落羽松，原本是牧場種來幫乳牛擋病菌的。|https://smiletaiwan.cw.com.tw/article/3895
+老|站前的舊倉庫沒人用了，榕樹就住了進去，變成一間樹屋。|https://smiletaiwan.cw.com.tw/article/3895
+冷|樹屋的牆上畫著稻子、乳牛和荷葉，還有林鳳營從以前到現在的年表。|https://smiletaiwan.cw.com.tw/article/3895
+老|車站旁的故事館，以前是鐵路工人住的日式房子，2016 年才整修好。|https://smiletaiwan.cw.com.tw/article/3895
+冷|走十五分鐘有一片蓮花池，還種了葉子很大的大王蓮。|https://smiletaiwan.cw.com.tw/article/3895
+冷|牧場的公牛有名字，母牛多半是編號。因為公牛少，取名字才好記牠的血統。|https://today.line.me/tw/v2/article/gJ7x5N
+冷|牛的大便也有用。林鳳營牧場拿它產生沼氣來發電，給牧場自己用。|https://today.line.me/tw/v2/article/gJ7x5N
+冷|有人在站前的雜貨店找不到老闆，遠遠聽到一聲：「錢放桌上就好！」|https://today.line.me/tw/v2/article/nJnWKq
+文|木頭長椅坐起來硬硬的，卻讓人不想站起來。
+文|小時候喝過的名字，原來真的有一個車站。
+文|火車不常來。剛好，可以把風聽完。
+文|榕樹等了一輩子，從來不問誰晚回家。
+#保安
+老|保安站以前叫「車路墘」。「墘」是旁邊的意思，車路墘就是大路邊。|https://today.line.me/tw/v2/article/GM5Q7y
+老|1962 年，車站改名叫「保安」，名字取自當地的保安宮。|https://goteamjosh.com/blog/baoeki
+冷|保安宮其實離隔壁的仁德站比較近，名字卻給了這一站。|https://goteamjosh.com/blog/baoeki
+冷|一張從永康到保安的車票，把兩個站名合起來讀，就成了「永保安康」。|https://news.pts.org.tw/article/465676
+冷|2001 年，大家都跑來買這張車票，車站一天的人數多了好幾倍。|https://goteamjosh.com/blog/baoeki
+冷|那一年，吳宗憲也唱了一首〈永保安康〉，音樂錄影帶就在這座車站拍。|https://www.twtainan.net/en/attractions/detail/4571
+冷|2022 年 11 月 11 日那張，日期印著七個 1。臺鐵準備了五萬張，天還沒亮就有人排隊。|https://news.pts.org.tw/article/608289
+冷|2020 年開賣紀念套票時，隊伍排了大約八百公尺，前一晚就有人來佔位子。|https://news.pts.org.tw/article/465676
+老|車站 1900 年就開了，是臺南通到高雄那一天，一起開門的七個車站之一。|https://roc-taiwan.org/jp_ja/album/17/photo/23784.html
+老|後來附近蓋了糖廠，車站就往北搬了一公里半，好讓載糖的火車方便一點。|https://www.gvm.com.tw/article/36737
+冷|車站原本的舊址也沒有浪費。2014 年，那裡又蓋了新的仁德站。|https://goteamjosh.com/blog/baoeki
+冷|仁德站其實在保安里。所以在地人開玩笑說：「仁德在保安。」|https://today.line.me/tw/v2/article/GM5Q7y
+冷|站房用的是阿里山的檜木，屋頂鋪著日本來的黑瓦。|https://today.line.me/tw/v3/article/GM5Q7y
+冷|站旁有「保安三寶」：七里香、棕櫚和木麻黃。牌子上寫，它們 1909 年就種下了。|https://goteamjosh.com/blog/baoeki
+冷|月台上有些椅子，是用退休的枕木做的。|https://today.line.me/tw/v2/article/GM5Q7y
+老|站前的公車轉運站，以前是一間派出所。|https://smiletaiwan.cw.com.tw/article/4232
+老|2005 年，打鼓的「十鼓」接手荒廢的老糖廠，鼓聲一響，廠房又熱鬧起來。|https://supertaste.tvbs.com.tw/travel/311158
+冷|以前裝糖蜜的大鐵桶，現在有的變成咖啡館，可以坐在裡面喝咖啡。|https://smiletaiwan.cw.com.tw/article/4232
+冷|附近的虎山沒有老虎，倒是有一條「龍貓隧道」，樹長得很整齊。|https://smiletaiwan.cw.com.tw/article/4232
+冷|奇美博物館就在附近，走路也到得了。一站看老車站，一站看歐洲雕像。|https://travel.yam.com/article/112766
+文|有人買這張票不為了去哪裡，只想把平安交給另一個人。
+文|對號車從這裡呼嘯而過，只有慢車知道它的好。
+文|把想念的人的名字，寫在車票背面吧。
+文|木頭記得很多人的腳步，你的也會留下來。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
