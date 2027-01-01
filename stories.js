@@ -828,4 +828,74 @@ for(const b of `
 文|地球在這裡慢慢靠近，你也可以慢慢靠近一個人。
 文|吃完麵再出發，路就會短一點。
 文|舊鐵路沒有火車了，可是風還是照著時刻表來。
+#合興
+老|1960 年，高中生曾春兆睡過頭，火車走了。他想到今天要月考，就沿著鐵軌追上去。|https://news.tvbs.com.tw/life/321846
+冷|他追了大約兩公里，在下一站九讚頭追上了。因為火車頭要去水泥廠拉車，會停一下。|https://news.tvbs.com.tw/life/321846
+老|他怕留級，有個原因：火車上認識的那個女孩，是隔壁學校的第一名。|https://blog.udn.com/ll38/4301749
+老|追火車的男孩和第一名的女孩，後來結婚了。|https://blog.udn.com/ll38/4301749
+老|很多年後，臺鐵想廢掉這一站。當年的男孩和女孩一起回來，把車站認養下來。|https://travel.yam.com/article/122502
+冷|「愛情車站」不是先想出來的廣告，是因為真的有這一對夫妻。|https://travel.yam.com/article/122502
+老|這裡以前叫「十分寮」，是山裡的人砍樟樹、做樟腦的地方。|https://blog.udn.com/ll38/4301749
+老|車站 1950 年底開始有火車，那時主要是為了運水泥。|https://blog.udn.com/ll38/4301749
+冷|別看它小，最忙的時候，有十五個人在這裡上班。|https://blog.udn.com/ll38/4301749
+老|水泥廠停工以後，這裡不用再運貨，車站就慢慢安靜下來了。|https://blog.udn.com/ll38/4301749
+冷|車站在斜坡上，火車停不穩，所以旁邊另外鋪了一條平平的鐵軌，讓火車退進去。|https://blog.udn.com/ll38/4301749
+冷|這種要倒車進站的車站很少見，阿里山的火車爬山也是用差不多的辦法。|https://blog.udn.com/ll38/4301749
+冷|作業室旁邊有一整排、十四支扳鐵軌的把手。以前火車走哪一邊，都靠人用力扳。|https://blog.udn.com/ll38/4301749
+冷|曾先生替車站的九棵龍柏都取了名字。小朋友記得住，他就送禮物。|https://news.tvbs.com.tw/life/321846
+老|有人問他為什麼對車站這麼熟。他說，內灣線好像是為他蓋的。|https://news.tvbs.com.tw/life/321846
+冷|這一兩年管理的人離開了，草長得比較高，愛心也舊了，但是火車還是會停。|https://udn.com/news/story/7324/9640612
+文|有些車會走掉，有些人會等你。
+文|如果你也有想追的事，今天就先跑一小段。
+文|喜歡一個人，就是願意為了同一班車早起。
+文|草長高了也沒關係，故事還站在月台上。
+#橋頭
+老|橋頭以前叫「橋仔頭」，意思很簡單，就是橋的那一頭。|https://supertaste.tvbs.com.tw/amp/food/312655
+老|老街一開始只有幾間小店，所以叫「小店仔街」。|https://www.thenewslens.com/article/88668
+老|臺灣第一間用機器做糖的工廠，1901 年在這裡動工，和車站是同一年。|https://uptogo.com.tw/?p=440472
+冷|糖廠本來想蓋在麻豆。因為橋頭有水、有鐵路，離港口又近，才改到這裡。|https://uptogo.com.tw/?p=440472
+冷|糖廠的老辦公室看起來很優雅，屋頂的矮牆卻藏著小方洞，是用來伸出槍的。|https://uptogo.com.tw/?p=440472
+冷|載甘蔗的小火車叫「五分車」，因為它的鐵軌寬度，大約只有標準鐵軌的一半。|https://uptogo.com.tw/?p=440472
+老|糖廠裡有一尊黑色的觀音，1902 年就來了，是照著日本奈良一座古寺的觀音做的。|https://uptogo.com.tw/?p=440472
+冷|據說觀音本來是金色的。廠裡有銅被偷走，大家怕祂也不見，就把祂塗黑了。|https://uptogo.com.tw/?p=440472
+冷|做糖剩下的糖蜜，還能變成酒精。1908 年，這裡就有工廠專門做這件事。|https://uptogo.com.tw/?p=440472
+老|戰爭的時候，酒精可以當燃料，所以糖廠也變成被轟炸的目標，廠裡留著防空洞。|https://uptogo.com.tw/?p=440472
+冷|糖廠裡以前有一座神社。現在神社不見了，兩隻石頭狛犬還守在那裡。|https://uptogo.com.tw/?p=440472
+老|機器在 1990 年代末停了。工廠沒有拆，巨大的機器還留在原來的地方。|https://smiletaiwan.cw.com.tw/article/4425
+冷|糖廠的老辦公室把地板架高，讓風從底下吹過去，是以前沒有冷氣的辦法。|https://smiletaiwan.cw.com.tw/article/4425
+老|糖廠的小孩以前搭運糖的小火車去上學，手上常常還拿著一枝冰。|https://smiletaiwan.cw.com.tw/article/4425
+冷|糖廠有一種紅豆酵母冰，第一口有點怪，第二口就懂了。|https://smiletaiwan.cw.com.tw/article/4425
+老|以前種甘蔗的人會說：「第一憨，種甘蔗給會社磅。」意思是，秤多重都是別人說了算。|https://ir.lib.nycu.edu.tw/handle/11536/34619?locale=en
+冷|在橋頭，臺鐵、捷運和糖廠的小火車會碰在一起，三種火車，三種大小。|https://smiletaiwan.cw.com.tw/article/7235
+冷|隔壁的捷運橋頭糖廠站有一位貓站長，名字叫「蜜柑」。|https://smiletaiwan.cw.com.tw/article/7235
+冷|天氣好的中午抬頭看看，有時候會看到大冠鷲在糖廠上面慢慢繞圈。|https://smiletaiwan.cw.com.tw/article/7235
+老|日本時代的舊車站還在，就在新車站旁邊，退休以後變成一間小小的展覽館。|https://roc-taiwan.org/jp_ja/album/17/photo/23746.html
+文|過了橋，日子就變甜一點。
+文|機器睡著了，糖的味道還醒著。
+文|小火車開得很慢，因為它知道沿路都值得看。
+文|走累了就吃一枝冰，今天的煩惱會先融化。
+#高雄
+老|以前要去臺北讀書的年輕人，都要先來這裡擠火車。|https://news.pts.org.tw/article/732868
+老|老車站 1941 年啟用。屋頂像皇帝戴的帽子，所以大家叫它「帝冠車站」。|https://www.chinatimes.com/realtimenews/20210920000002-260421
+冷|退後幾步再看一次，整座老車站的樣子，很像一個「高」字。|https://news.pts.org.tw/article/490252
+老|2002 年，鐵路要搬到地下，老車站擋在路中間。大家捨不得拆，決定把它整座搬走。|https://tcmb.culture.tw/zh-tw/normal01/678
+冷|老車站重 2500 噸，卻被推著走了 82.6 公尺，像穿上溜冰鞋一樣。|https://tcmb.culture.tw/zh-tw/normal01/678
+冷|搬家的時候，它一小時只走 60 公分，比蝸牛還慢。|https://news.pts.org.tw/article/490252
+老|離開的那一晚，很多人唱著《再會啦！車站》，送走最後一班車。|https://www.chinatimes.com/realtimenews/20210920000002-260421
+老|左營高中舞蹈班在老車站前跳舞送它。十九年後它要回來，同一支舞又跳了一次。|https://news.pts.org.tw/article/541185
+冷|回家比離家更難。要先用 47 支千斤頂，把車站慢慢抬高將近四公尺，才能往回推。|https://news.pts.org.tw/article/525779
+冷|抬高的時候，還要用電腦盯著，每個角落都要一樣高，老車站才不會受傷。|https://news.pts.org.tw/article/525779
+老|2021 年 9 月，離家十九年的老車站，終於回到中山路的正前方。|https://news.pts.org.tw/article/546445
+冷|站前有一隻紅鯉魚，代表這裡的老地名「大港埔」。老車站搬家，牠也跟著搬。|https://news.ltn.com.tw/news/life/breakingnews/3646434
+冷|老車站的磚和瓦是特別訂做的，外面買不到，所以修起來很花時間。|https://news.pts.org.tw/article/732868
+老|老車站不當車站以後，做過「高雄願景館」，也當過鐵路的展覽館。|https://newtalk.tw/news/view/2021-02-23/540401
+冷|新車站是荷蘭的建築師設計的，衛武營也是他們的作品。|https://travel.yam.com/article/108098
+冷|設計的人說，臺灣人有大事都在廟口，所以他想把車站也做成一個「廟口」。|https://www.thenewslens.com/article/41758
+冷|抬頭看看，天花板上一片一片白白的，是設計師放在車站裡的雲。|https://smiletaiwan.cw.com.tw/index.php/article/7821
+冷|那片雲的上面是一座長長的花園，叫「高雄綠之丘」，可以騎腳踏車從車站頭上過去。|https://smiletaiwan.cw.com.tw/index.php/article/7821
+冷|火車 2018 年搬到地下。以前被鐵路分成兩邊的城市，終於連在一起了。|https://travel.yam.com/article/108098
+文|連車站都能搬走再回來，人也可以。
+文|港都的風很大，正好把不開心吹走。
+文|每個離開的人，都把一點點自己留在月台上。
+文|你不用走很快，老車站一小時也才走六十公分。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
