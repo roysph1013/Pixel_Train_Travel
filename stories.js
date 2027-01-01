@@ -1411,4 +1411,61 @@ for(const b of `
 文|跑了很遠的火車，也要有人問它：哪裡痛？
 文|人很少的晚上，車站還是會把燈開好。
 文|退休以後不跑了，也可以變成別人的家。
+#北湖
+冷|其實新竹沒有一個地方叫「北湖」。車站蓋在湖口的北邊，就叫北湖。|https://bronto0809.pixnet.net/blog/posts/13334058962
+冷|本來要叫「北湖口」，後來覺得太長，少唸一個字比較順口。|https://journey.tw/beihu-station/
+老|這塊地方的老名字叫「張屋」，以前大家都用它來認路。|https://bronto0809.pixnet.net/blog/posts/13334058962
+老|北湖站 2012 年才開門。本來只是讓火車排隊進工廠的地方，後來想，乾脆也讓人搭車。|https://tyaward.com.tw/%E6%97%85%E9%81%8A/%E5%8C%97%E6%B9%96%E6%98%AF%E5%93%AA%E4%B8%80%E7%AB%99/
+冷|要去旁邊基地修理的火車，會先在這裡停一下，像在醫院門口等叫號。|https://journey.tw/beihu-station/
+冷|別的車站是爬上去買票，這裡是走下去。車站藏在鐵軌的下面。|https://home.gamer.com.tw/artwork.php?sn=4580536
+冷|它的屋頂是一個大大的半圓，像一隻烏龜殼，蓋住整個月臺。|https://jp-shitman.blogspot.com/2012/11/blog-post_3.html
+冷|屋頂上有 396 片太陽能板。白天曬太陽，曬到的電就拿來開燈、吹冷氣。|http://trstour.com/bei-hu.htm
+冷|屋頂中間開了一個洞，光會從那裡掉進來，走在地下也不會黑黑的。|https://journey.tw/beihu-station/
+冷|有人來這裡玩，說車站種了好多樹，樹比人還多。|https://home.gamer.com.tw/artwork.php?sn=4580536
+冷|走道的牆上掛過大學生畫的作品，因為大學就在車站旁邊，走幾分鐘就到。|https://home.gamer.com.tw/artwork.php?sn=4580536
+冷|北邊的新富站只離這裡 1.5 公里，火車才剛坐好就到了。|https://tyaward.com.tw/%E6%97%85%E9%81%8A/%E5%8C%97%E6%B9%96%E6%98%AF%E5%93%AA%E4%B8%80%E7%AB%99/
+文|沒有名字的地方，火車來了，就有名字了。
+文|往下走也可以看到光，不用急著爬上去。
+文|曬過太陽的屋頂，晚上會記得把燈打開。
+#湖口
+老|相傳這裡很久以前是一座大湖，水乾了變成陸地，這裡剛好是湖的嘴巴，就叫湖口。|https://www.cw.com.tw/article/5116390
+冷|也有人說，湖口的舊名是「大窩口」。客家話的「窩」，就是低低的山谷。|https://blog.udn.com/jkt19813/49738665
+老|湖口最早的車站不在這裡，在老街那邊。1893 年火車第一次開到那裡。|https://smiletaiwan.cw.com.tw/article/584
+老|那時候一天只有六班車，坐車的人加起來大約四百個。|https://smiletaiwan.cw.com.tw/article/584
+老|後來因為那段路太陡，火車不好走，1929 年車站就搬到現在的地方。|https://www.cw.com.tw/article/5116390
+老|車站一搬走，熱鬧的街突然安靜了。大家從此分成「老湖口」和「新湖口」。|https://city.gvm.com.tw/article/114715
+冷|因為變安靜，沒有人急著拆房子蓋新的，整條紅磚老街反而留了下來。|https://blog.udn.com/jkt19813/49738665
+冷|老街三百公尺長，兩邊站著兩百多間紅磚房，騎樓比別的老街寬，可以慢慢走。|https://smiletaiwan.cw.com.tw/article/584
+冷|老街的一頭是教堂，另一頭是廟，兩邊天天互相看著對方。|https://smiletaiwan.cw.com.tw/article/584
+老|那座教堂是一位義大利神父到處募款蓋的，就蓋在以前火車站的位置。|https://blog.udn.com/jkt19813/49738665
+冷|教堂裡有三十六塊彩色玻璃，還有一本把客家話變成英文的字典。|https://www.cw.com.tw/article/5003099
+冷|聖誕節的時候，老街會有聖誕老公公出來舞龍，一邊舞一邊發糖果。|https://smiletaiwan.cw.com.tw/article/584
+冷|別的地方三月迎媽祖，湖口正月就去接祂。大家把菜擺在路邊，請路過的人一起吃。|https://smiletaiwan.cw.com.tw/article/584
+老|老街是羅家的人帶頭蓋起來的。他們送地蓋廟，還給來開店的人很好的條件。|https://blog.udn.com/jkt19813/49738665
+冷|老街有一臺賣芋泥的三輪車，掛著一個小鐘。找不到老闆，就敲一下鐘。|https://supertaste.tvbs.com.tw/food/357734
+老|現在老街後面的高速公路，就是以前火車走的路。|https://blog.udn.com/jkt19813/49738665
+文|被忘記了一陣子，才有機會完整地留下來。
+文|湖水不在了，風還是從湖的嘴巴吹進來。
+文|教堂和廟都在，你想對誰說話都可以。
+文|火車不來了，街還是把燈籠掛好。
+#新豐
+老|聽說三百多年前，有一艘荷蘭人的船在海上出事，停到這裡。|https://bronto0809.pixnet.net/blog/posts/13334924804
+老|附近的人看到船上的人頭髮紅紅的，嚇了一跳，就把這裡叫做「紅毛港」。|https://bronto0809.pixnet.net/blog/posts/13334924804
+冷|新豐鄉以前真的叫「紅毛鄉」，1956 年才改名，希望每年都大豐收。|https://bronto0809.pixnet.net/blog/posts/13334924804
+老|車站最早叫「鳳山崎」。崎就是很陡的山坡，旁邊有一座小山叫鳳山。|https://bronto0809.pixnet.net/blog/posts/13334924804
+冷|清朝的時候，火車站不叫車站，叫「火車碼頭」，好像火車是一艘船。|https://gmpm11.pixnet.net/blog/posts/8033657940
+老|後來車站換過好多名字：鳳山崎、大曲、山崎，最後才叫新豐。|https://gmpm11.pixnet.net/blog/posts/8033657940
+冷|鄉的名字改好了，車站卻晚了十多年才跟著改，有一陣子兩個名字對不起來。|https://gmpm11.pixnet.net/blog/posts/8033657940
+冷|車站剛好站在兩個鄉的中間，前門是新豐，後門走出去就是湖口。|https://forum.gamer.com.tw/C.php?bsn=60586&snA=276
+冷|舊車站沒有拆掉，變成一間咖啡店。坐在裡面，可以看火車從窗外開過去。|https://today.line.me/tw/v3/article/ljRBgk
+老|傳說有一艘沒有人的船漂到紅毛港，船上坐著王爺的神像。|https://city.gvm.com.tw/article/115996
+冷|那艘船上還裝滿了食物和木頭，好像早就準備好要蓋廟。大家就蓋了「池和宮」。|https://city.gvm.com.tw/article/115996
+冷|海邊有一片紅樹林，兩種樹混在一起長，這在北臺灣很少見。|https://smiletaiwan.cw.com.tw/article/1906
+冷|樹長得太密，走道變成綠色的山洞，大家叫它「龍貓隧道」。|https://supertaste.tvbs.com.tw/travel/344264
+冷|泥巴裡住著招潮蟹和彈塗魚。一個揮著大手，一個明明是魚，卻喜歡在地上跳。|https://smiletaiwan.cw.com.tw/article/1906
+冷|新豐的西瓜、香瓜和鴨蛋很有名，這裡還辦過西瓜節。|https://today.line.me/tw/v3/article/ljRBgk
+文|漂了很遠的船，靠岸的地方就是家。
+文|名字換了四次，火車每次都還是找得到你。
+文|退潮以後，泥巴裡的小生命才開始忙。
+文|有些魚不想一直游，也可以上來走一走。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
