@@ -615,4 +615,76 @@ for(const b of `
 文|綠川慢慢流，流過趕車的人，也流過剛到的你。
 文|下雨也沒關係，買一塊太陽餅，就有太陽了。
 文|有些再見不用說出口，車站都替你記著。
+#三義
+老|三義以前叫「三叉河」，因為幾條溪在這裡碰頭，從上面看像一把叉子。|https://uptogo.com.tw/?p=479734
+冷|1953 年，大家覺得「叉」字不好聽，就換成長得很像的「義」，才有了現在的名字。|https://uptogo.com.tw/?p=479734
+冷|「叉」和「义」只差一點點，而「义」就是「義」的簡單寫法。改名等於只移動了一點。|https://city.gvm.com.tw/article/130105
+冷|三義又叫「霧都」。每年十一月到隔年三月，最容易走進霧裡。|https://city.gvm.com.tw/article/130105
+老|一百多年前，客家人來這裡開墾，靠山上的樟樹做樟腦過生活。|https://city.gvm.com.tw/article/130105
+老|傳說三義木雕是從一隻雞開始的。吳進寶挑著雞回家，撿了塊枯木放另一頭，才挑得平。|https://uptogo.com.tw/?p=479737
+老|吳進寶把撿來的枯木磨亮擺在家裡，日本朋友看了很喜歡，出錢買走，木雕生意就開始了。|https://uptogo.com.tw/?p=479737
+冷|最早的三義木雕，用的是做樟腦剩下、沒人要的樹頭和樹根。|https://uptogo.com.tw/?p=479737
+冷|1918 年，三義第一家木雕工廠登記在一個七歲小孩的名下，他是吳進寶的兒子。|https://uptogo.com.tw/?p=479737
+老|以前的火車要爬過勝興才能南下。那裡海拔四百零二公尺，是西部鐵路最高的地方。|https://n.yam.com/Article/20180625141501
+冷|勝興車站是木造的老房子，據說整棟沒有用到一根鐵釘。|https://smiletaiwan.cw.com.tw/article/632
+冷|勝興以前叫「十六份」，因為那裡有十六座煮樟腦的灶。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E4%B8%89%E7%BE%A9%E7%9A%84%E7%94%B1%E4%BE%86%EF%BC%9F/
+老|舊山線 1908 年完工，1998 年退休。火車改走新路，把山裡的風景留給了後來的人。|https://today.line.me/tw/v2/article/7jY0eZ
+冷|舊山線的鐵軌現在給「鐵道自行車」跑。坐在上面，可以慢慢穿過老隧道。|https://today.line.me/tw/v2/article/7jY0eZ
+老|龍騰斷橋 1907 年蓋好，1935 年的大地震後不能再走火車，就在旁邊另外蓋了一座。|https://udn.com/news/story/120910/9524730
+冷|斷橋的紅磚是用石灰、糯米和黑糖黏起來的，所以也有人叫它「糯米橋」。|https://uptogo.com.tw/?p=642715
+冷|龍騰斷橋有將近十層樓高，本來的名字叫「魚藤坪橋」。|https://udn.com/news/story/120910/9524730
+冷|火炎山沒有火。紅色的土崩下來，遠遠看像一團燒起來的火。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E4%B8%89%E7%BE%A9%E7%9A%84%E7%94%B1%E4%BE%86%EF%BC%9F/
+冷|關刀山的名字，是因為山的樣子像關公手上那把大刀。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E4%B8%89%E7%BE%A9%E7%9A%84%E7%94%B1%E4%BE%86%EF%BC%9F/
+冷|2016 年，三義成為「國際慢城」。走得慢，在這裡是一件得獎的事。|https://smiletaiwan.cw.com.tw/article/2501
+文|霧來的時候不用急著看風景，霧就是風景。
+文|一塊沒人要的木頭，只要遇見對的人，就會變成寶貝。
+文|橋斷了，可是每天還是有很多人來看它。
+文|新的鐵路比較快，老的鐵路比較會說故事。
+#追分
+老|「追分」本來跟分數沒有關係，它是日文「岔路口」的意思。|https://kidsfun.tc.edu.tw/export/sites/TCKids/themeArea/bilingualCity/route05/content03/index.html
+冷|為什麼叫岔路口？因為鐵路在這裡分成兩邊，一邊去彰化，一邊去成功。|https://newtalk.tw/news/view/2017-05-20/87181
+冷|從追分到成功只有一站，這張車票就叫「追分成功」。|https://newtalk.tw/news/view/2017-05-20/87181
+冷|「分」和「婚」聽起來有點像。所以也有人買這張票來「追婚成功」。|https://newtalk.tw/news/view/2017-05-20/87181
+冷|日本也有追分車站，北海道、秋田、三重、滋賀都有。可是他們沒有「成功」站。|https://www.tsunagujapan.com/zh-hant/japan-taiwan-station-with-same-name/
+老|追分站 1922 年和海線一起開門，木造的站房到現在還在用。|https://goteamjosh.com/blog/oiwake
+冷|談文、大山、新埔、日南、追分，這五座木造老站合起來叫「海線五寶」，追分在最南邊。|https://blog.udn.com/Kevin218/181125381
+冷|找找看牆上圓圓的小窗，它叫「牛眼窗」，是海線老車站的記號。|https://blog.udn.com/Kevin218/181125381
+冷|車站門口貼著對聯：「追時追刻在追分，分秒必爭到成功」。|https://newtalk.tw/news/view/2017-05-20/87181
+冷|走廊柱子的上面分成兩邊，像一個「ㄚ」字，幫屋頂撐著，也幫你擋雨。|https://kidsfun.tc.edu.tw/export/sites/TCKids/themeArea/bilingualCity/route05/content03/index.html
+冷|剪票口旁邊有個木柵門，形狀像日文的「円」字，就是錢的意思。|https://goteamjosh.com/blog/oiwake
+老|追分到成功這一小段鐵路，1987 年停過載客，十年後才又開給大家坐。|https://goteamjosh.com/blog/oiwake
+冷|這段路大約兩公里，很短，卻把海線和山線牽在一起。|https://goteamjosh.com/blog/oiwake
+冷|買車票可以請站員印上考試那天的日期，讓好運準時到。|https://blog.udn.com/Kevin218/181125381
+冷|站外有一座許願池，旁邊站著兩位拿毛筆的石頭老先生。|https://blog.udn.com/Kevin218/181125381
+老|以前的車票是厚紙卡，放在木櫃的小格子裡。站員抽一張，喀一聲，就印上日期。|https://smiletaiwan.cw.com.tw/article/151
+冷|附近還有一張好運車票叫「慶中臺大」，是從大慶坐到臺中。|https://smiletaiwan.cw.com.tw/article/151
+老|往北一站是大肚，那裡的磺溪書院有一百三十多年了，以前的人就在那裡讀書考試。|https://newtalk.tw/news/view/2017-05-20/87181
+文|站在岔路口也不用怕，兩邊都有火車會來。
+文|分數會忘記，陪你來買車票的人不會。
+文|成功就在下一站。不過，這一站也很好看。
+文|想追的東西先放一下，坐在木椅上吹吹風。
+#竹田
+老|竹田以前叫「頓物」，是客家話「堆東西」的意思。|https://smiletaiwan.cw.com.tw/article/2629
+老|夏天溪水漲起來，載米的小船走不了，就把米先放在這裡，等水退了再走。|https://www.chinatimes.com/realtimenews/20201213000020-260405
+老|1919 年設站時叫「頓物驛」，隔年就改名叫竹田。|https://www.chinatimes.com/realtimenews/20201213000020-260405
+冷|會改叫竹田，是因為當時想在這裡種竹子，剛好日本也有一個地方叫竹田。|https://www.chinatimes.com/realtimenews/20201213000020-260405
+老|以前這裡是南部的大米倉，一袋一袋的米，都從這座小車站坐火車出發。|https://news.ltn.com.tw/news/Pingtung/paper/1747834
+老|老車站現在的樣子，是 1939 年擴建以後留下來的。|https://www.mirrormedia.mg/story/20260531tour002
+冷|老車站旁邊有澡堂和水井。以前的火車燒煤炭，站務人員下班全身黑，要先洗澡。|https://www.chinatimes.com/realtimenews/20201213000020-260405
+冷|老車站的牆壁裡面藏著竹子，是先編好，再糊上泥巴做成的。|https://www.chinatimes.com/realtimenews/20201213000020-260405
+冷|低低的售票口、放行李的房間、手寫的時刻表，都還留在老車站裡。|https://smiletaiwan.cw.com.tw/article/2629
+老|老車站曾經差點被拆掉，是在地人努力爭取，才留了下來。|https://news.ltn.com.tw/news/life/breakingnews/2788843
+冷|現在的火車走在高架上。下車往下看，老車站就在樹旁邊等你。|https://www.chinatimes.com/realtimenews/20201213000020-260405
+老|1943 年，日本軍醫池上一郎來到竹田。當地流行瘧疾，他拿藥幫大家看病，不收錢。|https://trafficnews.jp/post/136426/2
+冷|池上醫生本來不會騎腳踏車，來竹田才學會。學會以後，就天天騎著在村裡轉。|https://www.nippon.com/hk/japan-topics/g00819/
+冷|小朋友向池上醫生敬禮，他也會很認真地回一個禮。|https://www.nippon.com/hk/japan-topics/g00819/
+老|池上醫生回日本後，還是把竹田當成第二個故鄉，送來了五千本書。|https://www.nippon.com/ja/japan-topics/g00819/
+冷|大家用那些書開了一間圖書館，選在他生日那天開門，叫「亞細亞最南端的日文圖書館」。|https://www.nippon.com/hk/japan-topics/g00819/
+冷|2026 年，車站旁的老倉庫重新開門，用回了最早的名字「頓物驛」，還可以住一晚。|https://www.mirrormedia.mg/story/20260531tour002
+冷|附近的醬油工廠賣一種冰淇淋，淋的是醬油，甜甜鹹鹹的。|https://blog.udn.com/viki021013/37273587
+老|有位鄉長小時候跟阿婆坐火車坐過頭，到了潮州。沒有電話，只能等認識的人來幫忙。|https://www-ws.gov.taipei/001/Upload/380/relfile/53194/8257033/746f2678-c740-4bdf-beef-6212e620e099.pdf
+文|這裡以前堆米，現在可以堆一點點時間。
+文|水還沒退的時候，就先停下來吧。以前的船也是這樣。
+文|對一個地方好，那個地方會記得你很久很久。
+文|老車站不再賣票了，坐下來的人卻比以前更久。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
