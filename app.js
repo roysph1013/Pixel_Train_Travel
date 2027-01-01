@@ -1,4 +1,4 @@
-const APP_VERSION='1.8.7',CHANGELOG=[['1.8.7','有專屬故事的車站增加到 61 站，這次加了中壢、平鎮、埔心。'],['1.8.0','故事書開始有長篇故事了。第一本是玉里的《會打嗝的石頭》，有奇幻的冒險，書的最後會告訴你哪些是真的。'],['1.7.0','收集冊的車站故事變成一本真的故事書：打開封面，用手指翻頁。還沒去過的問號車站會鎖住，抽到、去過、蓋章才能看。'],['1.6.1','所有文字統一成像素字。'],['1.6.0','收集冊有故事本了：蓋過章的車站，打開紀念卡就能一則一則慢慢看它的故事。'],['1.5.0','新的過場：抽到車站後，旅人會拿三張車票給你挑，選一張收進背包。收集冊、旅行筆記和金牌也都放進背包了。有說明書了：兩種玩法第一次玩都會先看規則，之後在背包和「玩法」裡都找得到。'],['1.4.0','大富翁改成一到站就先擲下一站：先知道下一班幾點開，再放心玩。任務會留著，快開車會提醒，想多待也能改搭下一班。'],['1.3.0','蓋章搬到車票上，就在 QR 碼旁邊。抽到車站後，大按鈕改成「看這一站」，想再抽要按「重抽」，不會誤按。'],['1.2.2','臺南、礁溪、內灣、福隆、彰化、左營有了專屬故事。'],['1.2.1','小站的順路行程改成一次加一站，排不下會直接說。回程改挑最早到家的車。'],['1.2.0','新玩法「火車大富翁」：擲骰子決定下一站，到站做任務，還有一張金牌可以換站，到「玩法」切換。抽到小站會問你要不要多排幾站，也會提醒下一班和末班車。'],['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
+const APP_VERSION='1.9.0',CHANGELOG=[['1.9.0','新功能「中途下車」：路很遠、怕沒位子要站很久，可以從火車路上會停的站裡再抽一站，下車休息，再搭後面的車繼續走。'],['1.8.7','有專屬故事的車站增加到 61 站，這次加了中壢、平鎮、埔心。'],['1.8.0','故事書開始有長篇故事了。第一本是玉里的《會打嗝的石頭》，有奇幻的冒險，書的最後會告訴你哪些是真的。'],['1.7.0','收集冊的車站故事變成一本真的故事書：打開封面，用手指翻頁。還沒去過的問號車站會鎖住，抽到、去過、蓋章才能看。'],['1.6.1','所有文字統一成像素字。'],['1.6.0','收集冊有故事本了：蓋過章的車站，打開紀念卡就能一則一則慢慢看它的故事。'],['1.5.0','新的過場：抽到車站後，旅人會拿三張車票給你挑，選一張收進背包。收集冊、旅行筆記和金牌也都放進背包了。有說明書了：兩種玩法第一次玩都會先看規則，之後在背包和「玩法」裡都找得到。'],['1.4.0','大富翁改成一到站就先擲下一站：先知道下一班幾點開，再放心玩。任務會留著，快開車會提醒，想多待也能改搭下一班。'],['1.3.0','蓋章搬到車票上，就在 QR 碼旁邊。抽到車站後，大按鈕改成「看這一站」，想再抽要按「重抽」，不會誤按。'],['1.2.2','臺南、礁溪、內灣、福隆、彰化、左營有了專屬故事。'],['1.2.1','小站的順路行程改成一次加一站，排不下會直接說。回程改挑最早到家的車。'],['1.2.0','新玩法「火車大富翁」：擲骰子決定下一站，到站做任務，還有一張金牌可以換站，到「玩法」切換。抽到小站會問你要不要多排幾站，也會提醒下一班和末班車。'],['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
 {
 const $=i=>document.getElementById(i),RG=['北部','中部','南部','東部'];
 const h=(t,p,...c)=>{const e=document.createElement(t);for(const k in p||{})k==='class'?e.className=p[k]:k.startsWith('on')?e[k]=p[k]:e.setAttribute(k,p[k]);e.append(...c.flat().filter(x=>x!=null&&x!==''));return e};
@@ -138,6 +138,8 @@ const G=Rich({$,h,S,save,start,clock,span,M,say:t=>say(t,false),bub:t=>C.say(t),
 
 // ---- 車票與背包（在 bag.js） ----
 const B=Bag({$,h,S,save,start,clock,span,ix,ticket:(...a)=>ticket(...a),album:()=>openAlbum(),open:i=>{S.cur=ST[i][0];save();show(i,true);tune()},again:()=>{if(S.cur)ride(ix(S.cur))}});B.badge();
+// ---- 中途下車（在 stop.js） ----
+const H=Halfway({h,S,save,span,clock,start,ix,T:()=>T,ticket:(...a)=>ticket(...a),again:i=>ride(i),open:i=>{S.cur=ST[i][0];save();show(i,true);tune()}});
 const slide=()=>$('res').scrollIntoView({behavior:calmed()?'auto':'smooth'});
 function offer(i,first){
   if(!T||S.mode||i===ix(S.from)||document.querySelector('dialog[open]'))return false;const w=start(),R=plans(runs(T,w.dow),ST.length,ix(S.from),i,w.min);
@@ -151,7 +153,7 @@ function draw(){
   const P=pool();if(!P.length||busy)return;
   const u=new Uint32Array(1);crypto.getRandomValues(u);
   const Q=P.length>1?P.filter(i=>ST[i][0]!==S.cur):P,win=Q[u[0]%Q.length];
-  travel(win);
+  H.clear();travel(win);
 }
 function travel(win,msg){
   stop();busy=true;$('go').disabled=$('redo').disabled=true;$('open').disabled=true;say(Talk.ride(),false);
@@ -272,6 +274,7 @@ function trains(i){
   if(!T){box.replaceChildren(h('p',{class:'soft'},T===null?'時刻表載入中…':'時刻表載入失敗，重新整理頁面再試一次。'));return}
   if(i===f){shown=null;G.extra(i,null);box.replaceChildren(h('p',{},'你已經在這一站了。'));return}
   G.extra(i,null);
+  const hv=H.here(i);if(hv){shown=null;box.replaceChildren(h('h2',{},`往${hv.to}，中途下車`),ticket(hv.first,hv.day),H.box(i));return}
   const hd=leg||S.mode?null:B.held(i),w=leg?leg.w:hd?{day:hd.day,min:hd.r.dep,dow:new Date(hd.day).getUTCDay()}:start(),all=runs(T,w.dow),R=hd?[hd.r]:plans(all,ST.length,f,i,w.min);
   shown=R[0]?{at:w.day+R[0].dep*6e4-288e5,i,hd:!!hd}:null;
   const d=new Date(w.day),title=h('h2',{},hd?'你的車票':leg?`從${ST[f][0]}搭車`:S.when?`${d.getUTCMonth()+1}/${d.getUTCDate()} ${clock(w.min)} 後的火車`:'下一班火車');
@@ -279,6 +282,7 @@ function trains(i){
   const out=[h('div',{class:'hd'},title,h('p',{class:'soft',id:'cd'})),ticket(R[0],w.day)],arrA=w.day/6e4+R[0].arr;if(G.small(i))out.push(G.board(i,arrA));G.extra(i,arrA);
   if(!leg&&!S.mode&&(hd||R.length>1))out.push(h('button',{type:'button',class:'tx',onclick:()=>offer(i)},hd?'換一班車':'請旅人拿車票給我選'));
   else if(R.length>1)out.push(h('details',{},h('summary',{},`再晚一點的 ${R.length-1} 班`),h('ul',{},R.slice(1).map(r=>h('li',{},ticket(r,w.day,true))))));
+  if(!leg&&!S.mode){const b=H.box(i,R,w.day);if(b)out.push(b)}
   const go=R[0],mid=(Math.floor(go.arr/1440)+1)*1440,tip=[];
   if(S.days===1){
     const b=lastBack(all,ST.length,i,home,go.arr+(leg?30:60),Math.min(mid,2880));
