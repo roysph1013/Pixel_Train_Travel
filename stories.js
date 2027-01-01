@@ -326,4 +326,72 @@ for(const b of `
 文|鐵軌生鏽的顏色，跟秋天很配。
 文|地震把房子搖倒過一次，它又慢慢站起來。人也是這樣。
 文|在沒有火車的月台上等一下吧，等風也可以。
+#平溪
+老|基隆河在上游又急又陡，流到這裡才平靜下來，所以叫「平溪」。|https://vocus.cc/article/60fd1eccfd8978000172b61d
+冷|平溪線有句順口溜：十分的火車逛大街，菁桐的火車倒退走，平溪的火車天頂飛。|https://www.businesstoday.com.tw/article/category/183031/post/202511030035/
+冷|火車真的會從老街的屋頂上開過去。抬頭等一下，就輪到它了。|https://vocus.cc/article/676bf11ffd89780001af2f14
+老|車站以前叫「石底」。因為河水很清，低頭就看得見河底的石頭。|https://vocus.cc/article/60fd1eccfd8978000172b61d
+老|平溪站 1929 年設立，礦區的人從這裡進出，一天的生活也從這裡開始。|https://www.businesstoday.com.tw/article/category/183031/post/202511030035/
+冷|郵局門口那個圓圓的郵筒 1941 年就站在這裡了，據說是全臺灣還在收信的最老郵筒。|https://vocus.cc/article/676bf11ffd89780001af2f14
+老|圓郵筒以前到處都有，後來因為太佔位置，一個個被換掉。這裡偏遠，它就躲過了。|https://journey.tw/go-pingxi/
+老|戰爭時這裡產煤，怕被空襲，大家就在山邊挖了五個防空洞。|https://www.businesstoday.com.tw/article/category/183031/post/202511030035/
+冷|五個防空洞看起來分開，裡面其實是通的。|https://fossiliu.pixnet.net/blog/posts/9463821236
+冷|山上的「平安鐘」以前是空襲警報。現在敲它，是為了求平安。|https://www.linego.me/news/7350
+老|觀音巖剛開始時，觀音就供在鑿開的石洞裡，後來才蓋成廟。|https://fossiliu.pixnet.net/blog/posts/9463821236
+老|據管理的老伯說，當年怕日本官方不准蓋廟，大家就騙說是要蓋工寮。|https://www.chinatimes.com/newspapers/20100227000744-260113
+冷|廟旁的八仙洞看起來很古老，其實是 1983 年為了觀光才挖的。|https://fossiliu.pixnet.net/blog/posts/9463821236
+冷|老街的斜坡因為一支泡麵廣告紅過，有人叫它「張君雅大道」。|https://www.chinatimes.com/newspapers/20100227000744-260113
+冷|《那些年，我們一起追的女孩》裡，男主角大喊告白的地方，就是平溪的石底橋。|https://newtaipei.travel/zh-tw/tour/26
+冷|《那些年》的告白，原本打算在淡水捷運站的月台上拍，後來才改到平溪放天燈。|https://hkctp.com.hk/travels/id/646
+冷|《那些年》的日本版，也特地飛來平溪，把放天燈那一幕重拍了一次。|https://news.tvbs.com.tw/life/798849
+老|天燈以前只是山裡的人報平安用的。1990 年代，平溪才把它變成一個節日。|https://newtaipei.travel/zh-tw/attractions/detail/110030
+文|屋頂習慣了火車，火車習慣了屋頂，誰也不嫌誰吵。
+文|寄一張明信片給自己吧。回到家的時候，今天會再來找你一次。
+文|老街是斜的，所以走路的人都會慢一點。
+文|坐在坡道上等火車，像在等天空打一聲招呼。
+#瑞芳
+老|「瑞芳」本來是一家雜貨店。大家出門都說「去瑞芳」，說久了，店名就成了地名。|https://bronto0809.pixnet.net/blog/post/74450406
+冷|據說全臺灣三百多個鄉鎮市區，只有瑞芳是用一家店的名字命名的。|https://www.merit-times.com.tw/NewsPage.aspx?unid=610135
+老|那家雜貨店開在渡口邊，是坐船的人和要上山挖金子的人，都會停一下的地方。|https://bronto0809.pixnet.net/blog/post/74450406
+老|更早以前這裡叫「柑仔瀨」。瀨是淺淺的河灘，旁邊種著橘子。|https://blog.udn.com/freeman588/4178905
+冷|「柑仔瀨」還有另一種說法：不是橘子，是姓賴的人開的「柑仔店」。|https://sites.google.com/view/rgestaiwanese/%E6%9F%91%E4%BB%94%E7%80%A8
+老|1919 年鐵路通到這裡，熱鬧就跟著火車，從河邊搬到了車站旁。|https://chaomingwu.blogspot.com/2019/04/blog-post.html
+冷|老一輩把河邊叫「內瑞芳」，車站這邊叫「外瑞芳」。|https://chaomingwu.blogspot.com/2019/04/blog-post.html
+老|後站老街有棟「義方商行」，1930 年蓋的，曾經是臺灣最大煤礦公司的總部。|https://www.cw.com.tw/article/5102453?template=fashion
+冷|「義方」出自《三字經》：竇燕山，有義方，教五子，名俱揚。|https://taipeiwalker.walkerland.com.tw/articles/view/3826
+老|猴硐的煤礦，日本公司以為挖完了。瑞芳的李建興接手再挖，一挖又是幾十年。|https://heybuj2000.pixnet.net/blog/posts/15336376525
+冷|後站的逢甲路是紀念丘逢甲的。他沒來過瑞芳，卻為這裡寫過一首詩。|https://taipeiwalker.walkerland.com.tw/articles/view/3826
+冷|「龍鳳腿」沒有龍也沒有鳳，更不是腿。有一種說法是，龍指蝦，鳳指雞。|https://www.linego.me/news/7355
+冷|有人封了「瑞芳三寶」：龍鳳腿、番薯粿、胡椒餅。|https://uchutw.pixnet.net/blog/post/28991700
+冷|想逛老房子往後站走，想吃小吃往前站走。兩邊有地下道，幾分鐘就到。|https://www.linego.me/news/7355
+老|老街上那棟有紅磚拱廊的「廖建芳古厝」，二樓還留著華麗的巴洛克花樣。|https://heybuj2000.pixnet.net/blog/posts/15336376525
+老|老街會熱鬧，是因為以前有條小鐵路從這裡通往九份。|https://hwsln.pixnet.net/blog/posts/5050977525
+冷|附近的「四腳亭」本來真的是一座涼亭，給走山路的人歇腳。|https://www.merit-times.com.tw/NewsPage.aspx?unid=610135
+文|大家都說要去九份。瑞芳就站在旁邊，替你看著行李。
+文|一家店能把名字送給一個地方，一定是對客人很好。
+文|剛出爐的胡椒餅，要拿在手上換來換去才好吃。
+文|轉車的空檔也算旅行。多看一眼，它就不只是路過。
+#鹿野
+老|鹿野以前真的有很多鹿。獵人在野地搭草寮，所以這裡叫「鹿寮」。|https://www.lyee.gov.tw/index.php/location
+冷|「鹿野」也有另一種說法：是從日本新潟縣來的移民，把故鄉的名字帶了過來。|https://www.lyee.gov.tw/index.php/location
+老|1915 年，日本人在這裡蓋了一座移民村，就是現在的龍田村。|http://ndhumap.blogspot.com/2012/06/blog-post_2090.html
+冷|龍田村的路像棋盤一樣整齊，一百多年前就畫好了，現在騎車也不容易迷路。|http://ndhumap.blogspot.com/2012/06/blog-post_2090.html
+老|龍田村原本跟鹿野是同一個村。人越來越多，1961 年才分成兩個。|http://ndhumap.blogspot.com/2012/06/blog-post_2090.html
+老|龍田國小裡有間老托兒所，1939 年開的。爸媽下田，孩子就在這裡午睡。|http://ndhumap.blogspot.com/2012/06/blog-post_2090.html
+老|移民走了以後，神社只剩下一座基座。現在看到的，是用日本扁柏照原樣重蓋的。|https://www.walkerland.com.tw/article/view/88591
+冷|神社旁邊就是崑慈堂。一邊拜日本神，一邊拜臺灣神，當了很多年鄰居。|https://blog.xuite.net/maomi/Food01/470027970
+老|鹿野高台先有飛行傘，才有熱氣球。會飛的人，很早就看上這片山坡。|https://www.travel123.com.tw/guide/luye-gaotai-guide.php
+老|2011 年夏天，臺灣第一場熱氣球嘉年華在這裡升空。|https://vocus.cc/article/67ad9133fd89780001a3dee5
+冷|嘉年華的熱氣球大多綁著繩子，只升上去看一看，再慢慢降下來。|https://vocus.cc/article/67ad9133fd89780001a3dee5
+冷|熱氣球怕風。風一大，再漂亮的球也只能乖乖躺在草地上。|https://bo2popo.com/2011_29/
+冷|要把一顆大熱氣球吹起來，大約得花半小時。|https://bo2popo.com/2011_29/
+冷|想看熱氣球要在清晨或傍晚來，大白天通常看不到。|https://101seasontour.101bnb.com.tw/spot_taitung/luye01.php
+冷|鹿野高台是河流堆出來的平台，後來被大地慢慢抬高，變成看風景的陽台。|https://www.travel123.com.tw/guide/luye-gaotai-guide.php
+冷|「紅烏龍」是鹿野一帶發展出來的茶。做法一半像烏龍，一半像紅茶。|https://www.travel123.com.tw/guide/luye-gaotai-guide.php
+冷|這裡還有一種茶叫「福鹿茶」，據說是李登輝當省主席時喝了喜歡，取的名字。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%8F%B0%E7%81%A3%E6%97%85%E9%81%8A/%E5%8F%B0%E6%9D%B1/%E9%B9%BF%E9%87%8E%E9%AB%98%E5%8F%B0%E7%89%B9%E8%89%B2%EF%BC%9F
+冷|永德和武陵之間的舊省道，有一條兩公里長的綠色隧道，樹在頭上牽著手。|https://101seasontour.101bnb.com.tw/spot_taitung/luye01.php
+文|沒有熱氣球的日子，天空會把位置留給雲。
+文|草地這麼大，躺下來就是最好的位子。
+文|茶涼了也沒關係，山還在那裡，可以再泡一杯。
+文|騎腳踏車穿過綠色隧道，會以為自己也在長葉子。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
