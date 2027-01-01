@@ -1190,4 +1190,60 @@ for(const b of `
 文|消失過兩次，還是回來了，這樣就很厲害。
 文|花不在了，名字還是香的。
 文|被河抱著的地方，晚上會比較好睡。
+#樹林
+老|很久以前大漢溪常常淹水，大家就在河邊種了好多樹，把土抓住。樹長大了，就叫「樹林」。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+老|也有人說，樹是大水退了以後自己長出來的。走路的商人在樹下休息，隨口就叫它樹林。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+冷|那片樹林早就不見了，只有名字一直留著，像樹的影子。|https://uptogo.com.tw/?p=1427800
+老|更早以前這裡叫「風櫃店」。風櫃就是打鐵用的大風箱，會呼呼地吹出風來。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+冷|有人說這裡打鐵店很多。也有人說，是船的帆被風吹過，聲音聽起來像風櫃。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+冷|老人家還有另一個說法：有一間雜貨店的老闆，外號就叫「風櫃」，大家都約在他家門口。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+老|後來那個小市集失火了，大家一起往南邊搬，搬到現在的樹林車站附近。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+老|樹林是「紅露酒」的故鄉。紅色是從紅麴來的，那是一種會把米染紅的小東西。|https://www.shulin.ntpc.gov.tw/userfiles/3090500/files/%E6%A8%B9%E6%9E%9770%E9%A2%A8%E8%8F%AF%E6%9C%9F%E5%88%8A.pdf
+冷|紅露酒要關在甕裡睡兩到五年。睡醒的時候，紅色會變成橘色。|https://www.shulin.ntpc.gov.tw/userfiles/3090500/files/%E6%A8%B9%E6%9E%9770%E9%A2%A8%E8%8F%AF%E6%9C%9F%E5%88%8A.pdf
+冷|酒廠搬走以後變成科技園區，圍牆上還留著酒甕的樣子。|https://www.cw.com.tw/article/5128232
+冷|隔壁的高中也留著酒甕，就放在學校的生態池旁邊。|https://www.cw.com.tw/article/5128232
+老|車站前有一棵老茄苳樹，據說是 1893 年鐵路蓋到這裡的時候種下的。|https://www.shulin.ntpc.gov.tw/userfiles/3090500/files/%E6%A8%B9%E6%9E%9770%E9%A2%A8%E8%8F%AF%E6%9C%9F%E5%88%8A.pdf
+老|樹林最老的廟是濟安宮，兩百多歲了，裡面住著會看病的神明「保生大帝」。|https://newtalk.tw/news/view/2017-04-01/83910
+冷|大人會帶孩子去給保生大帝當乾孫子。每年神明生日，這些孩子都要「回娘家」。|https://newtalk.tw/news/view/2022-04-03/733829
+冷|這裡有個地方以前叫「獇仔寮」。獇是一種小小的鹿，牠們以前就住在附近。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+冷|還有一個地方叫「三塊厝」，因為一開始真的只有三間房子。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+文|樹不在了，大家還是叫你樹林，這就是被記得。
+文|有些東西急不得，要關上蓋子，慢慢等它變甜。
+文|把樹種下去的人，不一定坐得到那片樹蔭。
+文|約在誰家門口，誰家就變成地圖上的名字。
+#南樹林
+冷|南樹林站很年輕，2015 年 12 月才開門，是樹林的第三座車站。|https://www.gvm.com.tw/article/35316
+冷|站名是大家選出來的。問了一千多人，最多人選「南樹林」，第二名是「東興」。|https://bafybeiaysi4s6lnjev27ln5icwm6tueaw2vdykrtjkwiphwekaywqhcjze.ipfs.ipfs.hypha.coop/wiki/South_Shulin_railway_station
+冷|站在月臺上往旁邊看，好多火車停在那裡睡覺。那裡是火車的家，叫「調車場」。|https://www.gvm.com.tw/article/35316
+冷|平常一下子就開過去的普悠瑪和太魯閣，在這裡會乖乖不動，讓你慢慢看。|https://www.gvm.com.tw/article/35316
+老|往花蓮、臺東的火車，很多都是從這裡起床，先去樹林站接人，才出發去東部。|https://www.gvm.com.tw/article/35316
+冷|從南樹林到兩邊的車站，都不到兩公里。火車才剛跑起來，就要準備停了。|https://www.gvm.com.tw/article/35316
+冷|剛開門的時候，有人問：「這裡真的需要車站嗎？」可是每天還是有人從這裡回家。|https://www.gvm.com.tw/article/35316
+老|附近有一條鹿角溪。傳說是一場大水切出來的，把一家人的田分成兩半。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+老|那家人姓簡。田被溪水分開以後，他們就搬到山的另一邊去住了。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+冷|溪邊以前是垃圾場，後來種滿水草，變成濕地，鳥和蟲子都搬回來住。|https://www.shulin.ntpc.gov.tw/userfiles/3090500/files/%E6%A8%B9%E6%9E%9770%E9%A2%A8%E8%8F%AF%E6%9C%9F%E5%88%8A.pdf
+老|附近的「彭厝」，是姓彭的人一起住的地方。厝就是家。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%A8%B9%E6%9E%97%E8%88%8A%E5%90%8D%EF%BC%9F/
+文|跑得再快的火車，也要有一個地方可以睡覺。
+文|有人問你有什麼用，你不用回答，把燈開著就好。
+文|火車睡著的時候，夢裡應該都是海。
+#山佳
+老|山佳以前叫「山仔腳」，就是山的腳邊。叫久了，音變成「山佳」，也變得更好聽。|https://blog.udn.com/8fc457b9/109248559
+老|1903 年這裡就有車站了。蓋車站不是為了載人，是為了把山裡的煤炭載出去。|https://smiletaiwan.cw.com.tw/article/4191
+冷|現在看到的老站房是 1928 年改建的，屋簷是木頭，牆是磚頭，一半像日本，一半像西洋。|https://smiletaiwan.cw.com.tw/article/9393
+老|老站房差一點倒掉，因為白蟻把木頭吃空了。大家到處去拜託，才把它救回來。|https://smiletaiwan.cw.com.tw/article/4191
+冷|新的車站就蓋在老車站旁邊。一個上班，一個退休，兩個天天見面。|https://smiletaiwan.cw.com.tw/article/4191
+冷|以前鐵路在這裡轉來轉去，像一個 S。後來挖了一個山洞，火車就可以直直開了。|https://blog.udn.com/8fc457b9/109248559
+冷|多出來的舊鐵軌沒有丟掉，變成了一座公園，還停著一臺黑黑的運煤車。|https://smiletaiwan.cw.com.tw/article/4191
+冷|公園的牆上畫了恐龍和大白鯊。八十幾歲的爺爺看到，也會跑過去假裝被咬。|https://www.businesstoday.com.tw/article/category/80730/post/201809110028/
+老|從前樹林有七座礦坑，產量最多的一座叫「蓋淡坑」，就在車站後面的山邊。|https://news.tvbs.com.tw/life/798698
+老|礦工進坑以前，會先去拜土地公，把自己的命「寄放」在祂那裡。|https://smiletaiwan.cw.com.tw/article/9393
+冷|下班平安出來，要記得再去一趟土地公廟，把寄放的命領回來。|https://smiletaiwan.cw.com.tw/article/9393
+冷|礦坑休息以後，洞裡流出乾淨的山泉水，附近的人就拿來洗衣服。|https://smiletaiwan.cw.com.tw/article/9393
+老|礦工以前住的房子叫「炭寮」，七十多歲了，到現在還有人住在裡面。|https://www.shulin.ntpc.gov.tw/userfiles/3090500/files/%E6%A8%B9%E6%9E%9770%E9%A2%A8%E8%8F%AF%E6%9C%9F%E5%88%8A.pdf
+冷|山上有一間土地公廟，可以看到三峽。貓咪在那裡睡午覺，誰來都不起床。|https://smiletaiwan.cw.com.tw/article/9393
+冷|附近的山叫「大棟山」，有 405 公尺高，是臺灣的小百岳。|https://blog.udn.com/cck2326/10711102
+文|重要的東西先寄放一下，記得回來拿。
+文|退休的車站也很忙，它要負責看大家回家。
+文|黑黑的山洞裡，後來流出來的是乾淨的水。
+文|住在山的腳邊，心裡會比較穩。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
