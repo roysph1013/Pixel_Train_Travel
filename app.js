@@ -1,4 +1,4 @@
-const APP_VERSION='1.0.0',CHANGELOG=[['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
+const APP_VERSION='1.1.0',CHANGELOG=[['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
 {
 const $=i=>document.getElementById(i),RG=['北部','中部','南部','東部'];
 const h=(t,p,...c)=>{const e=document.createElement(t);for(const k in p||{})k==='class'?e.className=p[k]:k.startsWith('on')?e[k]=p[k]:e.setAttribute(k,p[k]);e.append(...c.flat().filter(x=>x!=null&&x!==''));return e};
@@ -53,10 +53,12 @@ new IntersectionObserver(e=>{if(e[0].isIntersecting&&Sound.on)setTimeout(()=>{if
 
 // ---- 車站故事：先看算出來的小檔案，歷史與趣聞由 Claude 搜尋後接上 ----
 let bk=null;const MAXS=24;
+const mix=(n,L)=>{const told=load('told',{})[n]||[],a=L.map(x=>({...x,r:Math.random()+(told.includes(x.t.slice(0,12))?1:0)}));return a.sort((p,q)=>p.r-q.r)};
 function book(i){
   const n=ST[i][0];if(bk?.i===i)return;bk?.ctl?.abort();
-  const old=(load('story',{})[n]||{}).s||[];
-  bk={i,n,at:0,seen:[{t:PLACE[n].line,k:'這一站'}],facts:null,story:[...old],got:old.length,used:0,state:old.length?'end':'idle'};C.spoke='';
+  // 有寫好的故事就講寫好的：沒聽過的先講，順序打散；其他車站照舊自己找
+  const made=STORY[n],old=made?mix(n,made):(load('story',{})[n]||{}).s||[];
+  bk={i,n,at:0,seen:[{t:PLACE[n].line,k:'這一站'}],facts:null,story:[...old],got:old.length,used:0,state:made?'end':old.length?'end':'idle'};C.spoke='';
   page(true);
 }
 function page(still){
@@ -70,7 +72,7 @@ function next(){
   if(bk.story.length<=2)dig();
   // 有故事就先講故事，每三則穿插一則小檔案
   let v;const s=bk.story.length&&(bk.used%4!==3||!bk.facts.length);
-  if(s){v=bk.story.shift();v={t:v.t,u:v.u,k:'車站故事'}}else if(bk.facts.length)v={t:bk.facts.shift(),k:'車站小檔案'};
+  if(s){v=bk.story.shift();if(v.k){const A=load('told',{}),L=STORY[bk.n].length;A[bk.n]=[...(A[bk.n]||[]),v.t.slice(0,12)].slice(1-L);keep('told',A)}v={t:v.t,u:v.u,k:v.k||'車站故事'}}else if(bk.facts.length)v={t:bk.facts.shift(),k:'車站小檔案'};
   bk.used++;
   if(!v){if(bk.state==='busy')v={t:'故事還在路上，再等一下下……',k:'正在翻找',w:1};else{if(bk.state!=='end'&&bk.note&&!bk.told){bk.told=1;v={t:bk.note,k:'提醒',w:1}}else{const L=bk.seen.filter(p=>!p.w);bk.loop=((bk.loop??-1)+1)%L.length;clearInterval(ty2);chat(L[bk.loop].t);$('tg').textContent='再看一次・'+(bk.loop+1)+'/'+L.length;const a=$('srcl');a.hidden=!/^https:/.test(L[bk.loop].u||'');if(!a.hidden)a.href=L[bk.loop].u;return}}}
   bk.seen.push(v);bk.at=bk.seen.length-1;page();
@@ -215,6 +217,23 @@ function official(l,day){
   return 'https://www.trc.com.tw/tra-tip-web/tip/tip001/tip112/querybytime?'+q;
 }
 const dayTag=(day,m)=>{const d=dateOf(day,m);return m>=1440?`${d.getUTCMonth()+1}/${d.getUTCDate()} `:''};
+const KEN=['LOCAL','FAST LOCAL','PUYUMA','TZE-CHIANG 3000','TZE-CHIANG','CHU-KUANG'];
+// 車票上的 QR 碼是這個 App 的網址（29×29，一列一個十六進位數）；網址改了要重新產生
+const QR='1fde847f,10434741,174aa75d,1747885d,17477a5d,104b0941,1fd5557f,19b300,1b494841,1205c6b6,f5a6484,13104f79,145d1741,d3f7c7f,bf96ab5,11044645,12592388,19a8e696,1ade3ec9,198881ac,1941cbfe,162f18,1fc73358,10481911,175a17fb,175ebd03,17403a37,105d524d,1fdbb9b8'.split(',').map(x=>parseInt(x,16));
+function qr(){const c=h('canvas',{class:'qr',width:29,height:29,role:'img','aria-label':'這個 App 的網址 QR 碼'}),g=c.getContext('2d');g.fillStyle='#22282a';QR.forEach((r,y)=>{for(let x=0;x<29;x++)if(r>>(28-x)&1)g.fillRect(x,y,1,1)});return c}
+// 仿車票版面。slim：只留班次的小張票
+function ticket(r,day,slim){
+  const L=r.legs,l=L[0],one=L.length<2,a=ST[l.a],b=ST[L[L.length-1].b],d=dateOf(day,r.dep),md=p2(d.getUTCMonth()+1)+p2(d.getUTCDate());
+  const date=`${d.getUTCFullYear()}.${md.slice(0,2)}.${md.slice(2)}`,late=Math.floor(r.arr/1440)>Math.floor(r.dep/1440);
+  const stop=(s,m,t)=>[h('div',{class:'ts'},h('b',{},s[0]),h('span',{lang:'en'},s[1].replace(/_.*/,''))),h('div',{class:'tt'},h('b',{},clock(m)),h('span',{},t))];
+  const legs=h('div',{class:'tl'},slim?null:h('p',{class:'tc'},`${a[11]}-${b[11]}-${md} ${clock(r.dep)}`),L.flatMap((l,k)=>[k?h('p',{class:'tw'},`${ST[l.a][0]}轉車，等 ${l.dep-L[k-1].arr} 分鐘`):null,
+    h('p',{class:'tg'},h('span',{},`${KIND[l.ty]} ${l.no} 次`,one?null:h('small',{},`${clock(l.dep)} → ${clock(l.arr)} 到${ST[l.b][0]}`)),h('a',{href:official(l,day),target:'_blank',rel:'noopener'},'官網核對'))]));
+  const way=h('div',{class:'tv'},...stop(a,r.dep,'開'),h('div',{class:'ta'},h('i'),one?(+String(l.no).replace(/\D/g,'')%2?'逆行':'順行'):`轉乘 ${L.length-1} 次`),slim?h('div',{class:'tt'},h('span',{},span(r.arr-r.dep))):h('span'),...stop(b,r.arr,late?'隔天到':'到'));
+  if(slim)return h('div',{class:'tk slim'},way,legs);
+  return h('div',{class:'tk'},h('p',{class:'th'},h('i'),'抽一站，去走走',h('i')),h('p',{class:'td'},date),
+    h('div',{class:'tp'},h('span',{},S.days===1?'一日遊':'兩天一夜'),h('span',{},one?KIND[l.ty]:'轉乘',h('small',{lang:'en'},one?KEN[l.ty]:'TRANSFER'))),
+    way,h('div',{class:'tq'},qr(),h('div',{},h('b',{},span(r.arr-r.dep)),h('span',{},'紀念用，不能搭車'),h('span',{class:'no'},`A${a[11]}${b[11]}-${p2(L.length)}${md}`))),legs);
+}
 function ride(i){
   const box=$('trains'),f=ix(S.from);
   if(!T){box.replaceChildren(h('p',{class:'soft'},T===null?'時刻表載入中…':'時刻表載入失敗，重新整理頁面再試一次。'));return}
@@ -223,12 +242,8 @@ function ride(i){
   shown=R[0]?{at:w.day+R[0].dep*6e4-288e5,i}:null;
   const d=new Date(w.day),title=h('h2',{},S.when?`${d.getUTCMonth()+1}/${d.getUTCDate()} ${clock(w.min)} 後的火車`:'下一班火車');
   if(!R.length){box.replaceChildren(title,h('p',{class:'note'},'這個時間之後找不到能到的班次，換個出發時間試試。'));return}
-  const item=r=>[h('div',{class:'tm'},h('span',{},dayTag(w.day,r.dep)?h('small',{},dayTag(w.day,r.dep)):'',clock(r.dep)),h('div',{},h('em',{},span(r.arr-r.dep)),h('i')),
-      h('span',{},Math.floor(r.arr/1440)>Math.floor(r.dep/1440)?h('small',{},dayTag(w.day,r.arr)):'',clock(r.arr))),
-    h('div',{class:'legs'},r.legs.flatMap((l,k)=>[k?h('p',{class:'wait'},`${ST[l.a][0]}轉車，等 ${l.dep-r.legs[k-1].arr} 分鐘`):null,
-      h('p',{class:'leg'},h('span',{},`${KIND[l.ty]} ${l.no} 次`,r.legs.length>1?h('span',{class:'lt'},`${clock(l.dep)} → ${clock(l.arr)} 到${ST[l.b][0]}`):'　直達'),h('a',{href:official(l,w.day),target:'_blank',rel:'noopener'},'官網核對'))]))];
-  const out=[h('div',{class:'hd'},title,h('p',{class:'soft'},`${S.from} → ${ST[i][0]}`,!S.when?h('span',{id:'cd'}):'')),...item(R[0])];
-  if(R.length>1)out.push(h('details',{},h('summary',{},`再晚一點的 ${R.length-1} 班`),h('ul',{},R.slice(1).map(r=>h('li',{},item(r))))));
+  const out=[h('div',{class:'hd'},title,h('p',{class:'soft',id:'cd'})),ticket(R[0],w.day)];
+  if(R.length>1)out.push(h('details',{},h('summary',{},`再晚一點的 ${R.length-1} 班`),h('ul',{},R.slice(1).map(r=>h('li',{},ticket(r,w.day,true))))));
   const go=R[0],mid=(Math.floor(go.arr/1440)+1)*1440,tip=[];
   if(S.days===1){
     const b=lastBack(all,ST.length,i,f,go.arr+60,Math.min(mid,2880));
@@ -242,7 +257,7 @@ function ride(i){
 function tick(){
   if(!shown||S.when)return;const m=Math.ceil((shown.at-Date.now())/6e4);
   if(m<0){const i=shown.i;shown=null;ride(i);return}
-  const c=$('cd');if(c)c.textContent=m<=180?`・還有 ${m} 分鐘發車`:'';
+  const c=$('cd');if(c)c.textContent=m<=180?`還有 ${m} 分鐘發車`:'';
 }
 setInterval(tick,20000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
 
@@ -293,6 +308,17 @@ function past(){
 }
 paint();if(S.cur){show(ix(S.cur),false);0}
 fetch('trains.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{T=decode(j);paint(true);if(S.cur&&!busy)ride(ix(S.cur))}).catch(()=>{T=false;if(S.cur)ride(ix(S.cur))});
+
+// ---- 全部清除 ----
+// 同一個網域可能還有別的網頁，所以只刪這個 App 自己的資料，不用 localStorage.clear()
+const KEYS=['trip','story','told','spots2'];
+$('wipe').onclick=()=>{Sound.fx('open');$('wipet').textContent=`要回到第一次打開的樣子嗎？${S.been.length?`${S.been.length} 個章、`:''}旅行筆記、抽過的車站和設定都會清掉，不能復原。捨不得的話，先到右上角選單備份。`;$('wiped').showModal()};
+$('wipen').onclick=()=>{Sound.fx('close');$('wiped').close()};$('wiped').addEventListener('click',e=>{if(e.target===$('wiped'))$('wiped').close()});
+$('wipey').onclick=async()=>{
+  stop();bk?.ctl?.abort();bk=null;shown=null;for(const k of KEYS)try{localStorage.removeItem(k)}catch{}
+  for(const k in S)delete S[k];Object.assign(S,{from:'臺北',reg:[1,1,1,1],days:1,lim:0,size:0,when:0,at:'',cur:'',been:[],hist:[],stamp:{},del:{},song:{},mute:false});save();
+  $('from').value=S.from;Sound.mute(false);spk();$('res').hidden=$('near').hidden=true;C.spoke='';where='map';M.pin(-1);
+  $('wiped').close();$('sheet').close();$('top').classList.add('title');scrollTo(0,0);paint();past();M.redraw();tune();Sound.fx('arrive')};
 
 // ---- 時刻表版本 ----
 fetch('trains-meta.json').then(r=>r.json()).then(m=>{const f=d=>d.replace(/^\d+-0?/,'').replace(/-0?/,'/');$('ttf').textContent=m.exact?`時刻表每天自動更新，目前涵蓋 ${f(m.from)}～${f(m.to)}。`:`時刻表是 ${m.updated} 的版本。`;$('ttv').textContent=$('ttf').textContent}).catch(()=>{});

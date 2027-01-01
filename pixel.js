@@ -43,7 +43,7 @@ function townMap(cv,visited){
   const X=i=>Math.round(ox+ST[i][6]*u),Y=i=>Math.round(oy+ST[i][7]*u);
   function build(){
     P={n:NIGHT,d:DAY,a:{...DAWN,g1:'#b3c58d',g2:'#a7ba82'},q:{...DUSK,sea:'#8593b4',sea2:'#a8a3b8',foam:'#f3cdb0',g1:'#a9ad72',g2:'#9ca169',mt:'#857f86',mt2:'#a89a94'}}[phaseNow];
-    const cw=host.clientWidth,ch=host.clientHeight,dock=document.getElementById('dock').offsetHeight,top=26;
+    const cw=host.clientWidth,ch=host.clientHeight,dock=document.getElementById('dock').offsetHeight,top=64;
     const css=Math.min((cw-24)/204,(ch-dock-top-34)/354);if(css<=0)return;px=css>2.1?3:2;
     W=Math.ceil(cw/px);H=Math.ceil(ch/px);u=css/px;ox=Math.round((W-204*u)/2);oy=Math.round((top+(ch-dock-top-34-354*css)/2)/px);
     cv.width=base.width=W;cv.height=base.height=H;cv.style.width=W*px+'px';cv.style.height=H*px+'px';
