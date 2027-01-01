@@ -687,4 +687,72 @@ for(const b of `
 文|水還沒退的時候，就先停下來吧。以前的船也是這樣。
 文|對一個地方好，那個地方會記得你很久很久。
 文|老車站不再賣票了，坐下來的人卻比以前更久。
+#海科館
+冷|全臺灣最北邊的火車站，就是這裡。|https://en.wikipedia.org/wiki/Haikeguan_railway_station
+老|海科館站 2014 年 1 月才開門，是為了載大家去旁邊的海洋科技博物館。|https://travel.yam.com/article/116592
+冷|有好幾年，它是臺鐵唯一用博物館當名字的車站。後來高雄的科工館站才來作伴。|https://travel.yam.com/article/116592
+老|博物館以前是一座火力發電廠，1939 年蓋好，大家叫它「八斗子電廠」。|https://travel.yam.com/article/116592
+老|北部很多人家的燈，以前都靠這座電廠點亮。它工作了四十四年，1983 年才休息。|https://newtalk.tw/news/view/2017-03-09/82709
+冷|館裡還留著兩座大漏斗，以前是用來裝煤炭的，叫做「漏煤槽」。|https://newtalk.tw/news/view/2017-03-09/82709
+冷|看看老廠房的鋼骨，一顆一顆圓圓的是鉚釘，以前的人用它把鋼鐵扣在一起。|https://newtalk.tw/news/view/2017-03-09/82709
+冷|紐約時報介紹 2014 年值得來臺灣看的地方，就選了這座博物館。|https://supertaste.tvbs.com.tw/food/305165
+冷|海科館主要看模型，不是看活的魚。想看魚，要走去旁邊的潮境智能海洋館。|https://travel.yam.com/article/136471
+冷|深海展示館裡有一副很大的鯨魚骨頭，燈光暗暗的，像真的走到海底。|https://travel.yam.com/article/136471
+老|八斗子原本是一座小島。為了蓋電廠，人們把中間的海溝填起來，才和基隆連在一起。|https://travel.yam.com/article/124320
+老|附近的海邊，以前有一條小鐵路，載過黃金，也載過煤炭。|https://blog.udn.com/landmarc/87710319
+冷|車站旁有一條綠色隧道，電影《練習曲》在那裡拍過騎腳踏車的畫面。|https://travel.yam.com/article/116592
+冷|火車剛開回來時，停在這裡會吵到鄰居，只好往前多開一點，到海邊去等。|https://supertaste.tvbs.com.tw/food/305165
+冷|也因為這樣，大家才發現前面那座荒廢的八斗子站，海景這麼漂亮。|https://jp.taiwantoday.tw/150/72730
+老|八斗子的老漁夫會站在船頭鏢旗魚，腳只套著木屐帶，跟著大浪一起搖。|https://smiletaiwan.cw.com.tw/index.php/article/3936
+冷|鏢旗魚有個老規矩：誰先看到魚、先出手，別人就不會去搶。|https://udn.com/news/story/7328/9657051
+文|發電廠休息了，換海來發光。
+文|最北邊的車站，風總是第一個到。
+文|小時候想當船長的人，在這裡可以再想一次。
+#八斗子
+冷|走下月台，過一條馬路就是海。有人說，它是全臺灣離海最近的車站。|https://travel.yam.com/article/125306
+冷|大家說它是「北部的多良」，兩站都是一下車就看到海。|https://www.storm.mg/article/206462
+冷|這裡沒有閘門，也沒有站務員。來接你的是海風。|https://www.bella.tw/articles/travel&foodies/28715
+老|八斗子站在 1989 年關門，荒廢了很久，2016 年 12 月 28 日才重新開張。|https://www.storm.mg/article/206462
+冷|它能回來，是因為火車停在前一站太吵，就開到這裡休息，結果大家愛上了這片海。|https://supertaste.tvbs.com.tw/food/305165
+冷|站在這裡，一腳是新北市，再走幾步就是基隆市。|https://www.storm.mg/article/206462
+老|1936 年，海邊就有一條載黃金和煤炭的小鐵路，從基隆一路通到水湳洞。|https://blog.udn.com/landmarc/87710319
+老|戰後改蓋成現在的深澳線，後來火車只剩下載煤的工作，2007 年連煤也不載了。|https://blog.udn.com/landmarc/87710319
+冷|這條鐵路叫「深澳線」，火車卻不到深澳。因為後面那一段，已經不走火車了。|https://travel.yam.com/article/124320
+冷|從八斗子到深澳的舊鐵軌，現在給河豚造型的腳踏車走，一台坐兩個人。|https://www.ctee.com.tw/news/20250613700015-430902
+冷|鐵道自行車只有一條軌道，騎到底，車子會被轉一百八十度，再騎回來。|https://news.tvbs.com.tw/life/1052452
+冷|騎到一半會進隧道，裡面涼涼的，還有像海底一樣的燈光。|https://www.ctee.com.tw/news/20250613700015-430902
+冷|深澳有名的象鼻岩，鼻子已經斷了。大家看了看，說它現在像一隻水豚。|https://www.ctee.com.tw/news/20250613700015-430902
+冷|水豚岩的入口放了五隻水豚公仔，旁邊還有架子，可以幫你夾手機拍照。|https://www.ctee.com.tw/news/20250613700015-430902
+老|深澳以前叫「蕃子澳」，有一種說法是，這裡住過平埔族的凱達格蘭人。|https://travel.yam.com/article/112504
+冷|附近有一塊像海豹的石頭。想去看牠，要先查潮汐，漲潮時不能過去。|https://travel.yam.com/article/124320
+冷|天福宮的志工媽媽會煮白帶魚米粉湯，是漁村才有的味道。|https://www.funtime.com.tw/blog/?p=148473
+文|火車開走以後，月台就只剩下你和海。
+文|想不出答案的事，先交給海浪，它會反覆替你想。
+文|今天的座位靠海，免費，而且不用劃位。
+文|荒廢過的地方，也會等到再被喜歡的那一天。
+#三貂嶺
+冷|三貂嶺站沒有馬路可以直接到門口，開車來不了，只有火車和走路的人到得了。|https://www.marieclaire.com.tw/lifestyle/travel/64378
+老|車站 1922 年蓋好，一邊是山壁，一邊是基隆河，中間剛好夠放一座車站。|https://www.marieclaire.com.tw/lifestyle/travel/64378
+老|「三貂」據說是從「聖地牙哥」來的，三百多年前西班牙船來時取的名字。|https://smiletaiwan.cw.com.tw/article/7710
+冷|所以三貂嶺和聖地牙哥，也許是名字一樣的遠房親戚。|https://smiletaiwan.cw.com.tw/article/7710
+冷|宜蘭線和平溪線在這裡說再見。一條鑽進山洞，一條沿著河慢慢走。|https://smiletaiwan.cw.com.tw/article/3537
+冷|這裡沒有天橋，也沒有地下道。要到對面月台，得聽站務員的話，走過鐵軌。|https://smiletaiwan.cw.com.tw/article/3537
+冷|靠山的月台，山壁一年到頭都在滴水。鐵道迷說，這裡的地從來沒有乾過。|https://www.marieclaire.com.tw/lifestyle/travel/64378
+冷|走出車站只有一條小路，沒有第二條。所以在這裡很難迷路。|https://smiletaiwan.cw.com.tw/index.php/article/3537
+冷|小路就貼在鐵軌旁邊，走著走著，火車會從你身邊開過去。|https://smiletaiwan.cw.com.tw/index.php/article/3537
+冷|前面有一座橋，火車走，人也走，過了橋才看得到汽車。|https://smiletaiwan.cw.com.tw/index.php/article/3537
+冷|2005 年，在這裡拍的短片《小站》，拿到了威尼斯影展的短片首獎。|https://smiletaiwan.cw.com.tw/article/7710
+冷|小吃店的牆上貼著電影海報，因為電影就在旁邊的鐵軌拍的。|https://smiletaiwan.cw.com.tw/article/4281
+冷|走一趟步道，可以看到三座瀑布：合谷、摩天，還有枇杷洞。|https://smiletaiwan.cw.com.tw/article/7710
+冷|合谷瀑布大約四十公尺高，水分三段落下來，像一塊掛在山上的白布。|https://smiletaiwan.cw.com.tw/article/7710
+老|步道口的碩仁國小已經沒有學生了，現在是大家上山前集合的地方。|https://smiletaiwan.cw.com.tw/article/7710
+老|舊三貂嶺隧道 1922 年開通，以前載煤，後來載人，1985 年換了新隧道才休息。|https://newtaipei.travel/file/2135
+冷|舊隧道關起來將近四十年，鐘乳石和蝙蝠就偷偷搬了進去。|https://newtaipei.travel/file/2135
+冷|隧道的天花板黑黑的，那是以前蒸汽火車留下來的煤煙。|https://newtaipei.travel/file/2135
+冷|隧道口有一片水，像鏡子一樣，可以照出上下兩個洞口。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E4%B8%89%E8%B2%82%E5%B6%BA/
+冷|為了不吵醒蝙蝠，隧道裡的燈很暗，也不能開閃光燈。想去要先上網預約。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E4%B8%89%E8%B2%82%E5%B6%BA/
+文|到不了的地方，不是遠，只是要換一種方法來。
+文|水一直滴，山一直在聽。
+文|分開走的兩條鐵路，在這裡還牽著手。
+文|沒有馬路的地方，安靜會走得比較近。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
