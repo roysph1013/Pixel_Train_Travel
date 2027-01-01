@@ -1358,4 +1358,57 @@ for(const b of `
 文|牛走得很慢，可是每一口草都有吃到。
 文|名字換過幾次，火車還是認得路。
 文|求雨的人要先把自己弄濕。
+#楊梅
+老|很久以前，有一群人走到山谷裡，又熱又渴，剛好看到滿樹的楊梅，就摘來吃。|https://vocus.cc/article/68d3f294fd89780001b83d17
+老|他們吃飽了，就決定住下來，把這裡叫做「楊梅壢」。壢就是山谷低低的地方。|https://vocus.cc/article/68d3f294fd89780001b83d17
+冷|後來楊梅樹越來越少，大家怕名字變成空的，又趕快把楊梅樹種回來。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6774
+冷|楊梅的果子圓圓紅紅，酸酸甜甜，五月到七月會成熟，小鳥也很愛吃。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6774
+老|楊梅車站搬過家，因為以前的鐵路太陡，火車爬得很辛苦。|https://today.line.me/tw/v3/article/gznYGMm
+冷|聽說舊車站拆下來的木頭沒有丟，被載到南投，蓋成了集集車站。|https://today.line.me/tw/v3/article/gznYGMm
+冷|老車站的月臺還留著一小段，現在變成衛生所門口的樓梯。|https://today.line.me/tw/v3/article/gznYGMm
+老|楊梅有一棵很老的樟樹，大約七百歲，樹下住著土地公。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6742
+冷|樹下的石碑寫著「洪武二年」，那是六百多年前皇帝的年號。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6742
+老|1994 年，伯公山上的老樹差一點被砍掉。大家守在那裡十八天，才把樹留下來。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6777
+冷|其中兩棵樹的樹幹上有大洞，可以躲進一個大人，小孩最喜歡在那裡玩捉迷藏。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6777
+老|回善寺前的老榕樹，從前陪過很多要考試的人，大家都在樹下大聲唸書。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6777
+冷|這裡有個地方叫「老坑」，本來叫「老人坑」，因為住在那裡的人都活得很久。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6742
+冷|還有一個「鳥仔窩」，是燕子蓋了好多房子的地方。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6742
+冷|「水流東」也是地名。西部的河大多往西流，那裡的水偏偏往東邊走。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6742
+文|口渴的時候遇到的那棵樹，會記得一輩子。
+文|有人願意站十八天，樹就可以再站一百年。
+文|水往哪裡流都可以，會流就好。
+#富岡
+老|富岡以前叫「伯公岡」。伯公是客家人的土地公，岡是高高的平地。|https://today.line.me/tw/v3/article/gznYGMm
+老|以前這裡只是種田的小村子。1929 年鐵路改從這裡過，蓋了車站，一下子熱鬧起來。|https://city.gvm.com.tw/article/113407
+冷|附近的稻米都送來這裡坐火車，所以車站旁邊有碾米廠，也有很多放米的倉庫。|https://city.gvm.com.tw/article/113407
+冷|放米的倉庫現在不放米了，牆上畫滿了圖，還有可愛的公仔陪你拍照。|https://smiletaiwan.cw.com.tw/article/8692
+老|1955 年，伯公岡改名叫「富岡」，「富」就是希望大家都過得好。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6742
+冷|客家人很喜歡土地公，走到哪裡都有祂。馬路口有，小吃攤旁邊有，田裡也有。|https://city.gvm.com.tw/article/113407
+冷|富岡有一座很特別的土地公廟，土地公坐在一節真的自強號車廂裡。|https://smiletaiwan.cw.com.tw/article/8692
+老|老街上最漂亮的是呂家的洋樓，蓋了兩年半，1931 年才完成。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6743
+冷|呂家洋樓的窗戶上有貝殼的圖案，二樓的窗戶還圓圓地凸出來。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6743
+老|街上有一口大井，以前大家都來這裡打水，打著打著，旁邊就長出市場和一間小廟。|https://today.line.me/tw/v3/article/gznYGMm
+冷|車站前面有幾個怪怪的小人偶，身體是用火車拆下來的零件做的。|https://www.mirrormedia.mg/story/20231128tour001
+冷|車站月臺上的椅子做成鉛筆，一邊坐著女孩，一邊坐著男孩，隔著鐵軌一起等車。|https://n.yam.com/Article/20230615805242
+老|從前要換月臺，大家得自己走過鐵軌。1998 年蓋了天橋，才不用再跑。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6742
+冷|附近的大池塘上有一隻巨大的白鷺鷥，不會飛，是藝術家做的。|https://n.yam.com/Article/20220730658339
+文|人變少的老街很安靜，剛好聽得見自己的腳步聲。
+文|坐在對面的那個人，也在等同一陣風。
+文|井水被打起來很多次，還是慢慢滿回去了。
+#新富
+冷|新富站 2017 年 9 月 6 日才開門，旁邊就是很大的火車工廠。|https://en.wikipedia.org/wiki/Xinfu_railway_station
+冷|第一年，整年只有四千多人在這裡上下車，平均一天不到五十個人。|https://en.wikipedia.org/wiki/Xinfu_railway_station
+老|火車生病了會來這裡。大家說富岡基地就是「火車的醫院」。|https://news.ltn.com.tw/news/local/paper/645438
+冷|這間醫院很大，有五十二公頃，從空中看，像一隻正在跑的獅子。|https://news.ltn.com.tw/news/local/paper/645438
+冷|這裡有一臺大力士機器，可以一次把四節車廂一起舉起來。|https://news.ltn.com.tw/news/local/paper/645438
+老|以前火車都在臺北修，後來臺北的工廠搬來這裡，火車看病就要坐遠一點。|https://news.ltn.com.tw/news/life/paper/556869
+老|蓋工廠的時候，地上原本有一間土地公廟，有兩百戶人家在拜，只好先搬走。|https://www.mirrormedia.mg/story/amp/20170807inv003
+冷|大家一直等土地公回家。可是公家的地不能蓋廟，要怎麼辦呢？|https://smiletaiwan.cw.com.tw/article/8692
+冷|最後想到一個好辦法：拿一節退休的自強號車廂，讓土地公住在火車裡。|https://smiletaiwan.cw.com.tw/article/8692
+老|那節車廂從英國來，外號叫「英國貴婦」，1978 年就到臺灣了。|https://www.mirrormedia.mg/story/amp/20170807inv003
+冷|搬車廂的那天晚上，大卡車在臺北街上慢慢繞，差點卡在橋下，天亮才到。|https://www.mirrormedia.mg/story/20170807inv002
+冷|修火車的師傅也有自己的神明，一起從臺北搬過來，說好要和土地公坐同一節車廂。|https://www.mirrormedia.mg/story/amp/20170807inv001
+文|跑了很遠的火車，也要有人問它：哪裡痛？
+文|一天只有幾十個人，車站還是會把燈開好。
+文|退休以後不跑了，也可以變成別人的家。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
