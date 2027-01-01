@@ -541,4 +541,78 @@ for(const b of `
 文|兩千多年前也有人在這裡看海，也許想的事情跟你差不多。
 文|如果覺得時間變多了，那不是錯覺，是臺東。
 文|坐了這麼久的火車，就為了在這裡什麼都不做。
+#嘉義
+老|嘉義很早以前叫「諸羅山」，據說是從原住民部落的名字來的，跟山沒有關係。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E5%98%89%E7%BE%A9%E5%8F%A4%E5%90%8D%EF%BC%9F/
+老|清朝時城裡的人一起守住了城，皇帝稱讚他們忠義，就把諸羅改名叫「嘉義」。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E5%98%89%E7%BE%A9%E5%8F%A4%E5%90%8D%EF%BC%9F/
+冷|嘉義也叫「桃城」。不是因為產桃子，是以前的城牆圍起來像一顆桃子。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E5%98%89%E7%BE%A9%E5%8F%A4%E5%90%8D%EF%BC%9F/
+冷|市中心的噴水池那一帶，以前叫「桃仔尾」，就是桃子尖尖的那一頭。|https://uptogo.com.tw/%e6%97%85%e9%81%8a/%e5%98%89%e7%be%a9%e5%99%b4%e6%b0%b4%e6%b1%a0%e4%bb%80%e9%ba%bc%e6%99%82%e5%80%99%e5%99%b4%e6%b0%b4%ef%bc%9f/
+老|嘉義車站 1933 年蓋好時，大家說它是全島第一摩登的火車站。|https://smiletaiwan.cw.com.tw/article/5668
+冷|大廳上面有一圈高高的窗，白天抬頭，就看得到光照進來。|https://smiletaiwan.cw.com.tw/article/5668
+冷|候車廳以前叫「三等待合室」，是給買三等票的人等車的地方。|https://smiletaiwan.cw.com.tw/article/5668
+冷|2021 年整理車站時，設計師做的不是加東西，是把多餘的東西拿掉。|https://smiletaiwan.cw.com.tw/article/5668
+老|車站地下挖出一座 1908 年的轉車台。以前的火車頭要在上面轉一圈，才能掉頭。|https://newtalk.tw/news/view/2024-02-29/910347
+老|阿里山鐵路 1912 年通車，一開始是為了把山上的大木頭載下來。|https://smiletaiwan.cw.com.tw/article/5253
+老|森林鐵路的小火車，最早是從北門站出發，不是從這裡。|https://today.line.me/tw/v3/article/PGDZkqj
+冷|北門站用阿里山的紅檜蓋成。旁邊以前有一座像湖一樣大的池子，專門泡木頭。|https://today.line.me/tw/v3/article/PGDZkqj
+冷|因為木頭多，嘉義到現在還有大約六千棟木造房子。|https://www.thenewslens.com/article/271000
+冷|站前的中山路以前叫「大通」，中正路叫「二通」，都是從車站一路通到嘉義公園。|https://www.thenewslens.com/article/271000
+老|1931 年，嘉義農林的棒球隊坐船去日本打甲子園，第一次去就拿了第二名。|https://www.thenewslens.com/article/66176
+冷|噴水池中間站著投手吳明捷，投球的樣子像老鷹張開翅膀。2026 年他才整理好回來。|https://udn.com/news/story/7326/9649059
+老|火雞是以前駐臺美軍帶進來的。據說有位師傅把拜拜的雞肉切絲鋪在飯上，就紅了。|https://www.foodnext.net/issue/paper/6851124748
+冷|有外國朋友問：嘉義的雞肉飯為什麼會噴水又噴火？原來是誤會了「噴水火雞肉飯」這個店名。|https://n.yam.com/Article/20240821494735
+冷|問嘉義人哪家雞肉飯最好吃，每個人說的都不一樣。問十個人，可能有十個答案。|https://smiletaiwan.cw.com.tw/article/1160
+冷|嘉義做過一碗九百二十二公斤的火雞肉飯，拿到了金氏世界紀錄。|https://n.yam.com/Article/20240821494735
+文|上山的人在這裡換車，下山的人在這裡想念山。
+文|木頭城市的味道，要等雨停了才聞得到。
+文|吃一碗雞肉飯的時間，剛好夠認識這座城市一點點。
+文|不急著上阿里山也沒關係，山一直都在那裡等。
+#新竹
+老|新竹以前叫「竹塹」，是原住民道卡斯族的話，據說意思是「海邊」。|https://nctl.web.nycu.edu.tw/getting-around/
+冷|新竹風大，是因為地形像一個畚箕，把海上的風都裝了進來。|https://www.thenewslens.com/article/91401
+冷|農曆九月開始吹的風，叫「九降風」。三百多年前的書上，就寫著這個名字。|https://www.thenewslens.com/article/91401
+冷|米粉是風做的。老師傅說，三分靠太陽曬，七分靠風吹。|https://www.thenewslens.com/article/91401
+冷|曬米粉的人要跟著風跑。風一轉彎，竹架也要跟著轉，有時一天要搬四、五次。|https://www.thenewslens.com/article/91401
+老|1893 年，清朝蓋的鐵路只通到新竹，這裡就是終點站。|https://www.nippon.com/hk/column/g00517/
+冷|最早的新竹站只有十四坪，跟一間小公寓差不多大。|https://www.nippon.com/hk/column/g00517/
+老|最早的車站不在這裡，在十八尖山腳下，靠近現在的玻璃工藝博物館。|https://smiletaiwan.cw.com.tw/index.php/article/622
+老|現在這座車站 1913 年蓋好，是臺灣還在使用的車站裡，年紀最大的站房。|https://dguidedwalks.tw/zh-hant/node/356
+冷|屋頂又陡又尖，是因為設計車站的松崎萬長，年輕時去德國學過建築。|https://n.yam.com/Article/20230925276477
+冷|車站裝大鐘，是因為以前很少人有手錶，路過的人都要抬頭看一下時間。|https://www.nippon.com/hk/column/g00517/
+冷|新竹站跟東京車站、紐約中央車站，都結成了姊妹站。|https://wikipedia.com/wiki/Hsinchu_TRA_station
+冷|東京車站 1914 年才蓋好，新竹站比它還大一歲。|https://www.nippon.com/ja/column/g00517/
+冷|東門城的正式名字叫「迎曦門」，意思是迎接早上的太陽。|https://smiletaiwan.cw.com.tw/index.php/article/2247
+冷|東門城外面還留著護城河，現在變成可以坐著吹風的公園。|https://smiletaiwan.cw.com.tw/index.php/article/3498
+冷|以前的新竹有三圈城牆：土牆、磚石牆、竹子牆。有人說，它像一顆溏心蛋。|https://smiletaiwan.cw.com.tw/index.php/article/3498
+冷|從舊城的北門走到南門，大概只要二十分鐘。以前的城，就是這麼大。|https://smiletaiwan.cw.com.tw/index.php/article/2247
+冷|新竹的城隍爺，據說是全臺灣官位最高的。祂有夫人、有孩子，還有三個生日。|https://smiletaiwan.cw.com.tw/article/1596
+老|傳說貢丸是一位孝子想出來的。媽媽咬不動豬肉，他就把肉搥成泥，再捏成丸子。|https://www.dcard.tw/@taiwansociology/post/262044536
+冷|有一種老餅叫「竹塹餅」，裡面有豬肉、紅蔥頭和冬瓜糖，鹹鹹甜甜的。|https://www.chinatimes.com/hottopic/20200612003683-260818
+文|風把帽子吹走的時候，別生氣，它只是想跟你打招呼。
+文|老車站每天看著趕時間的人，自己卻慢慢走了一百多年。
+文|護城河不用再保護誰了，現在只負責映出天空。
+文|把煩惱拿到新竹曬一曬，風會幫忙帶走一半。
+#臺中
+老|臺中以前叫「大墩」。墩就是小土丘，那座土丘現在還在臺中公園裡。|https://localwiki.org/taichung-literary-landscape/%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9C%92
+老|第一代臺中車站 1905 年啟用，是木造的，叫「臺中停車場」。|https://www.businesstoday.com.tw/article/category/183030/post/202506050017/
+老|紅磚車站 1917 年蓋好，用了快一百年，2016 年才退休。|https://www.businesstoday.com.tw/article/category/183030/post/202506050017/
+冷|一代站、二代站、三代站都留在這裡，像爺爺、爸爸和孩子住在一起。|https://filmtaichung.org.tw/scenesContent/233
+老|2016 年 10 月 15 日晚上，老車站送走最後一班車，很多人在月台上哭了。|https://www.culture.taichung.gov.tw/media/819727/%E5%B0%81%E9%9D%A2%E6%95%85%E4%BA%8B-%E8%80%81%E8%BB%8A%E7%AB%99%E9%80%80%E5%BD%B9-%E6%96%B0%E8%87%BA%E4%B8%AD%E8%B5%B7%E9%A3%9B.pdf
+冷|紅磚配上白色橫條，是當時流行的樣子。臺北的總統府也是這種風格。|https://newtalk.tw/news/view/2017-03-09/82698
+冷|老站的大拱窗，看得出東京車站的影子。東京站只比它早三年蓋好。|https://www.thenewslens.com/article/55060
+老|1908 年，西部的鐵路全部接起來了。因為臺中在中間，慶祝大會就辦在臺中公園。|https://www.thenewslens.com/article/55060
+冷|湖心亭就是為了那場通車典禮蓋的，所以它其實是鐵路的紀念品。|https://www.thenewslens.com/article/55060
+老|1900 年，臺中畫好了新的街道圖，彎彎曲曲的路，慢慢變成整齊的棋盤。|https://rdnet.taichung.gov.tw/media/428448/9222982646.pdf
+冷|中山路上的中山綠橋，就是為了 1908 年的通車典禮蓋的，到現在還能走。|https://www.culture.taichung.gov.tw/media/819727/%E5%B0%81%E9%9D%A2%E6%95%85%E4%BA%8B-%E8%80%81%E8%BB%8A%E7%AB%99%E9%80%80%E5%BD%B9-%E6%96%B0%E8%87%BA%E4%B8%AD%E8%B5%B7%E9%A3%9B.pdf
+冷|綠川以前連名字都沒有，地圖上就叫「無名溪」。|https://localwiki.org/taichung-literary-landscape/%E7%B6%A0%E5%B7%9D%E6%9D%B1%E8%A5%BF%E8%A1%97
+冷|太陽餅裡沒有太陽。它以前叫「麥芽膏餅」，又大又重，常常有人吃不完。|https://www.dcard.tw/@taiwansociology/post/260882174
+老|有客人嫌「麥芽膏餅」不好唸，老闆就用店名「太陽堂」，把它改叫太陽餅。|https://www.dcard.tw/@taiwansociology/post/260882174
+冷|太陽餅會紅，要謝謝火車。它放得久、不用加熱，很適合在車上賣。|https://www.dcard.tw/@taiwansociology/post/260882174
+老|以前火車停在臺中，就有人在月台上喊：「臺中到嘍！太陽餅帶一盒才行！」|https://www.businesstoday.com.tw/article/category/183030/post/200810160038/
+老|1966 年，畫家顏水龍為太陽堂做了一面向日葵的馬賽克牆。|https://www.culture.taichung.gov.tw/media/827042/02-%E5%A6%82%E6%AD%8C%E7%9A%84%E8%A1%8C%E6%9D%BF-%E5%9C%A8%E5%9C%B0%E7%89%B9%E8%89%B2%E7%B3%95%E9%A4%85%E5%B7%A1%E7%A6%AE.pdf
+冷|「宮原眼科」不看眼睛，賣的是冰淇淋。不過以前，這裡真的是一間眼科。|https://www.setn.com/news/880187
+冷|附近的「第四信用合作社」也不能存錢，進去同樣是吃冰的。|https://www.businesstoday.com.tw/article/category/154686/post/201308220042/
+文|新車站在趕時間，老車站在旁邊曬太陽。
+文|綠川慢慢流，流過趕車的人，也流過剛到的你。
+文|下雨也沒關係，買一塊太陽餅，就有太陽了。
+文|有些再見不用說出口，車站都替你記著。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
