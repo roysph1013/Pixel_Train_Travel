@@ -965,4 +965,56 @@ for(const b of `
 文|不是每一站都要很有名，有人在這裡下車回家，就夠了。
 文|煤挖完了，燈還亮著。
 文|快車看不到的風景，慢車都幫你留著。
+#八堵
+老|基隆河邊有五堵、六堵、七堵，八堵是最後一個。坐火車就像在數數字。|https://uptogo.com.tw/?p=848565
+老|有人說「堵」是土牆。以前的人怕被搶，搬到哪裡，就在哪裡蓋一道牆。|https://uptogo.com.tw/?p=848565
+冷|也有人說「堵」不是人蓋的，是河邊的小山。它站在河轉彎的地方，像一面牆。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E7%82%BA%E4%BD%95%E5%8F%AB%E4%B8%83%E5%A0%B5%EF%BC%9F/
+老|大家編過一個笑話：以前有一隻很會跑的雞，派五個人去堵，堵不到，派七個人也堵不到。|https://uptogo.com.tw/?p=848565
+老|最後派了八個人，終於把雞堵住，關進籠子，所以再過去的那一站叫「雞籠」。|https://uptogo.com.tw/?p=848565
+冷|另一個笑話說，這裡早上五點到八點都會塞車，所以才叫五堵到八堵。|https://uptogo.com.tw/?p=848565
+冷|火車在八堵分成兩邊，一邊去基隆看港口，一邊去宜蘭看大海，上車前要看清楚。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%8F%B0%E9%90%B5%E5%85%AB%E5%A0%B5/
+冷|走出八堵車站，第一個看到的不是馬路，是一面高高的山壁。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%8F%B0%E9%90%B5%E5%85%AB%E5%A0%B5/
+老|以前從臺北坐火車去花蓮，八堵是一定會停的大站。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%8F%B0%E9%90%B5%E5%85%AB%E5%A0%B5/
+老|後來七堵蓋了新車站，很多快車改去那邊停，八堵就慢慢安靜下來。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%8F%B0%E9%90%B5%E5%85%AB%E5%A0%B5/
+冷|早上很早的時候，還有幾班往平溪的小火車，是從八堵開出去的。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%8F%B0%E9%90%B5%E5%85%AB%E5%A0%B5/
+老|臺灣第一個火車山洞，就是從基隆挖到八堵這一邊，一共挖了三十個月。|https://smiletaiwan.cw.com.tw/article/656
+冷|山洞靠八堵的這一邊是紅磚做的門，另一邊直接鑿在石頭上，兩邊長得不一樣。|https://smiletaiwan.cw.com.tw/article/656
+文|分開的鐵軌沒有吵架，只是各自想去看不一樣的海。
+文|一出門就碰到山，那就先抬頭看看天空。
+文|追了很久都追不到的東西，也許多叫幾個朋友就好了。
+#七堵
+老|1890 年，一個蓋鐵路的工人在河邊洗便當盒，洗著洗著，盒子裡出現了亮亮的金沙。|https://smiletaiwan.cw.com.tw/article/8947
+老|消息傳開以後，好多人跑來基隆河淘金，一路往上游找，後來才找到九份的金山。|https://smiletaiwan.cw.com.tw/article/8947
+冷|所以，臺灣的淘金故事，是從一個沒洗乾淨的便當盒開始的。|https://smiletaiwan.cw.com.tw/article/8947
+老|七堵的老車站，有人說 1897 年就在了，是臺灣年紀最大的木頭車站。|https://smiletaiwan.cw.com.tw/article/656
+冷|老車站是用檜木蓋的。下過雨以後繞著它走一圈，還聞得到木頭的香味。|https://smiletaiwan.cw.com.tw/article/656
+冷|老車站的柱子和橫梁是用缺口扣在一起的，像積木一樣，不太用釘子。|https://www.funtime.com.tw/blog/?p=181750
+老|2007 年老車站要搬家，工人把它拆開，每一塊木頭都編上號碼，再一塊一塊拼回去。|https://www.funtime.com.tw/blog/?p=181750
+冷|它搬得不遠，只有三十公尺，大概就是從客廳搬到巷口。|https://www.funtime.com.tw/blog/?p=181750
+冷|老車站的屋頂混了兩種樣子，一邊像普通房子，一邊像日本的廟。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%93%AA%E5%80%8B%E7%81%AB%E8%BB%8A%E7%AB%99%E6%9C%80%E5%A5%BD%E7%8E%A9%EF%BC%9F/
+冷|老車站後面還留著一小段鐵軌和月台，只是再也沒有火車會來。|https://smiletaiwan.cw.com.tw/article/656
+老|以前老師住的紅磚宿舍空下來以後，大樹的根爬滿牆壁，房子就變成了樹屋。|https://smiletaiwan.cw.com.tw/index.php/article/4261
+老|傳說有兄弟在山上躲雨，把爸爸的骨頭先放在一個洞裡，隔天洞口就被藤蔓蓋住了。|https://smiletaiwan.cw.com.tw/index.php/article/4261
+老|看風水的人說那裡叫「猴探井」，是好地方，不要動。後來那家人真的靠煤礦發達了。|https://smiletaiwan.cw.com.tw/index.php/article/4261
+冷|七堵的菜市場藏著很多好吃的，有咖哩麵、臭粿仔，還有營養三明治。|https://smiletaiwan.cw.com.tw/article/2829
+冷|有人去吃早餐，米粉湯和米苔目都想吃，老闆就讓他各點半碗。|https://smiletaiwan.cw.com.tw/article/2829
+冷|臺鐵比賽誰的排骨便當最好吃，七堵的廚房拿過冠軍。|https://city.gvm.com.tw/article/131130
+文|最亮的東西，有時候是在洗碗的時候發現的。
+文|搬家也沒關係，把每一塊自己編好號碼，就不會弄丟。
+文|兩樣都想要的時候，問問看可不可以各一半。
+文|沒有火車的月台，還是很適合等一個人。
+#百福
+冷|百福夾在五堵和七堵中間。照順序應該叫「六堵」，卻拿到了一個很吉利的名字。|https://uptogo.com.tw/?p=848565
+老|車站 2007 年才開，是為了讓住在附近的人，不用再跑到隔壁站坐車。|https://www.wikiwand.com/en/articles/Baifu_railway_station
+冷|這裡只有區間車會停。早上和晚上，月台上大多是上班、上學的人。|https://www.wikiwand.com/en/articles/Baifu_railway_station
+冷|附近的路也很有福氣，有福一街、福二街，還有百一街、百二街。|https://rent.591.com.tw/22514533
+冷|從車站過馬路有一座天橋，八十五公尺長，屋頂彎彎的，下雨天也不會淋濕。|https://www.cna.com.tw/news/aloc/201710050226.aspx
+冷|百福公園是基隆第二大的公園，裡面有一塊濕地，住著赤蛙和豆娘。|https://wantrich.chinatimes.com/news/20260404900060-420501
+冷|公園的溜滑梯做成一隻大赤蛙。小朋友從青蛙身上溜下來，真的青蛙在旁邊看。|https://news.ltn.com.tw/news/life/breakingnews/5392177
+冷|社區裡的百福宮在三樓，要爬樓梯上去，才能跟媽祖打招呼。|https://vocus.cc/article/5f3e58cefd89780001261038
+冷|基隆河在這裡轉了一個大彎，像是捨不得走太快。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E7%82%BA%E4%BD%95%E5%8F%AB%E4%B8%83%E5%A0%B5%EF%BC%9F/
+老|人家說臺鐵的站名有五堵、七堵、八堵，少了六堵。其實六堵還在，只是沒有車站。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E7%82%BA%E4%BD%95%E5%8F%AB%E4%B8%83%E5%A0%B5%EF%BC%9F/
+文|一百個福氣聽起來很多，其實一天找到一個就夠了。
+文|青蛙不趕火車，牠只等下雨。
+文|天橋有屋頂，是有人想到你可能沒帶傘。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
