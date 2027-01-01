@@ -466,4 +466,79 @@ for(const b of `
 文|對號車從這裡呼嘯而過，只有慢車知道它的好。
 文|把想念的人的名字，寫在車票背面吧。
 文|木頭記得很多人的腳步，你的也會留下來。
+#花蓮
+老|花蓮以前叫「洄瀾」。溪水衝進太平洋，和海浪撞在一起轉圈圈，看到的人就這樣叫它。|https://uptogo.com.tw/?p=1672112
+老|1874 年，沈葆楨寫報告給皇帝，照著「洄瀾」的聲音寫成了「花蓮」。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E8%8A%B1%E8%93%AE%E5%88%A5%E5%90%8D%EF%BC%9F/
+冷|花蓮的「蓮」跟蓮花沒有關係，只是聲音像。不過 1980 年，蓮花還是當上了縣花。|https://uptogo.com.tw/%E6%96%87%E5%8C%96/%E6%B4%84%E7%80%BE%E4%BB%80%E9%BA%BC%E6%84%8F%E6%80%9D%EF%BC%9F/
+老|更早的時候，這裡叫「奇萊」，是從撒奇萊雅族的名字來的。|https://uptogo.com.tw/?p=659242
+老|撒奇萊雅族曾經躲在阿美族裡生活一百多年，2007 年才找回自己的名字。|https://uptogo.com.tw/?p=659242
+冷|阿美族的漁人說「不要被第五個拿走」。意思是撐過第五道浪，外面就平靜了。|https://uptogo.com.tw/?p=1672112
+老|最早的街在溪口的海邊，常常淹水。1899 年，整條街搬到現在的市區來。|https://student.hlc.edu.tw/action/file/920/20250919124638852.pdf
+老|馬偕牧師來的時候，看到的花蓮只有沙堤上兩排茅草屋。|https://student.hlc.edu.tw/action/file/920/20250919124638852.pdf
+老|舊的花蓮車站在市中心，現在是鐵道文化園區。1980 年北迴線通車後，熱鬧才慢慢搬走。|https://city.gvm.com.tw/article/77832
+冷|以前花蓮到臺東的鐵軌只有 76 公分寬，比西部的窄很多，所以火車也比較小。|https://student.hlc.edu.tw/action/file/384/20220914130317784.pdf
+冷|有很長一段時間，花東的鐵路跟臺灣其他地方都不相連，像一個自己的火車王國。|https://www.housefeel.com.tw/article/%E5%8F%B0%E6%9D%B1%E7%81%AB%E8%BB%8A%E7%AB%99-%E6%9D%B1%E9%83%A8%E9%90%B5%E8%B7%AF-%E7%99%BC%E5%B1%95/
+老|鐵道園區裡的老辦公廳是 1932 年改建的，木造房子圍成一圈，中間是院子。|https://student.hlc.edu.tw/action/file/384/20220914130317784.pdf
+冷|園區裡有一間小電影院，以前是訓練火車司機的地方。|https://city.gvm.com.tw/article/77832
+冷|七星潭不是潭，是海。原本真的有潭，後來填掉蓋機場，居民搬到海邊，名字也一起帶過去。|https://blog.udn.com/gloomybear/42491714
+冷|七星潭沒有沙灘，只有圓圓的石頭。看看就好，不要帶回家。|https://blog.udn.com/gloomybear/42491714
+老|松園別館以前是日本軍方的辦公室，一般人不能進去。現在誰都能來看松樹和海。|https://supertaste.tvbs.com.tw/travel/338015
+冷|松園賣一種松葉打成的果汁，喝的就是門口那種松樹的味道。|https://supertaste.tvbs.com.tw/travel/338015
+老|「花蓮薯」在 1899 年就有了。那時候的花蓮，才剛搬到現在的市區。|https://supertaste.tvbs.com.tw/travel/353645
+冷|餛飩在花蓮叫「扁食」。有家老店只賣這一種，想加麵也沒有。|https://blog.udn.com/gloomybear/42396916
+老|1927 年開的「新味醬油」，到現在還是用手工慢慢釀。|https://supertaste.tvbs.com.tw/travel/350419
+文|山在左手邊，海在右手邊，走在中間的人，不用急著選。
+文|海浪來了又走，從來不問你什麼時候要回去。
+文|把鞋子脫掉，坐在石頭上，聽海浪退下去時石頭唱歌。
+文|有些地方是用來趕路的，花蓮是用來把路忘掉的。
+#頭城
+老|頭城是漢人進宜蘭開墾的第一站，所以叫「開蘭第一城」。|https://supertaste.tvbs.com.tw/food/357701
+冷|從頭城往南走，會遇到二圍、三圍、四圍。「圍」就是開墾的人圍起來住的地方。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E5%AE%9C%E8%98%AD%E9%A0%AD%E5%9F%8E%E7%9A%84%E5%9C%B0%E5%90%8D%E7%94%B1%E4%BE%86%EF%BC%9F/
+冷|有位官員覺得，一個地方不能有兩座城，就把「頭城」改叫「頭圍」。後來又改了回來。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E5%AE%9C%E8%98%AD%E9%A0%AD%E5%9F%8E%E7%9A%84%E5%9C%B0%E5%90%8D%E7%94%B1%E4%BE%86%EF%BC%9F/
+老|吳沙 1796 年帶著大家來開墾。同一年，慶元宮也蓋好了，是宜蘭最老的媽祖廟。|https://www.setn.com/news/696652
+老|烏石港以前停滿帆船，「石港春帆」還是蘭陽八景之一。|https://www.setn.com/news/696652
+老|後來河改了路，泥沙把港口填淺，船就不來了。現在那裡是一片安靜的水池。|https://www.setn.com/news/696652
+冷|老街南北兩頭，各有一間土地公廟。據說是為了把財氣留在街上。|https://www.wingontravel.com/discovery/scenic-toucheng-old-street-56809082
+老|「十三行」是十三間連在一起的木造老屋，以前是堆貨和做生意的地方。|https://www.setn.com/news/696652
+老|1924 年一場大水，把頭圍港也淹沒了。老街從那時候開始安靜下來。|https://www.wingontravel.com/discovery/scenic-toucheng-old-street-56809082
+冷|盧家老宅旁邊那個小池塘，以前是船停靠的港口。|https://www.setn.com/news/696652
+老|盧家大宅混合了中式、日式和西式的樣子，是宜蘭第一任縣長盧纘祥的家。|https://www.setn.com/news/696652
+老|作家李榮春一輩子都在頭城寫小說，窮到要幫人擦腳踏車，也沒有停筆。|https://vocus.cc/article/5ef31d09fd8978000117df1c
+冷|李榮春生前只出版過一本書。他走了以後，姪子在衣櫃裡找到三百萬字的稿子。|https://vocus.cc/article/5ef31d09fd8978000117df1c
+冷|李榮春文學館是一棟日式老房子，以前是小學校長的宿舍。|https://vocus.cc/article/62256445fd89780001cdae09
+老|農曆七月底，頭城會「搶孤」。大家準備祭品，紀念開墾時離開、沒有後代祭拜的人。|https://www.dcard.tw/@taiwansociology/post/262126159
+冷|搶孤要爬的柱子有十三公尺高，還塗滿滑滑的油。五個人一組，一個疊一個往上爬。|https://www.dcard.tw/@taiwansociology/post/262126159
+冷|搶孤真正要搶的，是最上面那面「順風旗」。|https://www.dcard.tw/@taiwansociology/post/262126159
+冷|蘭陽博物館斜斜的，像從地裡冒出來，是學附近一邊陡、一邊緩的「單面山」。|https://www.setn.com/news/696652
+老|車站旁邊的鐵路老宿舍整理好了，現在是可以坐下來休息的文創園區。|https://vocus.cc/article/5a420d50eceaedd6be91940c
+冷|老街上有一種「用吸的」石花凍，不加糖水，加的是用宜蘭水果煮的果醬。|https://smiletaiwan.cw.com.tw/article/7683
+文|龜山島一直在那裡。有雲的日子，它只是去睡個午覺。
+文|港口走了，海還在。老街就這樣陪著海，慢慢變老。
+文|火車還沒進站，海的味道已經先到了。
+文|走到街尾的土地公那裡，跟祂說一聲：我來過了。
+#臺東
+老|臺東車站現在的位置離市區有點遠。真正的舊站在市中心，以前火車會開進去。|https://www.housefeel.com.tw/article/%E5%8F%B0%E6%9D%B1%E7%81%AB%E8%BB%8A%E7%AB%99-%E6%9D%B1%E9%83%A8%E9%90%B5%E8%B7%AF-%E7%99%BC%E5%B1%95/
+老|現在這座車站，剛蓋好時叫「卑南站」，後來叫「臺東新站」。|https://www.housefeel.com.tw/article/%E5%8F%B0%E6%9D%B1%E7%81%AB%E8%BB%8A%E7%AB%99-%E6%9D%B1%E9%83%A8%E9%90%B5%E8%B7%AF-%E7%99%BC%E5%B1%95/
+冷|當年很多人希望車站蓋在離市區近一點的康樂，最後還是蓋在這裡。|https://www.housefeel.com.tw/article/%E5%8F%B0%E6%9D%B1%E7%81%AB%E8%BB%8A%E7%AB%99-%E6%9D%B1%E9%83%A8%E9%90%B5%E8%B7%AF-%E7%99%BC%E5%B1%95/
+老|1980 年蓋車站時，一挖下去，挖到兩千多年前的村子。|https://news.pts.org.tw/article/733049
+老|為了這些寶物，考古的人搶救了將近十年，挖出好幾萬件陶器和石器。|https://news.pts.org.tw/article/733049
+冷|車站後面就是卑南遺址公園，是臺灣第一座直接蓋在現場的考古公園。|https://news.pts.org.tw/article/733049
+冷|遺址裡有很多漂亮的玉器。掉在住家地面的多半破了，放在石板棺裡的比較完整。|https://file.moc.gov.tw/001/Upload/OldFiles/AdminUploads/contenthistory/26-2.pdf
+老|往北的鐵路，有一段本來是糖廠運甘蔗的小火車路，1922 年才被政府買下來。|https://www.housefeel.com.tw/article/%E5%8F%B0%E6%9D%B1%E7%81%AB%E8%BB%8A%E7%AB%99-%E6%9D%B1%E9%83%A8%E9%90%B5%E8%B7%AF-%E7%99%BC%E5%B1%95/
+老|1992 年南迴線全線通車，火車終於可以繞臺灣一整圈，臺東就是其中一站。|https://www.housefeel.com.tw/article/%E5%8F%B0%E6%9D%B1%E7%81%AB%E8%BB%8A%E7%AB%99-%E6%9D%B1%E9%83%A8%E9%90%B5%E8%B7%AF-%E7%99%BC%E5%B1%95/
+冷|「鐵花村」的名字不是花，是一個人。胡鐵花以前是管理臺東的官員，也是胡適的爸爸。|https://www.nownews.com/news/3663773
+老|胡鐵花留下一本《臺東州採訪冊》，記下了那時候臺東人的生活。|https://www.nownews.com/news/3663773
+冷|鐵花村以前是鐵路局的倉庫和宿舍，現在晚上會唱歌。|https://travel.yam.com/article/127728
+冷|鐵花村那些熱氣球小燈籠，很多是大家自己畫的。慢慢看，會看到好笑的。|https://gofunit.com/%e5%8f%b0%e6%9d%b1%e9%90%b5%e8%8a%b1%e6%9d%91-%e5%8f%b0%e6%9d%b1%e6%96%87%e5%89%b5%ef%bd%9c%e5%bd%a9%e7%b9%aa%e7%86%b1%e6%b0%a3%e7%90%83%e7%87%88%e6%b5%b7%e7%85%a7%e4%ba%ae%e5%a4%9c%e7%a9%ba/
+冷|元宵節的「炸寒單」，是因為傳說寒單爺怕冷，大家就放鞭炮幫祂取暖。|https://www.nownews.com/news/3224450
+冷|站在轎子上的寒單爺只穿一條紅短褲，手上拿著榕樹枝擋鞭炮。|https://www.nownews.com/news/3224450
+冷|還有一種傳說：寒單爺以前是地方上的壞人，後來改過了，才站出來讓大家炸。|https://www.nownews.com/news/6791286
+冷|琵琶湖不是人挖的，是地下水自己冒出來的，形狀像一把琵琶。|https://blog.udn.com/viki021013/27060950
+冷|海邊那片木麻黃又密又暗，遠遠看黑黑的，所以大家叫它「黑森林」。|https://blog.udn.com/viki021013/27060950
+冷|市區的鯉魚山只有五十公尺高，慢慢走來回大約四十分鐘。|https://vocus.cc/article/683ff6affd897800013f6a5d
+冷|鯉魚山的步道有「鯉眼」和「鯉首」兩座觀景台，走一趟，就像走過一條魚。|https://vocus.cc/article/683ff6affd897800013f6a5d
+文|這裡的太陽起得早，人卻可以慢慢起床。
+文|兩千多年前也有人在這裡看海，也許想的事情跟你差不多。
+文|如果覺得時間變多了，那不是錯覺，是臺東。
+文|坐了這麼久的火車，就為了在這裡什麼都不做。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
