@@ -1,4 +1,4 @@
-const APP_VERSION='1.2.6',CHANGELOG=[['1.2.6','有專屬故事的車站增加到 22 站，這次加了花蓮、頭城、臺東。'],['1.2.2','臺南、礁溪、內灣、福隆、彰化、左營有了專屬故事。'],['1.2.1','小站的順路行程改成一次加一站，排不下會直接說。回程改挑最早到家的車。'],['1.2.0','新玩法「火車大富翁」：擲骰子決定下一站，到站做任務，還有一張金牌可以換站，到「玩法」切換。抽到小站會問你要不要多排幾站，也會提醒下一班和末班車。'],['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
+const APP_VERSION='1.3.0',CHANGELOG=[['1.3.0','蓋章搬到車票上，就在 QR 碼旁邊。抽到車站後，大按鈕改成「看這一站」，想再抽要按「重抽」，不會誤按。'],['1.2.6','有專屬故事的車站增加到 22 站，這次加了花蓮、頭城、臺東。'],['1.2.2','臺南、礁溪、內灣、福隆、彰化、左營有了專屬故事。'],['1.2.1','小站的順路行程改成一次加一站，排不下會直接說。回程改挑最早到家的車。'],['1.2.0','新玩法「火車大富翁」：擲骰子決定下一站，到站做任務，還有一張金牌可以換站，到「玩法」切換。抽到小站會問你要不要多排幾站，也會提醒下一班和末班車。'],['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
 {
 const $=i=>document.getElementById(i),RG=['北部','中部','南部','東部'];
 const h=(t,p,...c)=>{const e=document.createElement(t);for(const k in p||{})k==='class'?e.className=p[k]:k.startsWith('on')?e[k]=p[k]:e.setAttribute(k,p[k]);e.append(...c.flat().filter(x=>x!=null&&x!==''));return e};
@@ -43,7 +43,7 @@ addEventListener('scroll',spot,{passive:true});
 for(const e of['pointerup','keydown'])addEventListener(e,()=>{const f=!Sound.on;Sound.unlock();if(f)setTimeout(tune,60)},true);
 $('press').onclick=()=>{$('top').classList.remove('title');setTimeout(()=>Sound.fx('start'),80);S.cur?say(Talk.back({站:S.cur}),true):paint();M.redraw();tune()};
 // 一般按鈕的音效
-document.addEventListener('click',e=>{const b=e.target.closest('button,a,summary');if(!b||['go','open','done','snd','press','again','chat','song','bookb','stampb','asky','askn','ax','cundo','menu','abx','inst','share','exp','imp','updb'].includes(b.id))return;Sound.fx(b.closest('.set')?'move':'ok')});
+document.addEventListener('click',e=>{const b=e.target.closest('button,a,summary');if(!b||['go','redo','open','done','snd','press','again','chat','song','bookb','stampb','asky','askn','ax','cundo','menu','abx','inst','share','exp','imp','updb'].includes(b.id))return;Sound.fx(b.closest('.set')?'move':'ok')});
 $('from').addEventListener('change',()=>Sound.fx('ok'));
 let ty=0,ty2=0;
 function chat(t){clearInterval(ty2);const m=$('line');if(matchMedia('(prefers-reduced-motion:reduce)').matches){m.textContent=t;return}let k=0;m.textContent='';ty2=setInterval(()=>{m.textContent=t.slice(0,++k);if(k%2)Sound.fx('blip');if(k>=t.length)clearInterval(ty2)},32)}
@@ -117,13 +117,16 @@ function paint(quiet){
   $('at').hidden=!S.when;$('at').value=S.at;
   const P=pool();M.set(P,G.from()<0?ix(S.from):G.from());
   $('go').disabled=busy||!P.length;
-  $('go').textContent=G.on()?'擲骰子':'出發！';G.panel();
+  dock();G.panel();
   $('pool').textContent=S.mode?'擲骰子決定往前幾站，到站做任務，再擲下一站。只會走到趕得上回家的地方。':P.length?`符合條件的有 ${P.length} 站`:'沒有符合的車站，放寬條件試試';
   if(!busy&&!quiet&&!$('top').classList.contains('title'))say(P.length?hello(P.length):Talk.none(),false);
   past();
 }
+// 抽到之後，大按鈕改成「看這一站」，要再抽得按「重抽」
+let got=false;
+function dock(){const k=got&&!S.mode&&!!S.cur;$('redo').hidden=!k;$('go').parentNode.classList.toggle('got',k);$('go').textContent=S.mode?'擲骰子':k?'看這一站':'抽一站';if(k&&!busy)$('go').disabled=false;$('redo').disabled=busy||!pool().length}
 let sig='';
-function hello(n){if(S.mode){sig='';return G.on()?'準備好就擲骰子，去下一站！':`火車大富翁！從${S.from}出發，按「出發」擲第一次骰子。`}const q=[S.reg,S.days,S.lim,S.size].join();const changed=sig&&sig!==q;sig=q;return Talk.hello({家:S.from,數:n,days:S.days,lim:S.lim,changed})}
+function hello(n){if(S.mode){sig='';return G.on()?'準備好就擲骰子，去下一站！':`火車大富翁！從${S.from}出發，按「擲骰子」開始。`}const q=[S.reg,S.days,S.lim,S.size].join();const changed=sig&&sig!==q;sig=q;return Talk.hello({家:S.from,數:n,days:S.days,lim:S.lim,changed})}
 $('open').onclick=()=>{Sound.fx('open');$('sheet').showModal();$('sheet').focus()};$('sheet').addEventListener('close',()=>Sound.fx('close'));$('done').onclick=()=>$('sheet').close();$('sheet').onclick=e=>{if(e.target===$('sheet'))$('sheet').close()};
 const later=()=>setTimeout(()=>{if(S.cur&&!busy)show(ix(S.cur),false)});
 $('from').onchange=e=>{S.from=e.target.value;save();paint();later()};
@@ -142,18 +145,18 @@ function draw(){
   travel(win);
 }
 function travel(win,msg){
-  stop();busy=true;$('go').disabled=true;$('open').disabled=true;say(Talk.ride(),false);
+  stop();busy=true;$('go').disabled=$('redo').disabled=true;$('open').disabled=true;say(Talk.ride(),false);
   Sound.fx('horn');tune();
   M.ride(win,()=>{
     busy=false;Sound.fx('arrive');$('go').disabled=$('open').disabled=false;
-    S.cur=ST[win][0];S.hist=[S.cur,...S.hist.filter(x=>x!==S.cur)].slice(0,12);save();
+    got=true;S.cur=ST[win][0];S.hist=[S.cur,...S.hist.filter(x=>x!==S.cur)].slice(0,12);save();
     say(msg||Talk.arrive({站:S.cur,縣:ST[win][2],line:PLACE[S.cur].line,days:S.days,few:ST[win][10]<30,min:reach()?.[win]??100}),true);show(win,false);paint(true);setTimeout(tune,900);
     if(!S.mode&&G.small(win)){C.spoke=S.cur;setTimeout(()=>S.cur===ST[win][0]&&$('plus').querySelector('.go2b')&&C.say('這站小小的。往下滑，我可以幫你順路加一站。'),1200)}
     setTimeout(()=>{if(!busy&&scrollY<60)$('res').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},5200);
   });
 }
 $('say').onclick=()=>{if(busy)return;if(!$('nx').hidden)$('res').scrollIntoView({behavior:'smooth'});else{const n=pool().length;say(n?hello(n):Talk.none(),false)}};
-$('go').onclick=draw;$('again').onclick=()=>{scrollTo({top:0});draw()};
+$('go').onclick=()=>{if(got&&!S.mode&&S.cur){if(!busy){Sound.fx('ok');$('res').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}else draw()};$('redo').onclick=draw;$('again').onclick=()=>{scrollTo({top:0});draw()};
 
 // ---- 蓋章與收集冊 ----
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())},dot=d=>d?d.replace(/-0?/g,'.'):'日期沒記到';
@@ -165,7 +168,12 @@ const COUNTY=Object.entries(ST.reduce((a,x,i)=>{if(x[10])(a[x[2]]??=[]).push(i);
 const memoP={},pic=(i,ph)=>{const k=i+(ph||'d');const c=memoP[k]??=photo(i,ph||'d'),o=document.createElement('canvas');o.width=c.width;o.height=c.height;o.getContext('2d').drawImage(c,0,0);return o};
 const pmk=n=>{const c=postmark(ix(n),S.stamp[n].d);c.className='pmk';return c};
 function lab(hit){
-  const n=S.cur,b=$('stampbox');if(!n)return;
+  const n=S.cur,b=$('stampbox'),t=$('trains').querySelector('.seal');if(!n)return;
+  if(t){ // 有車票就蓋在車票上，沒有車票才用下面的按鈕
+    b.replaceChildren();
+    if(!S.stamp[n]){t.replaceChildren(h('button',{id:'stampb',class:'ring',type:'button',onclick:askStamp},h('b',{},'蓋章'),'到了再蓋'));return}
+    const c=pmk(n);if(hit)c.classList.add('hit');
+    t.replaceChildren(h('button',{type:'button','aria-label':`已經去過${n}，看紀念卡`,onclick:()=>openCard(n)},c));return}
   if(!S.stamp[n]){b.replaceChildren(h('button',{id:'stampb',type:'button',class:'pb',onclick:askStamp},'我真的來過了，蓋章！'));return}
   const c=pmk(n);if(hit)c.classList.add('hit');
   b.replaceChildren(h('div',{class:'box done'},c,h('div',{},h('p',{},hit?'收集完成！':'已經去過了'),h('p',{class:'soft'},`${dot(S.stamp[n].d)}・第 ${S.been.length} / 240 站`),h('button',{type:'button',class:'tx',onclick:()=>openCard(n)},'看紀念卡'))));
@@ -175,7 +183,7 @@ $('askn').onclick=()=>{Sound.fx('close');$('ask').close()};
 $('asky').onclick=()=>{
   $('ask').close();const n=S.cur,m0=MEDAL.filter(m=>m[2]()).map(m=>m[0]),t0=title();
   S.stamp[n]={d:today(),p:phaseNow,u:Date.now()};delete S.del[n];S.been=Object.keys(S.stamp);save();push(n);
-  Sound.fx('stamp');lab(true);paint(true);ride(ix(n));M.redraw();
+  Sound.fx('stamp');paint(true);ride(ix(n));lab(true);M.redraw();
   const nw=MEDAL.filter(m=>m[2]()&&!m0.includes(m[0])).map(m=>m[0]),c=COUNTY.find(([,L])=>L.includes(ix(n)));const left=c[1].filter(i=>!S.stamp[ST[i][0]]).length;
   setTimeout(()=>{Sound.fx('arrive');C.say(nw.length?`拿到徽章「${nw[0]}」！`:title()!==t0?`你現在是「${title()}」了！`:left?`${c[0]}還差 ${left} 站就收滿了。`:Talk.been({站:n}))},700);
 };
@@ -193,7 +201,7 @@ function drawAlbum(){
       const n=ST[i][0],m=S.stamp[n],k=m?'':met.has(n)?'met':'no';
       return h('button',{type:'button',class:'cd '+k,'aria-label':n+(m?'，去過了':'，還沒去過'),onclick:()=>openCard(n)},h('span',{class:'ph'},m?[pic(i,m.p),pmk(n)]:k==='met'?pic(i,'d'):'？'),n)})));
   }
-  $('agrid').replaceChildren(...(out.length?out:[h('p',{class:'soft'},'還沒有章。去一個車站走走，回來按「蓋章」吧。')]));
+  $('agrid').replaceChildren(...(out.length?out:[h('p',{class:'soft'},'還沒有章。去一個車站走走，回來在車票上蓋章吧。')]));
 }
 let cn='';
 function openCard(n){
@@ -241,13 +249,14 @@ function ticket(r,day,slim){
   const stop=(s,m,t)=>[h('div',{class:'ts'},h('b',{},s[0]),h('span',{lang:'en'},s[1].replace(/_.*/,''))),h('div',{class:'tt'},h('b',{},clock(m)),h('span',{},t))];
   const legs=h('div',{class:'tl'},slim?null:h('p',{class:'tc'},`${a[11]}-${b[11]}-${md} ${clock(r.dep)}`),L.flatMap((l,k)=>[k?h('p',{class:'tw'},`${ST[l.a][0]}轉車，等 ${l.dep-L[k-1].arr} 分鐘`):null,
     h('p',{class:'tg'},h('span',{},`${KIND[l.ty]} ${l.no} 次`,one?null:h('small',{},`${clock(l.dep)} → ${clock(l.arr)} 到${ST[l.b][0]}`)),h('a',{href:official(l,day),target:'_blank',rel:'noopener'},'官網核對'))]));
-  const way=h('div',{class:'tv'},...stop(a,r.dep,'開'),h('div',{class:'ta'},h('i'),one?(+String(l.no).replace(/\D/g,'')%2?'逆行':'順行'):`轉乘 ${L.length-1} 次`),slim?h('div',{class:'tt'},h('span',{},span(r.arr-r.dep))):h('span'),...stop(b,r.arr,late?'隔天到':'到'));
+  const way=h('div',{class:'tv'},...stop(a,r.dep,'開'),h('div',{class:'ta'},h('i'),one?(+String(l.no).replace(/\D/g,'')%2?'逆行':'順行'):`轉乘 ${L.length-1} 次`),slim?h('div',{class:'tt'},h('span',{},span(r.arr-r.dep))):h('div',{class:'tt'},h('span',{class:'dur'},span(r.arr-r.dep))),...stop(b,r.arr,late?'隔天到':'到'));
   if(slim)return h('div',{class:'tk slim'},way,legs);
   return h('div',{class:'tk'},h('p',{class:'th'},h('i'),'抽一站，去走走',h('i')),h('p',{class:'td'},date),
     h('div',{class:'tp'},h('span',{},G.on()?'大富翁':S.days===1?'一日遊':'兩天一夜'),h('span',{},one?KIND[l.ty]:'轉乘',h('small',{lang:'en'},one?KEN[l.ty]:'TRANSFER'))),
-    way,h('div',{class:'tq'},qr(),h('div',{},h('b',{},span(r.arr-r.dep)),h('span',{},'紀念用，不能搭車'),h('span',{class:'no'},`A${a[11]}${b[11]}-${p2(L.length)}${md}`))),legs);
+    way,h('div',{class:'tq'},qr(),h('div',{class:'seal'})),h('div',{class:'tn'},h('span',{},'紀念用，不能搭車'),h('span',{},`A${a[11]}${b[11]}-${p2(L.length)}${md}`)),legs);
 }
-function ride(i){
+function ride(i){trains(i);lab()}
+function trains(i){
   const box=$('trains'),leg=G.leg(i),f=leg?leg.f:ix(S.from),home=leg?leg.home:f;
   if(!T){box.replaceChildren(h('p',{class:'soft'},T===null?'時刻表載入中…':'時刻表載入失敗，重新整理頁面再試一次。'));return}
   if(i===f){shown=null;G.extra(i,null);box.replaceChildren(h('p',{},'你已經在這一站了。'));return}
