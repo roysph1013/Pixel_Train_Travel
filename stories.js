@@ -1017,4 +1017,53 @@ for(const b of `
 文|一百個福氣聽起來很多，其實一天找到一個就夠了。
 文|青蛙不趕火車，牠只等下雨。
 文|天橋有屋頂，是有人想到你可能沒帶傘。
+#五堵
+老|紅磚砌的五堵舊山洞有一百多歲了。以前是火車走的，現在換腳踏車走。|https://travel.yam.com/article/125425
+冷|山洞南邊的門上刻著「見可而進」四個大字，意思是：看清楚了，再往前走。|https://news.ltn.com.tw/news/local/paper/875488
+冷|山洞兩邊的門做得像城堡的門，火車進去的時候，好像要去攻城。|https://news.ltn.com.tw/news/local/paper/875488
+老|山洞沒人用的那些年，附近的小孩都被大人警告：「不可以跑去山洞玩！」|https://travel.yam.com/article/125425
+冷|現在山洞裡點了壁燈，下雨也淋不到，變成大人和小孩散步的地方。|https://travel.yam.com/article/125425
+老|以前汐止山上挖出來的煤，會用臺車一車一車推到五堵車站，再搭火車走。|https://vocus.cc/article/67a428d4fd8978000184d4cd
+冷|腳踏車道旁邊還有一條載水泥的鐵路。有小朋友每次都在那裡等「幸福水泥號」。|https://travel.yam.com/article/115209
+冷|從五堵騎腳踏車穿過老山洞，就會從新北市騎到基隆市，不用爬山。|https://smiletaiwan.cw.com.tw/article/2469
+老|有人帶爸媽回來散步，才知道他小時候走的地方，也是爸媽年輕時走的地方。|https://vocus.cc/article/641ecd37fd89780001323f11
+冷|從五堵一路沿著河騎到圓山，大約三十三公里，全部都有河陪你。|https://smiletaiwan.cw.com.tw/article/2469
+冷|五堵有兩個：北邊的屬於基隆，南邊的屬於汐止。一個名字，住在兩個城市。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E7%82%BA%E4%BD%95%E5%8F%AB%E4%B8%83%E5%A0%B5%EF%BC%9F/
+文|看清楚了再往前走，慢一點也沒關係。
+文|山洞最黑的地方，離出口已經不遠了。
+文|大人說不可以去的地方，長大以後可以牽著他們一起去。
+#汐止
+老|汐止以前叫「水返腳」。海水漲潮會一路推到這裡，然後轉身回家。|https://www.cw.com.tw/article/5128481
+冷|「汐止」也是同一個意思：潮汐走到這裡，就停了。|https://www.cw.com.tw/article/5128481
+老|也有人說，是因為前面的水太急，船開不上去，只好在這裡把貨搬下來。|https://vocus.cc/article/67a428d4fd8978000184d4cd
+老|以前的讀書人喜歡坐在河邊，聽水輕輕碰到沙子的聲音，還替它取名叫「灘音」。|https://www.cw.com.tw/article/5128481
+老|汐止是因為船才熱鬧的。有人說，兩百多年前這裡就有一條街了。|https://www.cw.com.tw/article/5128481
+老|送信的人走淡蘭古道去宜蘭，會在這裡停下來吃飯、休息，再繼續走。|https://vocus.cc/article/610f78f2fd89780001430676
+老|後來山上種滿了茶，整條街都是曬茶葉的香味，水返腳變成賣茶的地方。|https://vocus.cc/article/67a428d4fd8978000184d4cd
+老|再後來，大家發現山裡有煤，種茶的人放下籃子，拿起鏟子去挖煤。|https://www.cw.com.tw/article/5128481
+老|有一位靠煤和金子發財的老闆，蓋了一座很大的花園叫「斯園」，現在已經不見了。|https://city.gvm.com.tw/article/107516
+老|老街有一間做紅龜粿的店，1897 年就開了，比爺爺的爺爺還老。|https://vocus.cc/article/67a428d4fd8978000184d4cd
+冷|紅龜粿裡面可以包紅豆、花生，也可以包鹹的綠豆和菜脯。|https://vocus.cc/article/67a428d4fd8978000184d4cd
+冷|老街有一間建順茶行，已經開了一百多年，以前附近山上的茶都會送到那裡。|https://newtaipei.travel/file/1167
+冷|車站的高架橋下面有一小段很老的鐵路，是清朝劉銘傳蓋的，躲在那裡一百多年。|https://vocus.cc/article/67a428d4fd8978000184d4cd
+冷|菜市場的牆上寫著像九九乘法表的東西，其實是老闆先算好，買幾個多少錢。|https://vocus.cc/article/641ecd37fd89780001323f11
+冷|爬上大尖山，可以同時看到臺北 101 和海上的基隆嶼。|https://today.line.me/tw/v2/article/oqwwm76
+老|以前下大雨汐止常常淹水。後來上游挖了一條路讓水先流進海裡，才慢慢不淹了。|https://udn.com/news/story/120910/8828015
+文|連海水都知道，走到累了就該回家。
+文|河邊的聲音很小，要很安靜的人才聽得到。
+文|今天先到這裡就好，這不叫放棄，叫汐止。
+文|水來過很多次，可是大家還是把店門打開。
+#汐科
+冷|汐科不是一個老地名，是「汐止科學園區」的意思，車站 2007 年才開。|https://www.nownews.com/news/6760367
+冷|這座車站又細又長，從頭走到尾大約六百公尺，可以當成今天的運動。|https://www.nownews.com/news/6760367
+冷|進了站還不能馬上搭車，要先走一段長長的路，才會看到月台。|https://udn.com/news/story/7323/9200754
+冷|為什麼這麼長？因為旁邊沒有空地了，車站只好沿著鐵路一直拉長。|https://udn.com/news/story/7323/9200754
+老|剛開的時候，這裡只是一座三個人就能照顧的小車站。|https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=4851&pid=9079
+冷|現在每天有兩萬多人在這裡上下車，比很多老車站都還要忙。|https://udn.com/news/story/7323/9200754
+老|開站以前，本來想裝會動的地板讓大家少走一點，可是錢不夠，就沒有裝了。|https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=4851&pid=9079
+冷|月台有一點斜斜的，行李箱會自己想去旅行，記得要抓好。|https://udn.com/news/story/7266/9200103
+冷|因為人太多，車站中間又多開了一個門，讓大家不用都擠在兩邊。|https://udn.com/news/story/7323/9200754
+文|大家都走得很快，你可以走慢一點，幫他們看一下天空。
+文|路長一點也好，可以把今天想完，再上車。
+文|下班的月台上，每個人手上都提著一點點累，和一點點想家。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
