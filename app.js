@@ -1,4 +1,4 @@
-const APP_VERSION='1.2.0',CHANGELOG=[['1.2.0','新玩法「火車大富翁」：擲骰子決定下一站，到站做任務，還有一張金牌可以換站，到「玩法」切換。抽到小站會問你要不要多排幾站，也會提醒下一班和末班車。'],['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
+const APP_VERSION='1.2.1',CHANGELOG=[['1.2.1','小站的順路行程改成一次加一站，排不下會直接說。回程改挑最早到家的車。'],['1.2.0','新玩法「火車大富翁」：擲骰子決定下一站，到站做任務，還有一張金牌可以換站，到「玩法」切換。抽到小站會問你要不要多排幾站，也會提醒下一班和末班車。'],['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
 {
 const $=i=>document.getElementById(i),RG=['北部','中部','南部','東部'];
 const h=(t,p,...c)=>{const e=document.createElement(t);for(const k in p||{})k==='class'?e.className=p[k]:k.startsWith('on')?e[k]=p[k]:e.setAttribute(k,p[k]);e.append(...c.flat().filter(x=>x!=null&&x!==''));return e};
@@ -148,7 +148,7 @@ function travel(win,msg){
     busy=false;Sound.fx('arrive');$('go').disabled=$('open').disabled=false;
     S.cur=ST[win][0];S.hist=[S.cur,...S.hist.filter(x=>x!==S.cur)].slice(0,12);save();
     say(msg||Talk.arrive({站:S.cur,縣:ST[win][2],line:PLACE[S.cur].line,days:S.days,few:ST[win][10]<30,min:reach()?.[win]??100}),true);show(win,false);paint(true);setTimeout(tune,900);
-    if(!S.mode&&G.small(win)){C.spoke=S.cur;setTimeout(()=>S.cur===ST[win][0]&&C.say('這站小小的。往下滑，我可以幫你多排幾站。'),1200)}
+    if(!S.mode&&G.small(win)){C.spoke=S.cur;setTimeout(()=>S.cur===ST[win][0]&&$('plus').querySelector('.go2b')&&C.say('這站小小的。往下滑，我可以幫你順路加一站。'),1200)}
     setTimeout(()=>{if(!busy&&scrollY<60)$('res').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},5200);
   });
 }

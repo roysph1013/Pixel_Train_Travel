@@ -176,24 +176,39 @@ function Rich(x){
     return h('div',{class:'box mini'},h('p',{class:'mt'},h('b',{},'小站提醒'),`${at?'從現在起':`你 ${hm(arr)} 到站後`}，離開${ST[i][0]}的車：`),h('ul',{},rows),
       none?h('p',{class:'warn'},none===rows.length?'今天已經沒有車離開這裡了，要等到明天。':'有一個方向今天已經沒車了。'):gap>=40?h('p',{class:'warn'},`錯過下一班，最久要再等 ${span(gap)}。下車先看好時間。`):null);
   }
-  // 順路多排幾站：只存站名，時間每次照最新的火車重算
-  function chain(i,arr,k){
-    const c={home:S.from,end:(Math.floor(arr/DAY)+1)*DAY,gone:[ST[i][0]]},list=[];let cur=i,t=arr+60;
-    for(let j=0;j<k;j++){const D=hops(cur),Q=around(cur,t,c).filter(q=>D[q.i]<=8&&q.arr-t<=100).map(q=>{const s=ST[q.i],p=PLACE[s[0]];return{...q,v:Math.random()*1.5+(s[5]?.9:0)+(STORY[s[0]]?1.2:0)+(p.fg!=='bench'?.6:0)-(S.stamp[s[0]]?1:0)-D[q.i]*.06-(q.arr-t)/90}}).sort((a,b)=>b.v-a.v),q=Q.slice(0,12).find(q=>S.days===2||home(q.i,q.arr,c));if(!q)break;list.push(ST[q.i][0]);c.gone.push(ST[q.i][0]);cur=q.i;t=q.arr+60}
-    return list;
+  // 順路加站：一次加一站。只存站名，時間每次照最新的火車重算
+  const LEAVE=60,MORE=3;
+  // 從 cur 在 t 之後搭車到 q：挑最早到的，回程才不會為了早走幾分鐘而拖過半夜
+  const ride1=(cur,q,t)=>{const w=split(t),r=plans(runs(x.T(),w.dow),n,cur,q,w.min).sort((a,b)=>a.arr-b.arr)[0];return r&&{r,w,dep:w.abs+r.dep,arr:w.abs+r.arr}};
+  // 接在 list 後面還能去哪一站；avoid 是這次不要的。回傳站名或 null
+  function nextStop(i,t,list,avoid){
+    const c={home:S.from,end:(Math.floor(t/DAY)+1)*DAY,gone:[ST[i][0],...list,...avoid]};let cur=i;
+    for(const q of list){const v=ride1(cur,ix(q),t);if(!v)return null;cur=ix(q);t=v.arr+LEAVE}
+    const D=hops(cur),Q=around(cur,t,c).filter(q=>D[q.i]<=8&&q.arr-t<=100).map(q=>{const s=ST[q.i],p=PLACE[s[0]];return{...q,v:Math.random()*1.5+(s[5]?.9:0)+(STORY[s[0]]?1.2:0)+(p.fg!=='bench'?.6:0)-(S.stamp[s[0]]?1:0)-D[q.i]*.06-(q.arr-t)/90}}).sort((a,b)=>b.v-a.v);
+    const fits=q=>{if(S.days===2)return true;const v=ride1(q.i,ix(S.from),q.arr+LEAVE);return v&&v.arr<c.end};
+    const q=Q.slice(0,16).find(fits);return q?ST[q.i][0]:null;
   }
-  let lastGo=null;
   function extra(i,arr){
-    lastGo={i,arr};const b=$('plus'),n0=ST[i][0];b.hidden=!!S.mode||arr==null||!small(i);if(b.hidden)return;
-    const P=S.plus?.n===n0?S.plus:null,make=k=>()=>{const L=chain(i,here(i,arr)?now()-30:arr,k);if(!L.length){S.plus={n:n0,list:[],none:1}}else S.plus={n:n0,list:L};save();Sound.fx(L.length?'save':'no');extra(i,arr)},
-      btn=(t,f,c)=>h('button',{type:'button',class:c||'box pb',onclick:f},t);
-    if(!P||P.no){fill(b,h('h2',{},P?'想多玩幾站嗎？':`${n0}不大，要多排幾站嗎？`),P?null:h('p',{},'小站大概一小時就逛完。我可以挑附近的站，把火車時間都接好。'),h('div',{class:'row2'},btn('多排 1 站',make(1)),btn('多排 2 站',make(2))),P?null:btn('不用，我想慢慢待著',()=>{S.plus={n:n0,no:1};save();extra(i,arr)},'tx'));return}
-    if(P.none){fill(b,h('h2',{},'附近排不進去'),h('p',{},`從${n0}出發，這個時間沒有接得上、又趕得回家的站。今天就好好待在這裡吧。`),btn('再找一次',make(1),'tx'));return}
-    const out=[];let cur=i,t=here(i,arr)?now():arr+60,ok=true,ar=here(i,arr)||arr;
-    for(const q of[...P.list,...(S.days===1?[S.from]:[])]){const w=split(t),r=ix(q)===cur?null:plans(runs(x.T(),w.dow),n,cur,ix(q),w.min)[0];if(!r||S.days===1&&r.arr>=1440&&q!==S.from){ok=false;break}
-      out.push(h('li',{},h('p',{class:'stay'},h('b',{},ST[cur][0]),`待 ${span(w.abs+r.dep-ar)||'一下下'}`),x.ticket(r,w.day,true),q===S.from?null:h('button',{type:'button',class:'tx',onclick:()=>x.open(ix(q))},`看看${q}`)));ar=w.abs+r.arr;t=ar+60;cur=ix(q)}
-    fill(b,h('h2',{},`${[n0,...P.list].join('、')}`),h('p',{class:'soft'},S.days===1?'順路玩，最後回'+S.from+'。每站至少留一小時。':'每站至少留一小時。最後一站適合找地方過夜。'),h('ol',{class:'ch'},out),ok?null:h('p',{class:'warn'},'後面的車接不上了，重新排一次看看。'),
-      h('div',{class:'two'},btn('換一組',make(P.list.length),'tx'),btn(P.list.length>1?'少排一站':'不排了',()=>{const L=P.list.slice(0,-1);S.plus=L.length?{n:n0,list:L}:{n:n0,no:1};save();extra(i,arr)},'tx'),P.list.length<2?btn('改成 2 站',make(2),'tx'):null));
+    const b=$('plus'),n0=ST[i][0];b.hidden=!!S.mode||arr==null||!small(i);if(b.hidden)return;
+    const P=S.plus?.n===n0?S.plus:null,at=here(i,arr),t0=at||arr+LEAVE,L=P?.list||[],end=S.days===1;
+    const put=(list,o)=>{S.plus={n:n0,list,...o};save();extra(i,arr)},btn=(t,f,c)=>h('button',{type:'button',class:c||'tx',onclick:f},t);
+    const add=()=>{const q=nextStop(i,t0,L,[]);Sound.fx(q?'save':'no');q?put([...L,q]):put(L,{full:1})};
+    const swap=()=>{const base=L.slice(0,-1),sk=[...(P.skip||[]),L.at(-1)];let q=nextStop(i,t0,base,sk),skip=sk;if(!q){skip=[L.at(-1)];q=nextStop(i,t0,base,skip)}Sound.fx(q?'save':'no');q?put([...base,q],{skip}):put(L,{only:1})};
+    if(!L.length){
+      if(!nextStop(i,t0,[],[])){fill(b,h('h2',{},'今天去這一站就好'),h('p',{},end?`再順路去別站，就趕不上當天回${S.from}的車了。想多玩幾站，可以改成兩天一夜。`:`這個時間，${n0}附近沒有接得上的站。`),end?btn('改成兩天一夜',()=>{S.days=2;save();x.paint(true);x.open(i)}):null);return}
+      if(P?.no){fill(b,btn('還是想順路多去一站',add));return}
+      fill(b,h('h2',{},'順路多去一站？'),h('p',{},`${n0}不大，大概一小時就逛完。要的話，我在附近再挑一站，把火車時間接好。`),
+        h('button',{type:'button',class:'pb go2b wide',onclick:add},'好，幫我加一站'),btn('不用，慢慢待著就好',()=>put([],{no:1})));return}
+    const out=[];let cur=i,t=t0,ar=at||arr,ok=true;
+    for(const q of[...L,...(end?[S.from]:[])]){const v=ix(q)===cur?null:ride1(cur,ix(q),t);if(!v){ok=false;break}
+      out.push(h('li',{},h('p',{class:'stay'},h('b',{},ST[cur][0]),`待 ${span(v.dep-ar)||'一下下'}`),x.ticket(v.r,v.w.day,true)));ar=v.arr;t=ar+LEAVE;cur=ix(q)}
+    const over=end&&ok&&ar>=(Math.floor(t0/DAY)+1)*DAY;
+    const more=ok&&!over&&L.length<MORE&&!P.full&&!!nextStop(i,t0,L,[]),z=L.at(-1);
+    fill(b,h('h2',{},'今天的路線'),h('ol',{class:'rt'},h('li',{class:'go'},n0),L.map(q=>h('li',{},h('button',{type:'button',onclick:()=>x.open(ix(q))},q))),end?h('li',{class:'q'},'回'+S.from):null),
+      h('ol',{class:'ch'},out),over?h('p',{class:'warn'},`這樣回到${S.from}已經過半夜了，建議拿掉一站。`):ok?null:h('p',{class:'warn'},'後面的車接不上了，換一站或拿掉看看。'),
+      more?h('button',{type:'button',class:'pb go2b wide',onclick:add},'再加一站'):ok&&!over?h('p',{class:'soft'},L.length>=MORE?'一天排這麼多站，剛剛好。':end?`再多排一站，就趕不上回${S.from}的車了。`:'附近沒有接得上的站了。'):null,
+      P.only?h('p',{class:'soft'},`這個時間，只有${z}接得上。`):null,
+      h('div',{class:'two'},btn(`${z}換成別站`,swap),btn(`拿掉${z}`,()=>put(L.slice(0,-1),L.length>1?{}:{no:1}))));
   }
   return{refresh,roll,panel,pool,on,small,board,extra,
     from:()=>on()?ix((last()||{}).from||S.trip.home):-1,
