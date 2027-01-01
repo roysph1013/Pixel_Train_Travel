@@ -1128,4 +1128,66 @@ for(const b of `
 文|有人剛到，有人要走，你站在中間，兩邊都可以說聲保重。
 文|最大的車站，也只是要送你去一個小小的家。
 文|坐黑色還是白色都可以，累了就先坐下來。
+#萬華
+老|萬華以前叫「艋舺」，是原住民說的獨木舟。大家划著小船來換東西，船停久了，就變成地名。|https://etfamily.tp.edu.tw/fleget/FileDownLoad.aspx?CDE=811
+老|後來改名叫「萬華」，意思是希望這裡一萬年都熱熱鬧鬧。|https://etfamily.tp.edu.tw/fleget/FileDownLoad.aspx?CDE=811
+老|傳說有個趕路的人，把香袋掛在樹上忘了帶走。晚上香袋發出光，大家都跑來拜。|https://etfamily.tp.edu.tw/fleget/FileDownLoad.aspx?CDE=811
+冷|香袋上寫著「龍山寺觀音佛祖」。後來大家許的願都實現了，就在這裡蓋了龍山寺。|https://etfamily.tp.edu.tw/fleget/FileDownLoad.aspx?CDE=811
+冷|龍山寺門前有一對銅做的龍柱，龍的旁邊還躲著封神榜裡的人物。|https://smiletaiwan.cw.com.tw/article/2188
+老|傳說有個漁夫請來青山王的神像，走到艋舺的老街，轎子突然變得好重，再也抬不動。|https://www.thenewslens.com/article/205137
+冷|大家問了才知道，青山王是想住在這裡。所以青山宮就蓋在祂停下來的那條街上。|https://www.thenewslens.com/article/205137
+冷|每年農曆十月，青山王會在晚上出門巡邏兩天，抓走躲在巷子裡的壞東西，叫做「暗訪」。|https://www.thenewslens.com/article/205137
+老|聽說 1904 年鬧鼠疫的時候，有人在青山王的袖子裡發現一隻老鼠，後來病就慢慢退了。|https://www.thenewslens.com/article/205137
+冷|青山宮門口的石獅子，嘴裡本來咬著一顆球。後來被大家摸著摸著，球不見了。|https://www.thenewslens.com/article/55491
+冷|北港的媽祖來找青山王，是坐火車來的，就在萬華站下車。|https://udn.com/news/story/7323/9171178
+老|媽祖第一次坐火車來艋舺是 1935 年，到現在已經九十多年了。|https://udn.com/news/story/7323/9171178
+冷|「剝皮寮」聽起來很可怕，其實剝的是樹皮。從福州運來的杉木，就在這裡剝乾淨。|https://www.thenewslens.com/article/22845
+冷|也有人說，那裡本來叫「福皮寮」，後來叫「北皮寮」，唸著唸著就變成「剝皮寮」。|https://supertaste.tvbs.com.tw/travel/307879
+老|剝皮寮被劃給學校以後，房子不能隨便改建，結果整條老街就這樣留了下來。|https://www.thenewslens.com/article/22845
+老|車站旁邊的大理街以前有糖廠，空氣是甜的，還有小火車載著甘蔗進來。|https://city.gvm.com.tw/article/103735
+老|以前從萬華站可以坐小火車去新店。那條鐵路走了三十幾年，1954 年休息了。|https://www.mdwiki.org/wiki/Wanhua_railway_station
+文|忘記帶走的東西，有時候會變成別人的光。
+文|晚上有人在替大家巡邏，你可以放心睡覺。
+文|神明也會走到一半，突然覺得：就是這裡了。
+#板橋
+老|板橋以前叫「枋橋」，枋就是木板。有人在小溪上架了兩片木板，大家就這樣叫它。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%94%B1%E4%BE%86%EF%BC%9F/
+冷|那座木板橋早就不見了，小溪也蓋成了馬路。你走在街上，可能剛好從橋上走過去。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E6%9D%BF%E6%A9%8B%E5%8D%80%E7%94%B1%E4%BE%86%EF%BC%9F/
+老|更早以前，這裡住著原住民，地方叫做「擺接」。三百多年前的旅行日記裡就寫到它。|https://uptogo.com.tw/?p=1690227
+冷|林家花園的主人不叫「林本源」。那是店的名字，意思是喝水的時候，要記得水從哪裡來。|https://smiletaiwan.cw.com.tw/article/4954
+冷|花園的窗戶上躲著蝴蝶和蝙蝠。蝙蝠不是要嚇人，牠的「蝠」和幸福的「福」同一個音。|https://www.cw.com.tw/article/5128474
+冷|蓋林家花園花了五十萬兩銀子。那時候蓋一整座臺北城，才花二十萬兩左右。|https://www.epochtimes.com/b5/8/10/9/n2291068.htm
+老|戰爭以後，很多人沒有地方住，就搬進林家花園，在裡面蓋起一間一間的小房子。|https://blog.udn.com/UDN316/109284
+冷|那時候，花園裡漂亮的水池變成了養鴨池，鴨子每天在古蹟裡游泳。|https://blog.udn.com/UDN316/109284
+老|花園修了好幾年，1987 年打開大門，鴨子搬走了，換成大家進來散步。|https://blog.udn.com/UDN316/109284
+老|板橋以前是一座有城牆的城，比臺北城早蓋好二十八年。|https://city.gvm.com.tw/article/104054
+老|後來為了開路，城牆被拆掉了，現在只剩下地圖裡看得到它。|https://uptogo.com.tw/?p=1690227
+老|從前大家要爬到中和的山上才能拜觀音。林家怕大家累，每年請觀音下山住幾個月。|https://smiletaiwan.cw.com.tw/article/4954
+冷|後來觀音乾脆不回山上了，就住在板橋的「接雲寺」，到現在一百六十多年。|https://smiletaiwan.cw.com.tw/article/4954
+老|以前漳州人和泉州人老是吵架。後來兩邊結了親家，一起蓋學校，讓孩子坐在一起唸書。|https://smiletaiwan.cw.com.tw/article/4954
+老|舊的板橋車站不在這裡，在現在的捷運府中站。旁邊的縣民大道，以前就是鐵軌。|https://www.cw.com.tw/article/5128474
+冷|府中有一棟 1930 年的老房子，不是用來住的，是把廣播的聲音送出去的「放送所」。|https://www.cw.com.tw/article/5128474
+文|兩片木板，就可以讓兩邊的人走在一起。
+文|房子越蓋越高，蝙蝠還是停在同一扇窗戶上。
+文|吵過架的人，也可以一起把橋搭起來。
+文|記得水從哪裡來，就不會忘記怎麼回家。
+#浮洲
+老|浮洲是一塊被兩條河抱住的地，一邊是大漢溪，一邊是湳仔溝，像一座小島。|https://uptogo.com.tw/?p=1960182
+冷|把地圖拿遠一點看，有人說浮洲的樣子，很像一個小小的臺灣。|https://uptogo.com.tw/?p=1960182
+老|很久以前的地圖上，這裡只寫了一個「埔」字，意思是長滿草的空地。|https://uptogo.com.tw/?p=1960182
+老|最早搬來的人姓吳。他家的田裡有三叢很大的竹子，所以那裡就叫「三抱竹」。|https://uptogo.com.tw/?p=1960182
+老|住在對岸的原住民會渡過小溪，來這裡種菜。那塊菜園，現在叫「歡仔園」。|https://uptogo.com.tw/?p=1960182
+冷|浮洲以前是一片好大的茉莉花田。花摘下來，坐船去大稻埕，和茶葉住在一起。|https://uptogo.com.tw/?p=1960182
+冷|據說茉莉花最值錢的時候，一斤花可以換一坪地。|https://uptogo.com.tw/?p=1960182
+老|花田不見了，只留下一條「茉莉花巷」，巷子裡還有漂亮的老鐵窗。|https://vocus.cc/article/67c4f01cfd897800012ccfb2
+老|巷子裡的劉家古厝，是浮洲第一間紅磚屋，一百年前就蓋好了。|https://vocus.cc/article/67c4f01cfd897800012ccfb2
+冷|劉家對面住著李家，兩間房子長得很像。據說李家的女兒，就嫁到對門去了。|https://vocus.cc/article/67c4f01cfd897800012ccfb2
+冷|這裡有一間土地公廟搬過家。因為高鐵要經過，土地公往前走了七公尺。|https://vocus.cc/article/67c4f01cfd897800012ccfb2
+冷|土地公搬家的時候，帶著一個清朝的老香爐，上面刻著「道光」兩個字。|https://vocus.cc/article/67c4f01cfd897800012ccfb2
+老|浮洲車站消失過兩次。1932 年就有了，後來收起來，又打開，又收起來。|https://uptogo.com.tw/?p=1960182
+老|一直等到 2011 年，車站才第三次打開門，這次火車天天都停。|https://uptogo.com.tw/?p=1960182
+冷|從板橋坐火車來這裡不到三分鐘，有人才剛坐好，就嚇一跳：怎麼又停了？|https://smiletaiwan.cw.com.tw/article/5402
+冷|附近的藝術大學裡，有一群老師以前住的老房子，現在住著畫畫和做作品的人。|https://smiletaiwan.cw.com.tw/article/5402
+文|消失過兩次，還是回來了，這樣就很厲害。
+文|花不在了，名字還是香的。
+文|被河抱著的地方，晚上會比較好睡。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
