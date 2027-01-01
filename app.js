@@ -1,4 +1,4 @@
-const APP_VERSION='1.6.2',CHANGELOG=[['1.6.2','有專屬故事的車站增加到 37 站，這次加了合興、橋頭、高雄。'],['1.6.1','所有文字統一成像素字。'],['1.6.0','收集冊有故事本了：蓋過章的車站，打開紀念卡就能一則一則慢慢看它的故事。'],['1.5.0','新的過場：抽到車站後，旅人會拿三張車票給你挑，選一張收進背包。收集冊、旅行筆記和金牌也都放進背包了。有說明書了：兩種玩法第一次玩都會先看規則，之後在背包和「玩法」裡都找得到。'],['1.4.0','大富翁改成一到站就先擲下一站：先知道下一班幾點開，再放心玩。任務會留著，快開車會提醒，想多待也能改搭下一班。'],['1.3.0','蓋章搬到車票上，就在 QR 碼旁邊。抽到車站後，大按鈕改成「看這一站」，想再抽要按「重抽」，不會誤按。'],['1.2.2','臺南、礁溪、內灣、福隆、彰化、左營有了專屬故事。'],['1.2.1','小站的順路行程改成一次加一站，排不下會直接說。回程改挑最早到家的車。'],['1.2.0','新玩法「火車大富翁」：擲骰子決定下一站，到站做任務，還有一張金牌可以換站，到「玩法」切換。抽到小站會問你要不要多排幾站，也會提醒下一班和末班車。'],['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
+const APP_VERSION='1.7.0',CHANGELOG=[['1.7.0','收集冊的車站故事變成一本真的故事書：打開封面，用手指翻頁。還沒去過的問號車站會鎖住，抽到、去過、蓋章才能看。'],['1.6.2','有專屬故事的車站增加到 37 站，這次加了合興、橋頭、高雄。'],['1.6.1','所有文字統一成像素字。'],['1.6.0','收集冊有故事本了：蓋過章的車站，打開紀念卡就能一則一則慢慢看它的故事。'],['1.5.0','新的過場：抽到車站後，旅人會拿三張車票給你挑，選一張收進背包。收集冊、旅行筆記和金牌也都放進背包了。有說明書了：兩種玩法第一次玩都會先看規則，之後在背包和「玩法」裡都找得到。'],['1.4.0','大富翁改成一到站就先擲下一站：先知道下一班幾點開，再放心玩。任務會留著，快開車會提醒，想多待也能改搭下一班。'],['1.3.0','蓋章搬到車票上，就在 QR 碼旁邊。抽到車站後，大按鈕改成「看這一站」，想再抽要按「重抽」，不會誤按。'],['1.2.2','臺南、礁溪、內灣、福隆、彰化、左營有了專屬故事。'],['1.2.1','小站的順路行程改成一次加一站，排不下會直接說。回程改挑最早到家的車。'],['1.2.0','新玩法「火車大富翁」：擲骰子決定下一站，到站做任務，還有一張金牌可以換站，到「玩法」切換。抽到小站會問你要不要多排幾站，也會提醒下一班和末班車。'],['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
 {
 const $=i=>document.getElementById(i),RG=['北部','中部','南部','東部'];
 const h=(t,p,...c)=>{const e=document.createElement(t);for(const k in p||{})k==='class'?e.className=p[k]:k.startsWith('on')?e[k]=p[k]:e.setAttribute(k,p[k]);e.append(...c.flat().filter(x=>x!=null&&x!==''));return e};
@@ -213,11 +213,11 @@ function drawAlbum(){
   }
   $('agrid').replaceChildren(...(out.length?out:[h('p',{class:'soft'},'還沒有章。去一個車站走走，回來在車票上蓋章吧。')]));
 }
-const tale=Tale({$,ix,extra:n=>(load('story',{})[n]||{}).s||[],facts:i=>stationFacts(i,T||null,ix(S.from))});
+const tale=Tale({$,h,ix,pic:n=>pic(ix(n),S.stamp[n]?.p||'d'),pmk:n=>pmk(n),mark:n=>S.stamp[n]||{},extra:n=>(load('story',{})[n]||{}).s||[],facts:i=>stationFacts(i,T||null,ix(S.from))});
 let cn='';
 function openCard(n){
   Sound.fx('ok');cn=n;const i=ix(n),m=S.stamp[n];$('cardp').replaceChildren(pic(i,m?m.p:phaseNow),...(m?[pmk(n)]:[]));
-  $('cardn').textContent=n;$('cardi').textContent=ST[i][2]+ST[i][3]+'・'+(m?dot(m.d)+' 到訪':'還沒去過');$('note').value=m?.note||'';$('note').hidden=$('notel').hidden=$('cundo').hidden=!m;tale(n,!!m);$('card').showModal();$('card').scrollTop=0;$('cx').focus({preventScroll:true});
+  $('cardn').textContent=n;$('cardi').textContent=ST[i][2]+ST[i][3]+'・'+(m?dot(m.d)+' 到訪':'還沒去過');$('note').value=m?.note||'';$('note').hidden=$('notel').hidden=$('cundo').hidden=!m;tale(n,!!m,S.hist.includes(n));$('card').showModal();$('card').scrollTop=0;$('cx').focus({preventScroll:true});
 }
 const saveNote=()=>{const m=S.stamp[cn];if(!m)return;const v=$('note').value.trim();if((m.note||'')===v)return;m.note=v;m.u=Date.now();save();push(cn)};
 $('note').onchange=saveNote;$('card').addEventListener('close',saveNote);
