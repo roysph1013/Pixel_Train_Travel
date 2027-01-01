@@ -54,12 +54,14 @@ h1{position:absolute;left:20px;top:calc(20px + env(safe-area-inset-top));font-si
 <button id="snd" type="button" class="box" aria-pressed="true" aria-label="聲音"></button>
 <button id="menu" type="button" class="box" aria-label="安裝、分享與說明"><i></i><i></i><i></i></button>
 <button id="press" type="button">點一下，開始旅行</button>
+<div id="dice" aria-hidden="true" hidden></div>
 <div id="dock">
  <div id="say" class="box"><p id="msg" aria-live="polite"></p><i class="nx" id="nx" hidden></i></div>
- <div class="row"><button id="open" class="box pb" type="button" aria-haspopup="dialog" style="margin:3px">條件</button><button id="bookb" class="box pb" type="button" aria-haspopup="dialog" style="margin:3px">收集冊</button><button id="go" class="pb" type="button" style="margin:3px">出發！</button></div>
+ <div class="row"><button id="open" class="box pb" type="button" aria-haspopup="dialog" style="margin:3px">玩法</button><button id="bookb" class="box pb" type="button" aria-haspopup="dialog" style="margin:3px">收集冊</button><button id="go" class="pb" type="button" style="margin:3px">出發！</button></div>
 </div>
 </header>
 <dialog id="sheet" autofocus tabindex="-1" aria-label="旅行條件"><div id="ctl" class="box">
+ <div class="set" id="sMode" role="group" aria-label="玩法"><span class="lab">玩法</span><div></div></div>
  <div><label class="lab" for="from">我在哪一站</label><select id="from" class="fld"></select></div>
  <div class="set" id="sReg" role="group" aria-label="想去的地區"><span class="lab">想去哪（可複選）</span><div></div></div>
  <div class="set" id="sDays" role="group" aria-label="天數"><span class="lab">玩多久</span><div></div></div>
@@ -124,6 +126,22 @@ footer{margin-top:32px!important;padding-bottom:44px!important;font-size:13px!im
 <div id="upd" class="box" hidden><span>有新版本了！</span><button type="button" class="tx" id="updb">更新</button></div>
 <style>#about{border:0;padding:4px;background:none;color:var(--ink);width:min(100% - 16px,440px);margin:auto;max-height:94svh;overflow:auto}#about::backdrop{background:#0b1a1eaa}#about:focus{outline:0}.xx{width:44px;height:44px;border:0;background:none;font-size:28px;cursor:pointer;margin-right:-6px}.mn{display:grid;gap:14px;margin:12px 0}.mn .pb{margin:3px}.mn .row2{margin:0}#howto{white-space:pre-line;font-size:15px;color:var(--ink)}#amsg{color:var(--acc);min-height:0}#about details p{padding-bottom:8px}
 #upd{position:fixed;left:12px;right:12px;bottom:max(14px,env(safe-area-inset-bottom));z-index:9;display:flex;justify-content:space-between;align-items:center;padding:6px 16px;font:18px var(--px)}#upd[hidden]{display:none}</style>
+<style>
+#dice{position:absolute;left:0;right:0;top:42%;display:flex;justify-content:center;gap:16px;z-index:3;pointer-events:none}#dice[hidden]{display:none}
+.die{width:66px;height:66px;padding:9px;display:grid;grid-template-columns:repeat(3,12px);grid-template-rows:repeat(3,12px);justify-content:space-between;align-content:space-between;background:#fffdf3;box-shadow:0 -4px #33413f,0 4px #33413f,-4px 0 #33413f,4px 0 #33413f,inset 0 -5px #e3dcc0}.die .o{background:#c65a3c}
+#trip{margin:22px 3px 3px;padding:16px 16px 10px}#trip>*+*{margin-top:12px}
+.rt{display:flex;flex-wrap:wrap;gap:10px 18px;font:17px/1.2 var(--px)}.rt li{position:relative;min-height:44px;display:grid;place-items:center;padding:4px 10px;background:var(--sel);box-shadow:inset 0 0 0 2px var(--line)}.rt li+li::before{content:"";position:absolute;right:100%;top:calc(50% - 2px);width:18px;height:4px;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 6px)}
+.rt button{border:0;background:none;padding:0;min-height:32px;font-size:17px;cursor:pointer}.rt small{font-size:13px;color:var(--soft)}.rt .at{box-shadow:inset 0 0 0 3px var(--acc)}.rt .go{background:var(--ink);color:var(--box)}.rt .q{background:none;color:var(--soft)}
+.job{padding:10px 12px 2px;background:var(--sel)}.job p{font:18px/1.55 var(--px)}.crd{font:16px/1.5 var(--px);color:var(--acc)}.dn>div{margin-left:0}
+.rollb{width:calc(100% - 6px);margin:3px;min-height:58px;background:var(--btn);color:#fff;font-size:20px;box-shadow:0 -3px var(--edge),0 3px var(--edge),-3px 0 var(--edge),3px 0 var(--edge),inset 0 -5px #a24529,inset 0 3px #dd7d5e}.two{display:flex;flex-wrap:wrap;gap:0 22px}
+#plus{margin:22px 3px 3px;padding:16px}#plus>*+*{margin-top:10px}#plus[hidden]{display:none}.ch>li+li{margin-top:16px}.stay{display:flex;justify-content:space-between;gap:12px;font:16px/1.5 var(--px);color:var(--soft);margin-bottom:8px}.stay b{font-weight:400;color:var(--ink);font-size:18px}.ch .tk{margin-top:0}
+.mini{margin-top:20px;padding:12px 14px}.mini .mt{font-size:15px}.mini .mt b{display:block;font:20px/1.5 var(--px);color:var(--acc)}.mini li{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:8px;align-items:start;padding:8px 0;font-family:var(--px)}.mini li+li{border-top:3px dotted var(--line)}.mini em{font-style:normal;font-size:15px;padding-top:18px}.mini li span,.mini small{display:block;font-size:13px;line-height:1.35;color:var(--soft)}.mini li b{display:block;font-weight:400;font-size:20px;line-height:1.25}.mini .end b{color:var(--acc)}.mini .warn{font-size:15px;margin-top:4px}
+#homed,#goldd{border:0;padding:4px;background:none;color:var(--ink);width:min(100% - 16px,440px);margin:auto;max-height:94svh;overflow:auto}#homed::backdrop,#goldd::backdrop{background:#0b1a1eaa}#homed:focus,#goldd:focus{outline:0}#homeb .tk{margin-top:14px}
+.rec{margin-top:16px}.rec li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;font-family:var(--px)}.rec li+li{border-top:3px dotted var(--line)}.rec b{font-weight:400}.rec span{color:var(--soft)}
+#goldl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}#goldl button{min-height:48px;border:0;padding:4px 10px;background:var(--sel);font-size:17px;cursor:pointer}#goldl small{display:block;font-size:13px;color:var(--soft)}
+</style>
+<dialog id="homed" aria-label="回家"><div class="box abox"><div id="homeb"></div><div class="row2"><button id="homen" class="box pb" type="button">再玩一下</button><button id="homey" class="pb go2b" type="button">結束旅行</button></div></div></dialog>
+<dialog id="goldd" aria-label="用金牌換一站"><div class="box abox"><h2>想去哪一站？</h2><p class="soft">金牌用掉就沒了。這些站都趕得上回家的車。</p><div id="goldl"></div><div class="row2"><button id="goldn" class="box pb" type="button">先不用</button></div></div></dialog>
 <dialog id="wiped" aria-label="確認全部清除"><div class="box abox"><p id="wipet" aria-live="polite"></p><div class="row2"><button id="wipen" class="box pb" type="button">先不要</button><button id="wipey" class="pb go2b" type="button">全部清除</button></div></div></dialog>
 <dialog id="ask" aria-label="確認蓋章"><div class="box abox"><p id="askt"></p><div class="row2"><button id="askn" class="box pb" type="button">還沒啦</button><button id="asky" class="pb go2b" type="button">蓋章！</button></div></div></dialog>
 <dialog id="album" aria-label="車站收集冊"><div class="box alb">
@@ -157,8 +175,9 @@ footer{margin-top:32px!important;padding-bottom:44px!important;font-size:13px!im
  <div id="scene"><canvas id="cp" role="img" aria-label="旅人在車站旁露營的像素畫"></canvas><div id="bub" hidden></div></div>
  <div class="in"><div id="sign"></div><div id="chat" class="box" role="button" tabindex="0" aria-label="車站故事，點一下看下一則"><p id="line" aria-live="polite"></p><div class="ft"><span id="tg"></span><a id="srcl" target="_blank" rel="noopener" hidden>來源</a><i class="nx"></i></div></div>
  <div id="acts"><button type="button" class="tx" id="again">重抽一站</button><button type="button" class="tx" id="song" title="換一首"></button></div>
+ <div id="trip" class="box" hidden></div>
  <div id="stampbox"></div>
- <div id="trains"></div></div>
+ <div id="trains"></div><div id="plus" class="box" hidden></div></div>
 </section>
 <section id="near" class="in" hidden>
  <h2></h2><p class="soft" id="intro"></p>
@@ -168,6 +187,6 @@ footer{margin-top:32px!important;padding-bottom:44px!important;font-size:13px!im
 </main>
 <footer class="in soft">收錄臺鐵目前有列車停靠的全部 240 站，不含高鐵和捷運。<span id="ttf"></span>誤點和臨時停駛不會顯示，上車前請點官網核對。車站故事與景點介紹節錄自維基百科，店家來自 OpenStreetMap。</footer>
 
-<script src="st.js"></script><script src="route.js"></script><script src="places.js"></script><script src="tunes.js"></script><script src="sound.js"></script><script src="pixel.js"></script><script src="scene.js"></script><script src="talk.js"></script><script src="facts.js"></script><script src="stories.js"></script>
+<script src="st.js"></script><script src="route.js"></script><script src="places.js"></script><script src="tunes.js"></script><script src="sound.js"></script><script src="pixel.js"></script><script src="scene.js"></script><script src="talk.js"></script><script src="facts.js"></script><script src="stories.js"></script><script src="game.js"></script>
 <script src="web.js"></script><script src="app.js"></script>
 </body></html>
