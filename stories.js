@@ -1397,7 +1397,7 @@ for(const b of `
 文|井水被打起來很多次，還是慢慢滿回去了。
 #新富
 冷|新富站 2017 年 9 月 6 日才開門，旁邊就是很大的火車工廠。|https://en.wikipedia.org/wiki/Xinfu_railway_station
-冷|第一年，整年只有四千多人在這裡上下車，平均一天不到五十個人。|https://en.wikipedia.org/wiki/Xinfu_railway_station
+冷|剛開門的那一年，只有四千多人在這裡上下車，月臺常常很安靜。|https://en.wikipedia.org/wiki/Xinfu_railway_station
 老|火車生病了會來這裡。大家說富岡基地就是「火車的醫院」。|https://news.ltn.com.tw/news/local/paper/645438
 冷|這間醫院很大，有五十二公頃，從空中看，像一隻正在跑的獅子。|https://news.ltn.com.tw/news/local/paper/645438
 冷|這裡有一臺大力士機器，可以一次把四節車廂一起舉起來。|https://news.ltn.com.tw/news/local/paper/645438
@@ -1409,6 +1409,6 @@ for(const b of `
 冷|搬車廂的那天晚上，大卡車在臺北街上慢慢繞，差點卡在橋下，天亮才到。|https://www.mirrormedia.mg/story/20170807inv002
 冷|修火車的師傅也有自己的神明，一起從臺北搬過來，說好要和土地公坐同一節車廂。|https://www.mirrormedia.mg/story/amp/20170807inv001
 文|跑了很遠的火車，也要有人問它：哪裡痛？
-文|一天只有幾十個人，車站還是會把燈開好。
+文|人很少的晚上，車站還是會把燈開好。
 文|退休以後不跑了，也可以變成別人的家。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
