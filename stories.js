@@ -229,8 +229,8 @@ for(const b of `
 冷|車庫裡最老的住客是 CK101，1917 年出生，鐵道迷叫它「黑頭仔」。|https://cmeyy.tw/blog/post/286360178
 冷|「貓鼠麵」沒有貓也沒有老鼠。老闆個子小、動作快，綽號叫老鼠，臺語唸起來就像「貓鼠」。|https://web.ntnu.edu.tw/~499902091/Chunghua.html
 老|有一說，肉圓是水災時做出來的。有人把地瓜磨成粉，揉成粿，蒸給災民吃。|https://www.hucc-coop.tw/monthly/MONTHLY119/22255
-冷|彰化人吃爌肉飯不分時間，早餐、午餐、晚餐、消夜都找得到。|https://taiwan.net.tw/m1.aspx?keystring=&page=2&sno=0042291&uid=35
-冷|爌肉上插的那根竹籤不是裝飾，是怕滷到一半，皮和肉走散了。|https://taiwan.net.tw/m1.aspx?keystring=&page=2&sno=0042291&uid=35
+冷|彰化人吃控肉飯不分時間，早餐、午餐、晚餐、消夜都找得到。|https://taiwan.net.tw/m1.aspx?keystring=&page=2&sno=0042291&uid=35
+冷|控肉上插的那根竹籤不是裝飾，是怕滷到一半，皮和肉走散了。|https://taiwan.net.tw/m1.aspx?keystring=&page=2&sno=0042291&uid=35
 老|八卦山大佛 1961 年落成，坐在山上看著彰化平原，已經六十幾年了。|https://bookmarktrip.com/changhua-travel/city-buddha-landscape/
 老|八卦山以前叫「寮望山」，是登高望遠的地方。|https://bookmarktrip.com/changhua-travel/city-buddha-landscape/
 冷|八卦山上有條「溫泉路」。以前，這裡真的泡得到溫泉。|https://zh.wikivoyage.org/wiki/彰化
