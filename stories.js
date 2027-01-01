@@ -1246,4 +1246,59 @@ for(const b of `
 文|退休的車站也很忙，它要負責看大家回家。
 文|黑黑的山洞裡，後來流出來的是乾淨的水。
 文|住在山的腳邊，心裡會比較穩。
+#鳳鳴
+冷|鳳鳴站 2024 年 11 月 30 日才開門，是一座很新的車站。|https://www.cna.com.tw/news/ahel/202411300095.aspx
+老|這裡的人等車站，等了快二十年。|https://www.cna.com.tw/news/ahel/202411300095.aspx
+冷|你現在看到的是「臨時車站」，真正的車站還在慢慢蓋，以後會搬到地下去。|https://www.cna.com.tw/news/ahel/202411300095.aspx
+冷|大家不想一直等，所以先蓋一座小的。這樣一來，可以早九年坐到火車。|https://www.cna.com.tw/news/ahel/202411300095.aspx
+老|開門那天，有位先生帶著媽媽來坐車，一路坐到海邊的貢寮去散心。|https://www.cna.com.tw/news/ahel/202411300095.aspx
+冷|這是一座沒有站務員的車站，進站和出站都要自己記得刷卡。|https://www.cna.com.tw/news/ahel/202411300095.aspx
+冷|火車第一次改走新鐵軌的那個晚上，有兩百多個人一起熬夜，天亮才完成。|https://www.cna.com.tw/news/ahel/202409080029.aspx
+冷|附近的公園都有外號：貓頭鷹公園、逗逗龍公園，還有機器人公園。|https://www.yingge.ntpc.gov.tw/userfiles/9530316/files/%E9%84%B0%E9%87%8C%E5%85%AC%E5%9C%92%E3%80%81%E7%B6%A0%E5%9C%B0%E7%AE%A1%E7%90%86.pdf
+冷|這裡在新北和桃園的中間。以前有人要叫救護車，兩邊都要跑好遠才到得了。|https://www.cna.com.tw/news/aloc/201905030203.aspx
+冷|後來鳳鳴有了自己的消防隊，紅色的車子就停在家附近，大家安心很多。|https://www.nownews.com/news/6072466
+文|等了二十年的車站，開門的時候要對它笑一下。
+文|臨時的也沒關係，能送你回家就是好車站。
+文|鳳凰還沒飛來以前，可以先聽火車唱歌。
+#桃園
+老|聽說剛來開墾的人在這裡種了好多桃樹，春天一到，整片都是粉紅色，就叫「桃仔園」。|https://www.tao.tycg.gov.tw/cp.aspx?n=6270
+老|更早以前這裡叫「虎茅莊」，因為到處都是長長的茅草。|https://www.tao.tycg.gov.tw/cp.aspx?n=6270
+冷|茅草的邊邊很利，走過去會割到手，像被老虎抓到一樣，所以叫「虎茅」。|https://read.tyc.edu.tw/uploads/neilfilefolder/4file/file/97_4_4114%E5%B9%B4%E7%AC%AC1%E6%9C%9F%E5%B0%8F%E6%A1%83%E5%AD%90%E6%A8%82%E5%9C%92%E5%BE%B5%E6%96%87%E7%AB%B6%E8%B3%BD%E9%AB%98%E5%B9%B4%E7%B4%9A%E4%BD%9C%E6%96%87%E7%89%B9%E5%84%AA060_%E4%B8%AD%E5%A3%A2%E5%9C%8B%E5%B0%8F01%E4%BA%94%E5%B9%B4%E4%B8%89%E7%8F%AD%E9%A6%AEo%E7%BF%94.pdf
+冷|也有人覺得奇怪：剛來的人連飯都吃不飽，怎麼會先種桃樹呢？到現在還沒有答案。|https://vocus.cc/article/622d7708fd8978000111857e
+冷|桃園人說的「大廟」就是景福宮。不用說名字，說大廟，大家就知道要去哪裡。|https://www.tao.tycg.gov.tw/cp.aspx?n=6262
+冷|大廟每十二年才辦一次特別大的慶典，要拜五天，還會放水燈。|https://www.setn.com/klist/482062
+冷|挖捷運的時候，在車站旁邊挖到一條清朝的鐵路，是用圓圓的鵝卵石鋪的。|https://www.setn.com/news/1100499
+老|那條鐵路是劉銘傳的時代留下來的，一百三十多年了，一直睡在大家的腳下。|https://www.setn.com/news/1100499
+冷|為什麼沒有被挖掉？因為後來鐵路改走別的路，地面墊高了，剛好把它蓋起來。|https://vocus.cc/article/65f506a5fd897800016bc644
+冷|同一個地方還挖到一間很老的廁所，是一百年前的車站留下來的。|https://vocus.cc/article/65f506a5fd897800016bc644
+冷|再往下挖，還有陶器和玉的碎片。四千五百年前，就有人住在桃園車站這裡了。|https://www.setn.com/news/1100499
+老|車站旁邊有一間很大的舊倉庫，以前放貨物，現在變成看火車故事的「軌道願景館」。|https://www.businesstoday.com.tw/article/category/183031/post/202110040057/
+冷|舊車站拆掉的時候，月臺的雨棚被搬去倉庫旁邊。它是用不要的舊鐵軌做成的。|https://www.businesstoday.com.tw/article/category/183031/post/202110040057/
+老|虎頭山上有一座日本神社，1938 年蓋好的，是臺灣保存得最完整的一座。|https://www.mirrormedia.mg/story/20210709cnt002
+冷|神社差一點被拆掉。拿到改建工作的建築師看了以後，說太可惜，寧可不要做這個工作。|https://www.thenewslens.com/article/182557
+冷|多年以後，蓋神社那位建築師的孩子和孫子，從日本回來看它，還捐錢幫忙修。|https://www.mirrormedia.mg/story/20210709cnt002
+老|以前從桃園站有一條彎出去的小鐵路，專門替發電廠送煤，後來也載過人。|https://www.epochtimes.com/b5/5/10/23/n1094710.htm
+文|看不到的東西不一定不見了，也許只是在下面睡覺。
+文|桃花會謝，可是名字每年都在開花。
+文|有人願意說「太可惜了」，有些東西就留下來了。
+#內壢
+老|「壢」是客家話裡的溪谷，就是兩邊高、中間低，水會流過去的地方。|https://uptogo.com.tw/?p=510272
+老|以前這裡叫「內澗仔壢」，大家嫌太長，就唸成「內壢」。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+冷|有內就有外。以前還有一個「外澗仔壢」，可是這個名字後來不見了。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+老|車站以前不叫內壢，叫「崁仔腳」，意思是在高高的土坡下面。|https://www.chise.org/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Neili_Station.html
+老|這裡在桃園和中壢的正中間。從前走路的人走到這裡，肚子剛好餓了，就停下來吃飯。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+冷|所以附近的老廟有一個外號，叫「飯店廟」。不是廟裡賣飯，是旁邊都是吃飯的店。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+老|那間廟叫鴻撫宮，1836 年蓋的，快兩百歲了。|https://www.tao.tycg.gov.tw/cp.aspx?n=6270
+老|後來這裡蓋了一間糖廠，是日本時代在臺灣蓋的最後一座。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+冷|糖廠有一支 54 公尺高的大煙囪。坐火車的人一看到它，就知道內壢快到了。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+冷|因為糖廠的人越來越多，孩子要上學，才有了內壢國小。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+老|糖廠休息以後，變成織布的工廠。附近好多阿嬤年輕的時候，都在裡面織過布。|https://www.ptt.cc/bbs/TW-history/M.1169096776.A.CA0.html
+冷|以前的高土坡，現在跑到大學裡面去了。學校提醒大家：下坡的時候，請下來牽車。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+老|後站有一個眷村，剛蓋好的時候，牆是竹子糊上泥巴，全村的人一起排隊上廁所。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+老|眷村的伯伯從很遠的地方來，想家了，就擺攤賣燒餅、麵和水餃。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+冷|這裡的人有的說客家話，有的說閩南話，還有老人家會說一種很老的安溪腔。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+老|以前每個星期六晚上，車站前的路不准車子走，整條變成夜市，有好幾百公尺長。|https://vocus.cc/article/6a1e8c86fd8978000193690e
+文|走到一半的地方，最適合坐下來吃飯。
+文|不用一路都騎得很快，下坡的時候，牽著走也很好。
+文|以前看到煙囪就知道快到家了，現在聽到站名也一樣。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
