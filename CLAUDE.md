@@ -12,7 +12,7 @@ GitHub Pages：<https://roysph1013.github.io/Pixel_Train_Travel/>（branch `main
 - `st.js` 車站資料：`[站名, 英文, 縣市, 鄉鎮, 區域0-3, 大站, 地圖x, 地圖y, 緯度, 經度, 每日班次, 車站代碼]`，`ED` 是相鄰車站
 - `places.js` 每站的場景設定與一句介紹；`scene.js` 畫場景；`pixel.js` 地圖、小人、時段判斷
 - `tunes.js` 25 首曲子的譜；`sound.js` 合成器與音效；`talk.js` 旅人臺詞；`facts.js` 由時刻表算出的小檔案
-- `stories.js` 查證後寫好的車站故事（一次做三站，進度在 `docs/車站故事進度.md`）；沒寫到的站才用 `web.js` 找
+- `stories.js` 查證後寫好的車站故事（一次做三站，進度在 `docs/車站故事進度.md`，用 `tools/add_stories.py` 加入）；沒寫到的站才用 `web.js` 找
 - `game.js` 火車大富翁的規則、任務與機會命運卡
 - `web.js` 維基百科與 OpenStreetMap；`route.js` 轉乘規劃
 - `trains.json`、`trains-meta.json` 由 `tools/update_trains.py` 產生，不要手改

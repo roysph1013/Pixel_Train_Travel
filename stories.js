@@ -261,4 +261,69 @@ for(const b of `
 文|龍張著嘴不是要吃你，是等你把壞運氣留在裡面。
 文|傍晚的蓮池潭會把天空再放一次。
 文|舊城的舊，不是過時，是還在。
+#菁桐
+老|這裡以前長滿菁桐樹，居民剝下綠色的樹皮搓繩子，地名就這麼來了。|https://vocus.cc/article/60f3b69afd8978000164e277
+老|車站 1929 年開張時叫「菁桐坑」，1962 年才少了一個字。|https://zh.wikipedia.org/wiki/菁桐車站
+冷|菁桐是平溪線現在唯一的日式木造車站。|https://www.travelerluxe.com/article/desc/220007013/
+冷|站裡還留著紅綠旗和手搖電話，都是以前站長真的在用的。|https://www.travelerluxe.com/article/desc/220007013/
+冷|它是平溪線最遠的一站。但從臺北開車過來，反而最先到。|https://golovetraveling.com/post-357374255/
+冷|月台對面那排大柱子是「降煤櫃」。底下的洞一打開，煤就直接掉進火車裡。|https://icepanda74.com/shi-di-da-xiekeng/
+冷|降煤櫃大約一百公尺長，說是全臺灣最大的。|https://www.asiafm.com.tw/lifereport/%E3%80%90%E6%96%B0%E5%8C%97%E8%8F%81%E6%A1%90%E5%8D%B0%E8%B1%A1%E3%80%91%E5%B9%B3%E6%BA%AA%E7%B7%9A%E5%B0%BE%E7%AB%AF%E7%9A%84%E9%81%BA%E8%90%BD%E5%AF%B6%E8%97%8F/
+老|山坡上有個「石底大斜坑」，1937 年開始挖，挖了三年才完工。|https://beri.tw/jingtong/
+冷|石底大斜坑不是往旁邊挖，是斜斜往地底鑽了 900 公尺。|https://www.asiafm.com.tw/lifereport/%E3%80%90%E6%96%B0%E5%8C%97%E8%8F%81%E6%A1%90%E5%8D%B0%E8%B1%A1%E3%80%91%E5%B9%B3%E6%BA%AA%E7%B7%9A%E5%B0%BE%E7%AB%AF%E7%9A%84%E9%81%BA%E8%90%BD%E5%AF%B6%E8%97%8F/
+冷|車站上方那家看得到火車的咖啡店，以前是洗煤、挑煤的工廠。|https://beri.tw/jingtong/
+冷|老街上掛滿竹筒，每一支都裝著一個願望。|https://golovetraveling.com/post-357374255/
+冷|附近的煤礦叫「青桐」，地名卻是「菁桐」。為什麼差一個字，沒人說得準。|https://tonyhuang39.com/tony0223.html
+老|礦場的職員宿舍是日式木屋，有一區被叫做「北海道」。|https://fonghu0217.pixnet.net/blog/posts/41794312-%E8%8F%81%E6%A1%90%E7%81%AB%E8%BB%8A%E7%AB%99
+冷|有一棟老宿舍的名字很氣派，叫「皇宮」。|https://fonghu0217.pixnet.net/blog/posts/41794312-%E8%8F%81%E6%A1%90%E7%81%AB%E8%BB%8A%E7%AB%99
+冷|電影《孤戀花》和偶像劇《薰衣草》，都來菁桐的太子賓館拍過。|https://www.oeoeo.com.tw/scenics?view=scenic&id=702
+老|以前的人不搭火車，走「菁桐古道」翻山去汐止，拿大菁和薯榔換米、換鹽。|https://hwsln.pixnet.net/blog/posts/5050977649-%E8%8F%81%E6%A1%90%E9%BB%91%E9%87%91%E6%AD%B2%E6%9C%88%EF%BC%9A%E8%8F%81%E6%A1%90%E5%B0%8F%E9%8E%AE%E3%80%81%E4%B8%AD%E5%9F%94%E9%90%B5%E6%A9%8B%E3%80%81%E7%9F%B3%E5%BA%95%E5%A4%A7
+冷|菁桐樹後來變少了，當地人正在一棵一棵種回來，目標是一萬棵。|https://travel.ettoday.net/article/2238117.htm
+文|竹筒在風裡碰來碰去，像願望們在聊天。
+文|以前這裡把黑的東西送出去，現在把安靜的東西留下來。
+文|鐵軌到這裡就停了，草接著往下長。
+文|末班車走了以後，車站會自己把燈光收好。
+#太麻里
+老|太麻里的名字來自排灣語，意思是「太陽照耀的肥沃土地」。|https://zh.wikipedia.org/wiki/太麻里鄉
+冷|清朝的書把這裡寫成「大貓狸」。其實沒有大貓，也沒有狸，是聽音寫的。|https://zh.wikipedia.org/wiki/太麻里鄉
+冷|聽音寫錯的「大貓狸」，後來真的變成一隻吉祥物，手上拿著金針花和釋迦。|https://travelcom.com.tw/no318_on-the-road-day2/
+老|2000 年 1 月 1 日清晨，這片海灘和 25 個國家連線，一起等新世紀的太陽。|https://www.taimali.gov.tw/home/index.php/sightseeing-guide/2020-04-23-04-32-58/60-tourism/2020-06-16-03-45-56/158-2020-06-16-04-39-11.html
+老|那一夜，臺鐵開了一班「千禧列車」，載著大家從臺北坐整晚的車來看日出。|https://luhuawei.blog/2022/05/2022-05-blog-post_6.html
+冷|太麻里其實不是臺灣最東邊，但一說到第一道曙光，大家還是先想到它。|https://luhuawei.blog/2022/05/2022-05-blog-post_6.html
+冷|車站前有條筆直的「日昇路」。車站的地勢高，看過去路好像直接通進海裡。|https://travelcom.com.tw/no318_on-the-road-day2/
+冷|附近的平交道很像《灌籃高手》裡的那一個，所以大家叫它「櫻木平交道」。|https://www.taimali.gov.tw/home/index.php/sightseeing-guide/2020-04-23-04-32-58/60-tourism/2020-06-16-03-45-56/161-2020-06-16-04-45-25.html
+冷|拍平交道時站在線外就好。火車經過的那幾秒，海會一格一格地閃。|https://travelcom.com.tw/no318_on-the-road-day2/
+老|太麻里車站 1987 年蓋好。南迴線全線通車，還要再等將近五年。|https://docmall.doctw.com/road_page.php?id=4
+冷|天氣好的時候，從車站往海上看，找得到綠島和蘭嶼。|https://docmall.doctw.com/road_page.php?id=4
+冷|四、五月的晴天，從金針山看出去，太陽會從綠島和蘭嶼中間升起來。|https://www.taimalifarmer.com.tw/about/about-sun/
+老|金針山一開始種的不是金針，是蔬菜和樟樹。|https://journey.tw/go-taimali/
+冷|金針山不只夏天好看：一月有櫻花，三月有百合，五月有繡球，年底換楓葉。|https://blog.o2.tours/%E5%8F%B0%E6%9D%B1%E5%A4%AA%E9%BA%BB%E9%87%8C%E5%8D%8A%E6%97%A5%E9%81%8A%E4%BE%86%E5%8E%BB%E7%81%8C%E7%B1%83%E9%AB%98%E6%89%8B%E5%B9%B3%E4%BA%A4%E9%81%93%E6%8B%8D%E7%BE%8E%E7%85%A7/
+冷|這裡種很多釋迦，多到有人叫它「釋迦王國」。|https://zh.wikipedia.org/wiki/太麻里鄉
+老|南邊的多良車站 2006 年就停辦載客了。沒有車停，來看它的人反而更多。|https://www.taimali.gov.tw/home/index.php/sightseeing-guide/2020-04-23-04-32-58/60-tourism/2020-06-16-03-45-56/158-2020-06-16-04-39-11.html
+文|太陽每天都從這裡開始上班，從來沒有請過假。
+文|看海不用想事情。海會替你想。
+文|沒趕上日出也沒關係，明天它還會再來一次。
+文|礫石灘的浪退得特別大聲，像有人在倒一整袋彈珠。
+#泰安
+老|泰安有兩座車站。現在搭車的是高架新站，老站退休了，在東邊一公里多的山腳下。|https://luhuawei.blog/2024/04/2024-04-blog-post.html
+冷|不是苗栗那個泡溫泉的泰安。這裡是臺中后里的泰安，很多人第一次都會搞錯。|https://www.tchac.taichung.gov.tw/building?uid=33&pid=26
+老|1910 年剛設的時候，這裡不載客，只是讓火車停下來互相讓路的地方。|https://www.tchac.taichung.gov.tw/building?uid=33&pid=26
+老|以前它叫「大安」，跟旁邊的大安溪同名。1950 年代才改叫泰安。|https://zh.wikipedia.org/wiki/泰安車站_(舊山線)
+老|1935 年的大地震震壞了木造站房。現在看到的老站，是震後 1937 年蓋的。|https://luhuawei.blog/2024/04/2024-04-blog-post.html
+冷|老站旁有座像砲彈的石碑，記著那場地震，也記著把鐵路一段一段修回來的人。|https://www.tchac.taichung.gov.tw/building?uid=33&pid=26
+冷|老站的鐵軌比車站還高。要搭車，得先鑽過地下道，再爬上月台。|https://luhuawei.blog/2024/04/2024-04-blog-post.html
+老|1998 年 9 月，火車改走新路線，老站在一夜之間安靜下來。|https://zh.wikipedia.org/wiki/泰安車站_(舊山線)
+冷|地方上的老人家說：停駛以前沒什麼人，停駛以後，人反而變多了。|https://travel.taichung.gov.tw/zh-tw/attractions/intro/819
+老|2010 年舊山線短暫醒來過，第一班開來的是蒸汽火車頭 CK124。|https://zh.wikipedia.org/wiki/泰安車站_(舊山線)
+冷|老站北邊的大安溪鐵橋長 637 公尺，是臺灣現存最長的花樑鋼橋。|https://l2112021.pixnet.net/blog/post/232504360
+老|大安溪鐵橋 1908 年完工，從動工到蓋好花了快五年。|https://luhuawei.blog/2024/04/2024-04-blog-post.html
+冷|新站蓋在高架橋上，風很大，月台邊還特地裝了欄杆。|https://www.newton.com.tw/wiki/%E8%88%8A%E5%B1%B1%E7%B7%9A
+冷|這裡的派出所比很多景點還紅，因為旁邊有一條兩百公尺的櫻花步道。|https://epub.nmns.edu.tw/l389-1/
+冷|派出所旁的櫻花有兩種：花瓣很多的八重櫻，和顏色很淡的吉野櫻。|https://epub.nmns.edu.tw/l389-1/
+冷|春天看櫻花，冬天看落羽松，兩個地方離老站走路都不到十分鐘。|https://evelynlife.com/taianstation-houli/
+冷|附近有一座讓水過河的橋。一百多年了，還在把水送去田裡。|https://l2112021.pixnet.net/blog/post/232504360
+文|火車不來了，老站還是把地下道的燈留著。
+文|鐵軌生鏽的顏色，跟秋天很配。
+文|地震把房子搖倒過一次，它又慢慢站起來。人也是這樣。
+文|在沒有火車的月台上等一下吧，等風也可以。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
