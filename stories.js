@@ -898,4 +898,71 @@ for(const b of `
 文|港都的風很大，正好把不開心吹走。
 文|每個離開的人，都把一點點自己留在月台上。
 文|你不用走很快，老車站一小時也才走六十公分。
+#鶯歌
+老|山坡上有一塊大石頭，看起來像一隻縮著翅膀的鸚鵡，鶯歌的名字就是這樣來的。|https://uptogo.com.tw/?p=660328
+老|傳說石頭本來是一隻會吐霧的大鳥，鄭成功的軍隊迷了路，只好用大砲把牠打下來。|https://smiletaiwan.cw.com.tw/article/771
+冷|傳說裡有兩隻鳥。一隻變成鶯歌石，另一隻掉到河對岸，變成三峽的鳶山。|https://smiletaiwan.cw.com.tw/article/771
+冷|不過，歷史上鄭成功的軍隊並沒有到過北部。這隻鳥，等於白白挨了一砲。|https://digital.ceramics.ntpc.gov.tw/zh-tw/eLibrary/D14_4_1897.htm
+冷|鶯歌石大約有三層樓高，一百多公噸重。石洞裡藏著一塊日本時代的石碑。|https://uptogo.com.tw/?p=660328
+老|鶯歌還有一個名字叫「硘仔鎮」。硘仔是臺語，說的就是碗盤這些陶瓷。|https://smiletaiwan.cw.com.tw/article/771
+老|1804 年，一位姓吳的師傅從泉州坐船過來，在附近的兔子坑開始燒陶。|https://digital.ceramics.ntpc.gov.tw/zh-tw/eLibrary/D14_4_1897.htm
+老|後來漳州人和泉州人打架，做陶的人逃到尖山埔躲起來，那裡就變成現在的老街。|https://smiletaiwan.cw.com.tw/article/771
+冷|為什麼選尖山埔？那裡有斜坡，適合蓋長長的窯，土也夠黏。|https://digital.ceramics.ntpc.gov.tw/zh-tw/eLibrary/D14_4_1897.htm
+冷|燒陶要用的木頭和煤炭，都在後面的山裡。土、水、火，鶯歌自己全都有。|https://www.cw.com.tw/article/5130973?template=fashion
+冷|做窯的人常說：「燒十窯，破九窯。」打開窯門以前，誰也不知道結果。|https://smiletaiwan.cw.com.tw/index.php/article/2736
+老|1965 年，許家想改做磁磚，連續燒壞十九窯。阿嬤把首飾拿去當，才救回工廠。|https://smiletaiwan.cw.com.tw/index.php/article/2736
+冷|以前有一種「丹青碗」，碗上刻著竹子、鶴和荔枝。荔枝的意思，是祝你有很多孩子。|https://smiletaiwan.cw.com.tw/index.php/article/2736
+冷|做陶的人也有自己的神。以前工廠輪流把陶神請回家，一家住一年。|https://smiletaiwan.cw.com.tw/index.php/article/2736
+冷|1974 年的時候，全臺灣十間陶瓷廠，有八間以上開在鶯歌。|https://city.gvm.com.tw/article/92240
+冷|碗、花瓶、磁磚、馬桶，還有工廠用的零件，在鶯歌這個小鎮全都做得出來。|https://smiletaiwan.cw.com.tw/article/771
+老|火車還沒有來的時候，東西都靠大漢溪的船運。火車來了，船就慢慢不見了。|https://www.thenewslens.com/article/26785
+老|鶯歌車站 1922 年才搬到現在的地方，因為那一年，鐵路換了一條路走。|https://digital.ceramics.ntpc.gov.tw/zh-tw/eLibrary/D14_4_1897.htm
+老|以前最熱鬧的不是陶瓷老街，是車站前的文化路，還有小臺車可以坐到三峽。|https://city.gvm.com.tw/article/99163
+冷|老街上有一棟老房子，牆上有個大大的「K」，因為屋主姓王，王就是 King。|https://today.line.me/tw/v3/article/q8yE0x
+文|土要先捏過、燒過，才能裝得下一碗熱湯。
+文|手拉出來的杯子不會一模一樣，你也是。
+文|燒壞了十九次，第二十次還是要把火點起來。
+文|挑一個喜歡的碗回家，明天的早餐會比較好吃。
+#基隆
+老|基隆以前叫「雞籠」。有人說是因為山像雞籠，也有人說是從原住民的話來的。|https://www.thenewslens.com/article/16050
+老|清朝的時候，政府覺得「雞籠」不夠好聽，就換成聲音很像的「基隆」。|https://www.thenewslens.com/article/16050
+老|臺灣第一段鐵路就在這裡，是劉銘傳開始蓋的，從基隆慢慢通到新竹。|https://smiletaiwan.cw.com.tw/article/4080
+老|為了讓火車過山，工人花了三十個月，挖出臺灣第一個火車山洞「獅球嶺隧道」。|https://smiletaiwan.cw.com.tw/article/656
+冷|山洞南邊的門上有四個字「曠宇天開」，是劉銘傳寫的。|https://smiletaiwan.cw.com.tw/article/656
+冷|第一台火車頭叫「騰雲號」，是從德國買來的。騰雲，就是坐著雲飛起來。|https://smiletaiwan.cw.com.tw/article/4080
+冷|舊山洞又陡又彎，有時候火車爬不過去，要靠人在後面推。|https://smiletaiwan.cw.com.tw/article/656
+冷|那麼辛苦挖好的山洞，只用了七年多就退休了。|https://smiletaiwan.cw.com.tw/article/656
+老|1908 年，基隆有一座紅磚做的車站，有高高的鐘塔，很多人說它是臺灣最美的車站。|https://news.ltn.com.tw/amp/news/local/paper/860664
+冷|鐘塔不只好看。火車時間到了就開，不等人，臺灣人從那時候開始學會看時鐘。|https://smiletaiwan.cw.com.tw/article/4080
+老|那座漂亮的車站在 1967 年拆掉了，現在只能在老照片和畫裡看到它。|https://smiletaiwan.cw.com.tw/article/656
+冷|老車站留下一小段鐵做的雨棚，三十公尺長，上面有彎彎的花草，是用鉚釘拼起來的。|https://news.pts.org.tw/article/720843
+老|雨棚生鏽了，差一點被拆掉。很多喜歡火車的人一起去說情，才把它留下來。|https://news.pts.org.tw/article/720843
+冷|基隆是縱貫線的起點。有一根木牌寫著「縱貫線起點」，鐵路就從這裡開始算第一步。|https://news.ltn.com.tw/amp/news/local/paper/860664
+冷|車站對面的老房子，以前把正對車站的大門封起來，據說是怕和車站的大門相沖。|https://smiletaiwan.cw.com.tw/article/4080
+冷|海洋廣場有一排「KEELUNG」大字，抬頭看山上，虎仔山那邊也有一排。|https://www.thenewslens.com/article/16050
+老|廟口夜市的廟，1873 年就在了。那時候廟的旁邊不是小吃攤，是一片稻田。|https://www.thenewslens.com/article/16050
+冷|基隆雨很多，所以叫「雨都」。有一年中元祭，路上面掛滿了彩色的雨傘。|https://news.ltn.com.tw/news/Keelung/paper/1393548
+老|基隆的中元祭從 1855 年開始。以前打過架的人，改成每年輪流一起辦祭典。|https://smiletaiwan.cw.com.tw/article/2105
+冷|祭典的晚上，大家會把水燈放到海上，替看不見的朋友照路。|https://www.thenewslens.com/article/185995
+文|鐵路從這裡開始數，你也可以從今天開始數。
+文|下雨也沒關係，基隆本來就是濕濕的才好看。
+文|船要走的時候會叫一聲，像在說：我會再回來。
+文|忘記帶傘的人，會走得比較慢，也看得比較多。
+#三坑
+老|三坑這個名字很老實：這裡是第三個開始挖煤的坑道，前面還有一坑和二坑。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E9%BE%8D%E5%AE%89%E8%A1%97%E5%9F%BA%E9%9A%86/
+老|以前載煤的小車和卡車跑來跑去，晴天滿天都是煤灰，雨天滿地都是黑泥。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E9%BE%8D%E5%AE%89%E8%A1%97%E5%9F%BA%E9%9A%86/
+冷|車站旁邊的龍安街，以前不是馬路，是載煤的小鐵路。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E9%BE%8D%E5%AE%89%E8%A1%97%E5%9F%BA%E9%9A%86/
+冷|以前堆煤炭的空地，現在已經變成大樓，大家在上面睡覺、吃飯。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E9%BE%8D%E5%AE%89%E8%A1%97%E5%9F%BA%E9%9A%86/
+冷|鐵路和一條小河把這裡切得一塊一塊的，不好蓋大樓，老房子才留了下來。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E9%BE%8D%E5%AE%89%E8%A1%97%E5%9F%BA%E9%9A%86/
+老|三坑站很年輕，2009 年才開。火車在旁邊跑了一百多年，終於願意在這裡停。|https://www.wikiwand.com/en/articles/Sankeng_railway_station
+冷|只有區間車會在這裡停，快車都是咻一下就過去了。|https://www.wikiwand.com/en/articles/Sankeng_railway_station
+冷|三坑和八堵中間要過「竹仔嶺隧道」，現在火車走的，已經是第三代山洞了。|https://news.ltn.com.tw/news/local/paper/875488
+老|第二代山洞 1923 年開始用，是紅磚砌的，像半個圓，一直用到 2008 年才退休。|https://news.ltn.com.tw/news/local/paper/875488
+冷|退休的磚造山洞有 550 公尺長，有人想過把它改成腳踏車道，一路騎到淡水。|https://news.ltn.com.tw/news/local/paper/875486
+冷|巷子裡有一間地藏庵，裡面的地藏菩薩是坐船從日本來的。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E9%BE%8D%E5%AE%89%E8%A1%97%E5%9F%BA%E9%9A%86/
+冷|走到山坡上的嚴放寺往後看，可以看到基隆港，天氣好連九份那邊都看得到。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E9%BE%8D%E5%AE%89%E8%A1%97%E5%9F%BA%E9%9A%86/
+冷|附近有一間老店賣「菜頭滷」，就是一大鍋熱熱的滷蘿蔔，冬天吃最好。|https://bunnyann.tw/braisedcabbage/
+文|不是每一站都要很有名，有人在這裡下車回家，就夠了。
+文|煤挖完了，燈還亮著。
+文|快車看不到的風景，慢車都幫你留著。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
