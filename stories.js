@@ -1301,4 +1301,61 @@ for(const b of `
 文|走到一半的地方，最適合坐下來吃飯。
 文|不用一路都騎得很快，下坡的時候，牽著走也很好。
 文|以前看到煙囪就知道快到家了，現在聽到站名也一樣。
+#中壢
+老|中壢以前叫「澗仔壢」。這裡有兩條溪，水把土地切出兩個凹凹的山谷。|https://uptogo.com.tw/?p=510272
+老|從前的人走路去臺北或新竹，走到這裡剛好一半，就叫它「中」壢。|https://blog.udn.com/jnwu/15357850
+冷|兩條溪一條叫老街溪，一條叫新街溪，把整個中壢夾在中間。|https://uptogo.com.tw/?p=510272
+老|新街的仁海宮，是十三個村莊一起蓋的，兩百歲了。|https://www.zhongli.tycg.gov.tw/cp.aspx?n=6361
+冷|廟裡一開始拜觀音。後來做生意的人越來越多，常常要出遠門，才請媽祖來住。|https://www.zhongli.tycg.gov.tw/cp.aspx?n=6361
+冷|廟旁邊有一座小亭子，專門燒寫過字的紙。從前的人覺得字很珍貴，不可以亂丟。|https://www.zhongli.tycg.gov.tw/cp.aspx?n=6361
+老|以前中壢有一整條街都在打鐵，叫「鐮刀街」。最熱鬧的時候，有 186 家。|https://www.zhongli.tycg.gov.tw/cp.aspx?n=6361
+冷|中壢的鐮刀很有名，還坐船去過日本割稻子。現在只剩下一家還在做。|https://www.zhongli.tycg.gov.tw/cp.aspx?n=6361
+老|中壢以前有很大的豬市場，叫「豬埔仔」，大家從很遠的地方牽小豬來賣。|https://www.zhongli.tycg.gov.tw/cp.aspx?n=6361
+老|豬要吃蕃薯，農夫就挑著蕃薯來賣。賣著賣著，旁邊又多了一個「蕃薯市」。|https://www.zhongli.tycg.gov.tw/cp.aspx?n=6361
+冷|中壢的牛肉麵會出名，是因為以前這裡賣牛的人多，路邊攤先賣起了牛雜。|https://www.zhongli.tycg.gov.tw/cp.aspx?n=6361
+冷|中壢還有一種花生酥糖，據說日本時代去博覽會比賽，得過獎。|https://www.zhongli.tycg.gov.tw/cp.aspx?n=6361
+老|市場旁有一條「算命巷」，眼睛看不見的老師傅們，在小小的木板屋裡幫人算命。|https://www.zhongli.tycg.gov.tw/cp.aspx?n=6361
+冷|以前很多人收藏的「永保安康」車票，就是在中壢車站旁邊的倉庫裡印出來的。|https://vocus.cc/article/617e938cfd897800012ad650
+老|印車票的倉庫 1939 年就有了，差一點被拆掉，大家一起連署，才把它留下來。|https://vocus.cc/article/617e938cfd897800012ad650
+冷|老街溪旁的故事館，把以前養豬的豬圈留下一面牆，改成了廁所。|https://n.yam.com/Article/20260425928532
+文|走到一半也很重要，有一半，才有後面的一半。
+文|寫過的字捨不得丟，說過的話也要好好說。
+文|鐮刀休息了，稻子還是會黃，記得抬頭看一下。
+#平鎮
+冷|平鎮站 2026 年 10 月 3 日才開門，是目前很年輕的車站。|https://udn.com/news/story/7266/9783559
+老|為了這座車站，附近的人等了二十年，開門那天大家都跑來看。|https://ctinews.com/news/items/8knJqoZYxo
+冷|現在的車站是臨時的，真正的車站以後會在地下。先蓋小的，可以早六年坐車。|https://ctinews.com/news/items/8knJqoZYxo
+冷|一開門就很忙，每天有 126 班火車停下來。|https://udn.com/news/story/7266/9783559
+冷|其實一百多年前就有「平鎮車站」，不過它在隔壁，就是現在的埔心站。|https://zh.wikipedia.org/zh-tw/%E5%B9%B3%E9%8E%AE%E8%BB%8A%E7%AB%99
+老|很久以前這裡常有強盜，大家蓋了小屋子，輪流看守路口，叫做「掌路寮」。|https://www.pingzhen.tycg.gov.tw/cp.aspx?n=7196
+老|後來路上平安了，這裡就改名叫「安平鎮」，意思是平平安安。|https://www.pingzhen.tycg.gov.tw/cp.aspx?n=7196
+冷|日本時代規定地名只能有兩個字，安平鎮少掉一個「安」，變成了平鎮。|https://www.pingzhen.tycg.gov.tw/cp.aspx?n=7196
+老|據說改名還有一個原因：舊名字「西勢」，用客家話唸起來不吉利，大家就去問伯公。|https://uptogo.com.tw/?p=884244
+冷|伯公就是客家人的土地公。傳說是祂說要換一個名字，大家就真的換了。|https://uptogo.com.tw/?p=884244
+老|有一間土地公廟，兩百多年前只有三塊石頭，旁邊的老樟樹陪著它一起長大。|https://smiletaiwan.cw.com.tw/article/6225
+冷|那棵樹一百多歲了，大家叫它「樟樹伯公」，把樹也當成長輩。|https://smiletaiwan.cw.com.tw/article/6225
+老|平鎮的義民廟有兩百多年。蓋在這裡，是因為新竹的廟太遠，怕大家走得太累。|https://uptogo.com.tw/%e6%96%87%e5%8c%96/%e5%ae%97%e6%95%99/%e5%b9%b3%e9%8e%ae%e8%a4%92%e5%bf%a0%e7%a5%a0-%e6%8b%9c%e4%bb%80%e9%ba%bc%ef%bc%9f/
+冷|有一座公園以前停著戰車，阿兵哥種了很多大樹把它們藏起來，現在樹下是遊樂場。|https://n.yam.com/Article/20200926219584
+文|平安少了一個字，還是平安。
+文|有人替你看著路口，所以你才走得這麼放心。
+文|等了很久的火車，會特別捨不得坐過站。
+#埔心
+老|這座車站 1900 年就有了，可是名字換過好幾次，最早叫「安平鎮」。|https://wikiwand.com/en/articles/Puxin_railway_station
+冷|一直到 1955 年，車站才改叫「埔心」。|https://wikiwand.com/en/articles/Puxin_railway_station
+老|「埔心」以前叫「草湳坡」。池塘裡都是軟軟的泥巴和水草，走進去會陷下去。|https://www.yangmei.tycg.gov.tw/cp.aspx?n=6742
+老|一百多年前，這裡有臺灣最早用機器做茶的地方，叫「製茶試驗場」。|https://jacar.go.jp/english/exhibition/glossary_en/term2/0050-0010-0010-0010-0030-0060-0100.html
+冷|他們試著用機器做兩種茶：紅茶很成功，烏龍茶卻失敗了。|https://jacar.go.jp/english/exhibition/glossary_en/term2/0050-0010-0010-0010-0030-0060-0100.html
+冷|大家一講到埔心就想到牛，其實這裡熱鬧起來，最先是因為茶。|https://n.yam.com/Article/20230615805242
+老|做茶和搬茶的人越來越多，肚子餓了要吃東西，旁邊就長出了一條街。|https://n.yam.com/Article/20230615805242
+老|埔心牧場 1957 年開始養牛，是為了讓大家喝得到新鮮的牛奶。|https://www.mirrormedia.mg/story/20181113fin017
+冷|後來牛的家變成大家的遊樂園，有草地、小湖，還有一條老榕樹圍成的隧道。|https://www.dcard.tw/@eptw/post/259226535
+老|埔心以前有八座眷村，住著從很遠的地方來的軍人和他們的家人。|https://n.yam.com/Article/20230615805242
+冷|那些房子 2005 年都拆掉了，現在只能在照片裡看到。|https://n.yam.com/Article/20230615805242
+老|從前客家村子沒有水喝，大家就做一條龍，舞龍又潑水，請海龍王下雨，叫「水龍節」。|https://news.ltn.com.tw/news/Taoyuan/paper/1306626
+冷|有一年埔心辦水龍節，水才剛潑下去，天空真的下雨了。|https://news.ltn.com.tw/news/Taoyuan/paper/1306626
+冷|要坐車得先爬到三樓買票，再走天橋下來，天橋外面包著白色的鏤空鐵片。|https://n.yam.com/Article/20230615805242
+文|第一次沒有做好也沒關係，烏龍茶也等了好久才變好喝。
+文|牛走得很慢，可是每一口草都有吃到。
+文|名字換過幾次，火車還是認得路。
+文|求雨的人要先把自己弄濕。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
