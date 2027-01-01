@@ -755,4 +755,77 @@ for(const b of `
 文|水一直滴，山一直在聽。
 文|分開走的兩條鐵路，在這裡還牽著手。
 文|沒有馬路的地方，安靜會走得比較近。
+#關山
+老|關山以前叫「里壠」，是從阿美族語來的。據說是因為這裡有很多紅色的小蟲。|https://smiletaiwan.cw.com.tw/article/1830
+冷|後來改叫關山，因為四周都是山，像門一樣關著這塊小平地。|https://smiletaiwan.cw.com.tw/article/1830
+老|舊車站 1919 年就在了，以前從這裡運出去的是甘蔗和木材。|https://smiletaiwan.cw.com.tw/article/3404
+冷|舊車站的屋頂尖尖的，樣子是學美國大草原上的穀倉。|https://smiletaiwan.cw.com.tw/article/7609/
+冷|舊車站的牆上有半圓形的小窗，看久了，會覺得是房子在看你。|https://smiletaiwan.cw.com.tw/article/7609/
+冷|舊車站旁邊留著站長宿舍。有人說，裡面好像會跑出動畫片裡的灰塵精靈。|https://smiletaiwan.cw.com.tw/article/7609/
+冷|關山的路像棋盤，老一輩說：「在關山不怕迷路，一眼就看到底。」|https://smiletaiwan.cw.com.tw/article/1830
+老|1937 年的時候，池上、鹿野這些地方，都歸關山管。|https://smiletaiwan.cw.com.tw/article/1830
+老|以前有一間練劍道的「武德殿」，地板下藏著大水缸，用來吸走腳步聲。|https://smiletaiwan.cw.com.tw/article/1830
+冷|老店大華行的招牌寫著「TEL: 68」。那時候，打電話只要兩個數字。|https://smiletaiwan.cw.com.tw/article/1830
+老|大華行以前是關山最大的百貨公司，開了六十多年。|https://smiletaiwan.cw.com.tw/article/1830
+老|車站附近的嘉賓旅社 1940 年先開食堂，後來才蓋成旅社，住過很多來做生意的人。|https://smiletaiwan.cw.com.tw/article/7609/
+老|車站搬到新的地方以後，走進旅社的客人越來越少，它只好把門關上。|https://smiletaiwan.cw.com.tw/article/7609/
+老|關山便當本來是一位太太幫在鐵路局上班的先生做的，同事聞到香味，也想要一份。|https://www.foodnext.net/life/placemaking/paper/5234571502
+冷|便當從 1970 年賣到現在，一開始就是在關山的月台上賣的。|https://www.foodnext.net/life/placemaking/paper/5234571502
+冷|以前碾米的工廠，現在叫「米國學校」，教大家一粒米是怎麼來的。|https://www.bella.tw/articles/travel&foodies/46788
+冷|親水公園的湖水，是從地底下自己冒出來的。|https://smiletaiwan.cw.com.tw/article/7609/
+冷|天后宮就在菜市場旁邊。柱子上面的葉子裝飾，有人說像一顆顆小白菜。|https://smiletaiwan.cw.com.tw/article/7609/
+老|關山最紅的時候，一年來四十多萬人。現在人少了，店家卻說，比較喜歡這樣。|https://smiletaiwan.cw.com.tw/article/2775
+文|池上有名，鹿野熱鬧，關山負責安靜。
+文|稻子低頭的時候，不是難過，是長大了。
+文|月台上的便當，打開蓋子，就是家的味道。
+文|騎一圈回到原點，腳痠了，心卻變輕了。
+#瑞穗
+老|瑞穗以前叫「水尾」，因為好幾條溪流到這裡，才一起往大海去。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E7%91%9E%E7%A9%97-%E5%8F%A4%E5%9C%B0%E5%90%8D%EF%BC%9F/
+冷|日文的「水尾」和「瑞穗」唸起來很像，加上這裡稻子長得好，就換了名字。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E7%91%9E%E7%A9%97-%E5%8F%A4%E5%9C%B0%E5%90%8D%EF%BC%9F/
+老|更早的時候，阿美族人叫這裡「Koko」，是平原很寬闊的意思。|https://uptogo.com.tw/%E6%AD%B7%E5%8F%B2/%E7%91%9E%E7%A9%97-%E5%8F%A4%E5%9C%B0%E5%90%8D%EF%BC%9F/
+冷|瑞穗溫泉剛流出來是透明的，碰到空氣才變成黃色，所以叫「黃金湯」。|https://today.line.me/tw/v3/article/a7YgwO
+冷|它會變黃，是因為水裡有鐵，生鏽了。聞一聞，真的有鐵的味道。|https://today.line.me/tw/v3/article/a7YgwO
+冷|溫泉放一陣子，水面會浮出白白的小片，像花瓣，大家叫它「溫泉花」。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E8%8A%B1%E8%93%AE%E7%91%9E%E7%A9%97%E4%BD%8F%E5%AE%BF/
+老|溫泉是 1919 年發現的。日本人在山坡上蓋了一間招待所，取名「滴翠閣」。|https://smiletaiwan.cw.com.tw/article/3990
+冷|山坡上那間老溫泉旅社，門口站著兩棵很大的茄冬樹。|https://smiletaiwan.cw.com.tw/article/3990
+冷|舞鶴台地上站著兩根大石柱，大約三千年前就在了，比最老的廟還老很多。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E8%8A%B1%E8%93%AE%E5%8C%97%E8%BF%B4%E6%AD%B8%E7%B7%9A/
+冷|石柱旁沒有說明書。是誰立的、為了什麼，現在只剩下阿美族留下來的神話。|https://trail.tacp.gov.tw/en/Keyword/318
+老|北回歸線的標誌以前就在火車站旁邊，1933 年立的，後來鐵路要拓寬，才搬上山。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E8%8A%B1%E8%93%AE%E5%8C%97%E8%BF%B4%E6%AD%B8%E7%B7%9A/
+冷|北回歸線會自己慢慢移動。現在真正的線，已經在標誌南邊一公里半的地方。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E8%8A%B1%E8%93%AE%E5%8C%97%E8%BF%B4%E6%AD%B8%E7%B7%9A/
+老|舞鶴台地以前種的是咖啡，是臺灣很早就大片種咖啡的地方。|https://smiletaiwan.cw.com.tw/article/3957
+老|咖啡之後換紅茶，紅茶賣不好了，大家又改種文旦。這片山坡一直在換衣服。|https://today.line.me/tw/v3/article/a7YgwO
+冷|舞鶴的蜜香紅茶，2006 年在世界名茶比賽拿過金牌。|https://www.hk01.com/%E6%97%85%E9%81%8A/60413046/%E5%8F%B0%E7%81%A3%E6%97%85%E9%81%8A-%E8%8A%B1%E8%93%AE%E7%91%9E%E7%A9%97%E8%A1%8C%E7%A8%8B%E6%8E%A8%E8%96%A6-%E7%89%A7%E5%A0%B4-%E6%BA%AB%E6%B3%89-%E5%BF%85%E5%90%83%E7%BE%8E%E9%A3%9F%E5%92%8C%E7%99%82%E7%99%92diy%E9%AB%94%E9%A9%97
+冷|有家小吃店的老闆也賣茶葉，就把綠茶粉加進肉圓皮，做出綠色的肉圓。|https://today.line.me/tw/v3/article/a7YgwO
+冷|瑞穗牧場養了大約三百頭乳牛，還有鴕鳥。你可以拿牧草餵牠們。|https://travel.yam.com/article/128716
+冷|另一間吉蒸牧場，用攝氏六十五度慢慢殺菌，想留住牛奶原來的味道。|https://smiletaiwan.cw.com.tw/index.php/article/2940
+冷|2005 年，瑞穗在全臺灣三百多個鄉鎮裡，被選為「微笑之鄉」第一名。|https://www.cw.com.tw/article/5010020
+文|水走到這裡會轉彎，人走到這裡會放慢。
+文|泡在金黃色的水裡，一天的疲倦也會慢慢變軟。
+文|牛不趕時間，草也不趕時間，只有我們帶著手錶。
+文|石柱站了三千年，它大概覺得，你的煩惱很年輕。
+#玉里
+老|玉里以前叫「璞石閣」。璞石，就是還沒有磨開的玉。|https://smiletaiwan.cw.com.tw/article/7874
+老|1917 年鐵路通到這裡，璞石閣就改名叫玉里，像是石頭終於被磨成了玉。|https://smiletaiwan.cw.com.tw/article/7874
+冷|「璞石閣」還有別的說法：阿美族語裡有個很像的字，意思是蕨類。|https://smiletaiwan.cw.com.tw/article/7874
+老|玉里大橋下以前有塊白色大石頭，不管水多大，它都會露出來，老人家叫它蝦蟆石。|https://smiletaiwan.cw.com.tw/article/7874
+冷|有人說，那塊大石頭被切成五塊偷走以後，玉里才慢慢變得不熱鬧。|https://news.tvbs.com.tw/life/76955
+冷|玉里是全臺灣面積最大的「鎮」，種稻的田也最多。|https://smiletaiwan.cw.com.tw/article/7874
+冷|玉里下面有兩塊地球的板子碰在一起，一邊是歐亞板塊，一邊是菲律賓海板塊。|https://travel.yam.com/article/119613
+冷|在玉富自行車道的舊鐵橋上，兩隻腳可以踩在不同的板塊上拍照。|https://supertaste.tvbs.com.tw/amp/travel/317884
+老|這條自行車道以前是鐵路。火車改走新路，舊路就留給腳踏車。|https://supertaste.tvbs.com.tw/travel/309371
+冷|沒有火車停的安通舊站，2009 年變成臺灣第一座「鐵馬驛站」，專門等腳踏車來。|https://supertaste.tvbs.com.tw/travel/309371
+冷|往南邊的田裡有一座紅色拱橋，火車開過去的時候，像穿過一道彩虹。|https://supertaste.tvbs.com.tw/travel/309371
+老|玉里麵以前叫「玉里大麵」。據說是一位福州師傅，配合大家的口味慢慢改出來的。|https://uptogo.com.tw/%e7%be%8e%e9%a3%9f/%e9%a3%9f%e5%93%81/%e4%b8%bb%e9%a3%9f/%e7%82%ba%e4%bb%80%e9%ba%bc%e5%8f%ab%e7%8e%89%e9%87%8c%e9%ba%b5%ef%bc%9f/
+冷|玉里麵煮好不泡冷水，是用電風扇吹涼，一邊吹一邊翻，所以才會彈牙。|https://uptogo.com.tw/%e7%be%8e%e9%a3%9f/%e9%a3%9f%e5%93%81/%e4%b8%bb%e9%a3%9f/%e7%82%ba%e4%bb%80%e9%ba%bc%e5%8f%ab%e7%8e%89%e9%87%8c%e9%ba%b5%ef%bc%9f/
+冷|一碗玉里麵上面會有三到五片瘦肉，那是它的身分證。|https://uptogo.com.tw/%e7%be%8e%e9%a3%9f/%e9%a3%9f%e5%93%81/%e4%b8%bb%e9%a3%9f/%e7%82%ba%e4%bb%80%e9%ba%bc%e5%8f%ab%e7%8e%89%e9%87%8c%e9%ba%b5%ef%bc%9f/
+老|離車站不遠的山坡上有座玉里神社，荒廢了六十幾年，才又有人去找它。|https://news.tvbs.com.tw/life/76955
+冷|去神社的路上，鳥居就站在人家的房子中間，很容易走過頭。|https://smiletaiwan.cw.com.tw/article/672
+冷|有人排隊吃的橋頭臭豆腐，要用三鍋不一樣熱的油，炸三次。|https://supertaste.tvbs.com.tw/amp/travel/317884
+冷|冰店會把花生加進木瓜牛奶，把檸檬加進鳳梨汁，喝過的人都會再來。|https://supertaste.tvbs.com.tw/travel/309371
+老|以前有一條山路，從玉里旁的安通翻過海岸山脈，走到東邊的海。|https://vocus.cc/article/653f63d7fd8978000103f774
+冷|安通有免費的泡腳池，桶子旁邊常常坐著聊天的老人家。|https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E7%8E%89%E9%87%8C%E6%80%8E%E9%BA%BC%E7%8E%A9%EF%BC%9F/
+文|每塊石頭裡面，也許都住著一塊玉。
+文|地球在這裡慢慢靠近，你也可以慢慢靠近一個人。
+文|吃完麵再出發，路就會短一點。
+文|舊鐵路沒有火車了，可是風還是照著時刻表來。
 `.split('\n#').slice(1)){const L=b.trim().split('\n');STORY[L[0]]=L.slice(1).map(r=>{const[k,t,u]=r.split('|');return{k:SKIND[k],t,u:u?encodeURI(decodeURI(u)):''}})}
