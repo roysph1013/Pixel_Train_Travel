@@ -1,4 +1,4 @@
-// 火車大富翁：擲骰子往前幾站，到站做任務，再擲下一站。兩個版本共用。
+// 火車大富翁：擲骰子往前幾站；到站先擲下一站（存在 trip.wait），知道幾點開車再放心玩。兩個版本共用。
 // 任務每行：條件|內容。條件可用逗號併用：d 白天、n 晚上、sea 海邊、mt 山間、rv 河邊、fd 田野、big 大站、sm 小站
 const TASKS=`
 |找出車站裡看起來最老的東西，跟它合照。
@@ -104,10 +104,10 @@ function Rich(x){
     const sp=L.filter(q=>q.c.some(c=>!'dn'.includes(c))),t=(sp.length&&rnd(2)?sp:L);const g=t[rnd(t.length)].t;S.tk=[...S.tk,g].slice(-35);return g;
   }
   function plan(cur,i,t){const w=split(t),r=plans(runs(x.T(),w.dow),n,cur,i,w.min)[0];return r&&{dep:w.abs+r.dep,arr:w.abs+r.arr}}
-  function add(cur,q,t){
+  function add(cur,q,t,hold){
     const r=plan(cur,q.i,t)||{dep:t,arr:q.arr},s={n:ST[q.i][0],from:ST[cur][0],t,dep:r.dep,arr:r.arr,dice:q.dice,task:task(q.i,r.arr)};if(q.night)s.night=1;
     if(!q.gold&&S.trip.stops.length&&rnd(5)===0){const c=CARDS[rnd(CARDS.length)];s.card=c.t;if(c.gold)S.trip.gold++;if(c.next)S.trip.next=c.next}
-    S.trip.stops.push(s);save();return s;
+    if(hold)S.trip.wait=s;else S.trip.stops.push(s);save();return s;
   }
   const wait=ms=>new Promise(r=>setTimeout(r,ms)),calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
   const fill=(b,...c)=>b.replaceChildren(...c.flat().filter(q=>q!=null)); // replaceChildren 遇到 null 會印出字
@@ -120,29 +120,49 @@ function Rich(x){
   }
   async function roll(){
     if(x.busy())return;if(!x.T()){x.say(x.T()===null?'時刻表還在載入，等一下再擲。':'時刻表載入失敗，重新整理頁面再試一次。');return}
+    if(waiting())return toPanel();
     const fresh=!S.trip;if(fresh)S.trip={home:S.from,t0:now(),stops:[],gold:1,next:0};
     const cur=pos(),t=ready(),k=S.trip.next||S.dn||2,q=pick(cur,t,k);
     if(!q){if(fresh||!S.trip.stops.length){S.trip=null;save();x.paint(true);x.say('現在出發，今天就回不來了。到「玩法」改成明天早上，或選兩天一夜。')}else{x.say('再往前走，就趕不上回家的車了。今天先到這裡吧！');goHome()}return}
     const p=last();if(p)p.here=p.here||!!S.stamp[p.n];
     S.trip.next=0;scrollTo({top:0});x.M.set(pool(),cur);x.M.pin(-1);x.busy(true);x.say('骰子滾啊滾……');
-    await throwDice(q.dice);const sum=q.far||q.dice.reduce((a,b)=>a+b),s=add(cur,q,t);
-    x.say(`${q.dice.length>1?q.dice.join('＋')+'，':''}往前 ${sum} 站！${q.night?'今晚住大站，比較好找房間。':''}`);await wait(calm()?900:1500);
-    $('dice').hidden=true;x.busy(false);x.travel(q.i,`${s.n}到了！${PLACE[s.n].line}`);
+    await throwDice(q.dice);const sum=q.far||q.dice.reduce((a,b)=>a+b),hold=!!p,s=add(cur,q,t,hold);if(hold)x.M.pin(q.i);
+    x.say(hold?`下一站是${s.n}！${hm(s.dep)} 開車。先放心玩，快到時間我會提醒你。${q.night?'今晚住大站，比較好找房間。':''}`:`${q.dice.length>1?q.dice.join('＋')+'，':''}往前 ${sum} 站！${q.night?'今晚住大站，比較好找房間。':''}`);await wait(hold?(calm()?1500:2600):calm()?900:1500);
+    $('dice').hidden=true;x.busy(false);if(hold){x.paint(true);toPanel();return}
+    x.travel(q.i,`${s.n}到了！${PLACE[s.n].line}`);
+  }
+  // 已經擲好、還沒出發的下一站
+  const waiting=()=>on()&&last()&&S.trip.wait||null;
+  const toPanel=()=>{x.open(ix(last().n));setTimeout(()=>$('trip').scrollIntoView({block:'start',behavior:calm()?'auto':'smooth'}),80)};
+  const left=s=>Math.ceil(s.dep-now());
+  function leave(){const s=waiting();if(!s||x.busy())return;const cur=ix(last().n);S.trip.wait=null;if(!S.when)s.go=1;S.trip.stops.push(s);save();scrollTo({top:0});x.M.set(pool(),cur);x.travel(ix(s.n),`${s.n}到了！${PLACE[s.n].line}`)}
+  function later(){const s=waiting();if(!s)return;const i=ix(s.n),r=plan(ix(last().n),i,Math.max(S.when?0:now(),s.dep+1));
+    if(!r||!home(i,r.arr)){Sound.fx('no');s.end=1;save();panel();return}
+    Object.assign(s,r,{t:r.dep,rem:0});save();Sound.fx('save');panel()}
+  function nextBox(s){
+    const p=last(),m=left(s),w=split(s.dep),r=plans(runs(x.T()||[],w.dow),n,ix(p.n),ix(s.n),w.min)[0],gone=!S.when&&m<0;
+    return h('div',{class:'job nxt'},h('span',{class:'lab'},'下一站'),h('p',{},h('b',{},s.n),`　${hm(s.dep)} 開`),
+      h('p',{class:!S.when&&m<=10?'warn':'soft'},S.when?`可以在${p.n}待 ${span(Math.max(1,s.dep-p.arr))}`:gone?'這班車開走了。':m<=10?`剩 ${m} 分鐘，該回車站了！`:`還有 ${span(m)}，放心去玩。`),
+      r?x.ticket(r,w.day,true):null,
+      h('button',{type:'button',class:'pb rollb',onclick:leave},gone?`我上車了，去${s.n}`:`出發，去${s.n}`),
+      s.end?h('p',{class:'warn'},'再晚就趕不上回家的車了，這班是最後機會。'):h('button',{type:'button',class:'tx',onclick:later},gone?'沒搭上，換下一班':'想多待，改搭下一班'));
   }
   const pool=()=>{const g=new Set(S.trip?[S.trip.home,...S.trip.stops.map(p=>p.n)]:[S.from]);return ST.map((q,i)=>i).filter(i=>ST[i][10]&&!g.has(ST[i][0]))};
   function panel(){
     const b=$('trip'),p=last(),me=on()&&p&&p.n===S.cur;$('again').hidden=!!me;b.hidden=!(on()&&p);if(b.hidden)return;
-    const T0=S.trip,late=!S.when&&!p.done&&!S.stamp[p.n]&&now()>p.dep,k=T0.next||S.dn||2;
+    const T0=S.trip,s=waiting(),late=!s&&!p.go&&!S.when&&!p.done&&!S.stamp[p.n]&&now()>p.dep,k=T0.next||S.dn||2;
     fill(b,
       h('div',{class:'hd'},h('h2',{},'火車大富翁'),h('p',{class:'soft'},`金牌 ${T0.gold} 張`)),
-      h('ol',{class:'rt'},h('li',{class:'go'},T0.home),T0.stops.map(s=>h('li',{class:s===p?'at':''},h('button',{type:'button',onclick:()=>x.open(ix(s.n))},s.n),s.done?h('small',{},'完成'):null)),h('li',{class:'q'},'？')),
+      h('ol',{class:'rt'},h('li',{class:'go'},T0.home),T0.stops.map(s=>h('li',{class:s===p?'at':''},h('button',{type:'button',onclick:()=>x.open(ix(s.n))},s.n),s.done?h('small',{},'完成'):null)),h('li',{class:'q'},s?s.n:'？')),
       !me?h('button',{type:'button',class:'tx',onclick:()=>x.open(ix(p.n))},`回到${p.n}`):h('div',{class:'job'},h('span',{class:'lab'},'這一站的任務'),h('p',{},p.task),
         h('button',{type:'button',class:'tx',onclick(){p.done=!p.done;save();Sound.fx(p.done?'save':'ok');panel();x.ride(ix(p.n))}},p.done?'完成了！（點一下取消）':'我完成了')),
       p.card?h('p',{class:'crd'},p.card):null,
       late?h('button',{type:'button',class:'tx',onclick(){const r=plan(ix(p.from),ix(p.n),now());if(!r)return;Object.assign(p,{t:now()},r);save();if(S.cur===p.n)x.ride(ix(p.n));panel()}},'沒搭上，換下一班車'):null,
-      h('div',{class:'set dn',role:'group','aria-label':'骰子數量'},h('span',{class:'lab'},T0.next?`下一次要擲 ${T0.next} 顆`:'下一次擲幾顆骰子'),T0.next?null:h('div',{},[1,2,3].map(v=>h('button',{type:'button','aria-pressed':k===v,onclick(){S.dn=v;save();panel()}},v+' 顆')))),
-      h('button',{type:'button',class:'pb rollb',onclick:roll},'擲骰子，去下一站'),
-      h('div',{class:'two'},h('button',{type:'button',class:'tx',onclick:goHome},'今天到這裡，回家'),me&&T0.gold>0&&!p.done&&!S.stamp[p.n]?h('button',{type:'button',class:'tx',onclick:gold},'用金牌，換一站'):null));
+      me&&s?nextBox(s):null,
+      s?null:h('div',{class:'set dn',role:'group','aria-label':'骰子數量'},h('span',{class:'lab'},T0.next?`下一次要擲 ${T0.next} 顆`:'下一次擲幾顆骰子'),T0.next?null:h('div',{},[1,2,3].map(v=>h('button',{type:'button','aria-pressed':k===v,onclick(){S.dn=v;save();panel()}},v+' 顆')))),
+      s?null:h('button',{type:'button',class:'pb rollb',onclick:roll},'擲骰子，看下一站'),
+      s?null:h('p',{class:'soft'},'一到站就先擲，知道下一班幾點開，就能放心玩。'),
+      h('div',{class:'two'},h('button',{type:'button',class:'tx',onclick:goHome},'今天到這裡，回家'),me&&T0.gold>0&&(s||!p.done&&!S.stamp[p.n])?h('button',{type:'button',class:'tx',onclick:gold},'用金牌，換一站'):null));
   }
   function goHome(){
     const p=last();if(!p||!x.T())return;const t=ready(),w=split(p.night&&!S.when?Math.max(p.arr+STAY,now()):t),r=plans(runs(x.T(),w.dow),n,ix(p.n),ix(S.trip.home),w.min)[0],L=S.trip.stops,dn=L.filter(s=>s.done).length;
@@ -153,8 +173,15 @@ function Rich(x){
   $('homen').onclick=()=>{Sound.fx('close');$('homed').close()};
   $('homey').onclick=()=>{const L=S.trip?.stops||[],c=L.filter(s=>s.done||S.stamp[s.n]).length;$('homed').close();S.rich=Math.max(S.rich||0,c);S.trip=null;save();x.paint(true);panel();if(S.cur)x.ride(ix(S.cur));scrollTo({top:0});Sound.fx('arrive');x.say(`旅行結束！今天走了 ${L.length} 站。${c>=3?'鐵道大富翁，辛苦了。':'早點休息，下次再出發。'}`)};
   function gold(){
+    const sw=waiting();if(sw)return goldNext(sw);
     const p=last(),cur=ix(p.from),D=hops(cur);S.trip.stops.pop();const Q=around(cur,p.t,{...rule(),gone:[...rule().gone,p.n]}).filter(q=>home(q.i,q.arr)).sort((a,b)=>D[a.i]-D[b.i]);S.trip.stops.push(p);
     fill($('goldl'),...(Q.length?Q.map(q=>h('button',{type:'button',onclick(){if(x.busy())return;$('goldd').close();S.trip.stops.pop();S.trip.gold--;x.M.set(pool(),cur);const s=add(cur,{i:q.i,arr:q.arr,dice:[],gold:1,night:p.night},p.t);scrollTo({top:0});x.travel(q.i,`用掉一張金牌，改去${s.n}！`)}},ST[q.i][0],h('small',{},clock(q.arr%DAY)+' 到'))):[h('p',{class:'soft'},'這個時間沒有別的站可以換。')]));
+    Sound.fx('open');$('goldd').showModal();$('goldd').scrollTop=0;
+  }
+  // 還沒出發的下一站也能用金牌換，換完留在原地
+  function goldNext(s){
+    const cur=ix(last().n),t=ready(),D=hops(cur),Q=around(cur,t,{...rule(),gone:[...rule().gone,s.n]}).filter(q=>home(q.i,q.arr)).sort((a,b)=>D[a.i]-D[b.i]);
+    fill($('goldl'),...(Q.length?Q.map(q=>h('button',{type:'button',onclick(){$('goldd').close();S.trip.gold--;add(cur,{i:q.i,arr:q.arr,dice:[],gold:1,night:s.night},t,true);Sound.fx('save');panel()}},ST[q.i][0],h('small',{},clock(q.arr%DAY)+' 到'))):[h('p',{class:'soft'},'這個時間沒有別的站可以換。')]));
     Sound.fx('open');$('goldd').showModal();$('goldd').scrollTop=0;
   }
   $('goldn').onclick=()=>{Sound.fx('close');$('goldd').close()};
@@ -164,8 +191,10 @@ function Rich(x){
   // 已經到了（今天蓋過章，或大富翁做完任務）就從現在算，否則從火車到站的時間算
   function here(i,arr){const m=S.stamp[ST[i][0]],p=last(),d=split(now()),t=new Date(d.day).toISOString().slice(0,10);return !S.when&&((m&&m.d===t)||(on()&&p.n===ST[i][0]&&p.done))?Math.max(now(),Math.min(arr,now())):0}
   // 這一站兩個方向的下一班、再下一班和末班車
-  let lastB=null;
-  const refresh=()=>{const m=document.querySelector('#trains .mini');if(m&&lastB&&here(...lastB))m.replaceWith(board(...lastB))};
+  let lastB=null,seen=null;
+  const refresh=()=>{const m=document.querySelector('#trains .mini');if(m&&lastB&&here(...lastB))m.replaceWith(board(...lastB));
+    const s=waiting();if(!s||S.when||x.busy())return;const k=left(s);if(k!==seen){seen=k;panel()}
+    if(k<=10&&k>=0&&!s.rem){s.rem=1;save();Sound.fx('arrive');navigator.vibrate?.(200);const t=`往${s.n}的車 ${hm(s.dep)} 開，該回車站了！`;x.bub(t);x.say(t)}};
   function board(i,arr){
     lastB=[i,arr];
     const at=here(i,arr),t=at||arr+1,w=split(t),D={};
@@ -210,7 +239,7 @@ function Rich(x){
       P.only?h('p',{class:'soft'},`這個時間，只有${z}接得上。`):null,
       h('div',{class:'two'},btn(`${z}換成別站`,swap),btn(`拿掉${z}`,()=>put(L.slice(0,-1),L.length>1?{}:{no:1}))));
   }
-  return{refresh,roll,panel,pool,on,small,board,extra,
+  return{waiting,hm,refresh,roll,panel,pool,on,small,board,extra,
     from:()=>on()?ix((last()||{}).from||S.trip.home):-1,
     leg(i){const p=last();if(!on()||!p||p.n!==ST[i][0])return null;const w=split(p.t);return{f:ix(p.from),home:ix(S.trip.home),w}}};
 }

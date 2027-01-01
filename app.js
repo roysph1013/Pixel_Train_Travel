@@ -1,4 +1,4 @@
-const APP_VERSION='1.3.2',CHANGELOG=[['1.3.2','有專屬故事的車站增加到 28 站，這次加了三義、追分、竹田。'],['1.3.0','蓋章搬到車票上，就在 QR 碼旁邊。抽到車站後，大按鈕改成「看這一站」，想再抽要按「重抽」，不會誤按。'],['1.2.2','臺南、礁溪、內灣、福隆、彰化、左營有了專屬故事。'],['1.2.1','小站的順路行程改成一次加一站，排不下會直接說。回程改挑最早到家的車。'],['1.2.0','新玩法「火車大富翁」：擲骰子決定下一站，到站做任務，還有一張金牌可以換站，到「玩法」切換。抽到小站會問你要不要多排幾站，也會提醒下一班和末班車。'],['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
+const APP_VERSION='1.4.0',CHANGELOG=[['1.4.0','大富翁改成一到站就先擲下一站：先知道下一班幾點開，再放心玩。任務會留著，快開車會提醒，想多待也能改搭下一班。'],['1.3.2','有專屬故事的車站增加到 28 站，這次加了三義、追分、竹田。'],['1.3.0','蓋章搬到車票上，就在 QR 碼旁邊。抽到車站後，大按鈕改成「看這一站」，想再抽要按「重抽」，不會誤按。'],['1.2.2','臺南、礁溪、內灣、福隆、彰化、左營有了專屬故事。'],['1.2.1','小站的順路行程改成一次加一站，排不下會直接說。回程改挑最早到家的車。'],['1.2.0','新玩法「火車大富翁」：擲骰子決定下一站，到站做任務，還有一張金牌可以換站，到「玩法」切換。抽到小站會問你要不要多排幾站，也會提醒下一班和末班車。'],['1.1.0','火車班次改成車票的樣子。猴硐、十分、池上、車埕有了專屬故事。標題不再忽大忽小，臺灣往下移。條件裡多了「全部清除」。'],['1.0.0','第一版：抽車站、下一班火車、車站故事、周邊景點、收集冊，可以安裝成手機 App。']];
 {
 const $=i=>document.getElementById(i),RG=['北部','中部','南部','東部'];
 const h=(t,p,...c)=>{const e=document.createElement(t);for(const k in p||{})k==='class'?e.className=p[k]:k.startsWith('on')?e[k]=p[k]:e.setAttribute(k,p[k]);e.append(...c.flat().filter(x=>x!=null&&x!==''));return e};
@@ -118,22 +118,22 @@ function paint(quiet){
   const P=pool();M.set(P,G.from()<0?ix(S.from):G.from());
   $('go').disabled=busy||!P.length;
   dock();G.panel();
-  $('pool').textContent=S.mode?'擲骰子決定往前幾站，到站做任務，再擲下一站。只會走到趕得上回家的地方。':P.length?`符合條件的有 ${P.length} 站`:'沒有符合的車站，放寬條件試試';
+  $('pool').textContent=S.mode?'擲骰子決定往前幾站。一到站就先擲下一站，知道幾點開車，再放心做任務、到處玩。只會走到趕得上回家的地方。':P.length?`符合條件的有 ${P.length} 站`:'沒有符合的車站，放寬條件試試';
   if(!busy&&!quiet&&!$('top').classList.contains('title'))say(P.length?hello(P.length):Talk.none(),false);
   past();
 }
 // 抽到之後，大按鈕改成「看這一站」，要再抽得按「重抽」
 let got=false;
-function dock(){const k=got&&!S.mode&&!!S.cur;$('redo').hidden=!k;$('go').parentNode.classList.toggle('got',k);$('go').textContent=S.mode?'擲骰子':k?'看這一站':'抽一站';if(k&&!busy)$('go').disabled=false;$('redo').disabled=busy||!pool().length}
+function dock(){const k=got&&!S.mode&&!!S.cur;$('redo').hidden=!k;$('go').parentNode.classList.toggle('got',k);$('go').textContent=S.mode?(G.waiting()?'看行程':'擲骰子'):k?'看這一站':'抽一站';if(k&&!busy)$('go').disabled=false;$('redo').disabled=busy||!pool().length}
 let sig='';
-function hello(n){if(S.mode){sig='';return G.on()?'準備好就擲骰子，去下一站！':`火車大富翁！從${S.from}出發，按「擲骰子」開始。`}const q=[S.reg,S.days,S.lim,S.size].join();const changed=sig&&sig!==q;sig=q;return Talk.hello({家:S.from,數:n,days:S.days,lim:S.lim,changed})}
+function hello(n){if(S.mode){sig='';const w=G.waiting();return w?`下一站是${w.n}，${G.hm(w.dep)} 開車。`:G.on()?'一到站就先擲骰子，看看下一站是哪裡！':`火車大富翁！從${S.from}出發，按「擲骰子」開始。`}const q=[S.reg,S.days,S.lim,S.size].join();const changed=sig&&sig!==q;sig=q;return Talk.hello({家:S.from,數:n,days:S.days,lim:S.lim,changed})}
 $('open').onclick=()=>{Sound.fx('open');$('sheet').showModal();$('sheet').focus()};$('sheet').addEventListener('close',()=>Sound.fx('close'));$('done').onclick=()=>$('sheet').close();$('sheet').onclick=e=>{if(e.target===$('sheet'))$('sheet').close()};
 const later=()=>setTimeout(()=>{if(S.cur&&!busy)show(ix(S.cur),false)});
 $('from').onchange=e=>{S.from=e.target.value;save();paint();later()};
 $('at').onchange=e=>{if(e.target.value){S.at=e.target.value;save();later()}};
 
 // ---- 火車大富翁（規則在 game.js） ----
-const G=Rich({$,h,S,save,start,clock,span,M,say:t=>say(t,false),T:()=>T,paint:q=>paint(q),ride:i=>ride(i),ticket:(...a)=>ticket(...a),travel:(i,m)=>travel(i,m),
+const G=Rich({$,h,S,save,start,clock,span,M,say:t=>say(t,false),bub:t=>C.say(t),T:()=>T,paint:q=>paint(q),ride:i=>ride(i),ticket:(...a)=>ticket(...a),travel:(i,m)=>travel(i,m),
   open:i=>{S.cur=ST[i][0];save();show(i,true);tune()},busy:v=>{if(v!==undefined){busy=v;$('go').disabled=$('open').disabled=v}return busy}});
 
 // ---- 抽 ----
